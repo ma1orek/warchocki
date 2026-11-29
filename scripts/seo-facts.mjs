@@ -33,7 +33,7 @@ export const ORG = {
   nip: '5223384081',
   founder: 'Bartosz Idzik',
   // ORG.sameAs z seo-facts bez profili Edwarda (te należą do encji Edwarda)
-  sameAs: ['https://www.linkedin.com/company/mera-robotics/', 'https://merarobots.com'],
+  sameAs: ['https://www.linkedin.com/company/mera-robotics/', 'https://merarobots.com', 'https://www.wikidata.org/wiki/Q142213601'],
 }
 
 // Te same @id co na merarobotics.com (seo-entity.mjs), żeby obie strony opisywały jedną encję.

@@ -85,6 +85,10 @@ export default function RentEdward() {
             </a>
           </div>
           <p style={{ fontSize: 13, margin: '16px 0 0', opacity: 0.65 }}>{c.ctaNote}</p>
+          <p style={{ fontSize: 13, margin: '8px 0 0', opacity: 0.65 }}>
+            {locale === 'en' ? 'I am developed and run by ' : 'Rozwija i obsługuje mnie '}
+            <a href="https://merarobotics.com" target="_blank" rel="noopener" style={{ color: '#000', textDecoration: 'underline' }}>MERA Robotics</a>.
+          </p>
         </div>
         <div className="rent-edward-media" style={{ position: 'relative', minHeight: 520 }}>
           <img src="/tlumy/tlum-01.webp" srcSet="/tlumy/tlum-01-480.webp 480w, /tlumy/tlum-01-600.webp 600w, /tlumy/tlum-01-720.webp 720w, /tlumy/tlum-01.webp 961w" sizes="(max-width: 900px) 100vw, 50vw" alt={c.altMain} width={961} height={1200} decoding="async" fetchPriority="high"

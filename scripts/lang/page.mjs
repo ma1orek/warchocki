@@ -56,7 +56,7 @@ export function edwardNode(description, t) {
   return {
     '@type': 'Brand', '@id': EDWARD_ID, name: 'Edward Warchocki',
     alternateName: ['Edek', ...(t && t.nameLocal ? [t.nameLocal] : [])],
-    description, url: `${SITE}/`, logo: `${SITE}/favicon.svg`, image: `${SITE}/tlumy/tlum-01.webp`, sameAs: EDWARD_SAME_AS,
+    creator: { '@id': ORG_ID }, manufacturer: { '@id': ORG_ID }, description, url: `${SITE}/`, logo: `${SITE}/favicon.svg`, image: `${SITE}/tlumy/tlum-01.webp`, sameAs: EDWARD_SAME_AS,
     subjectOf: [{ '@type': 'CreativeWork', name: 'Reuters: Edward Warchocki', url: REUTERS }, { '@id': VIDEO_ID }],
   }
 }
@@ -159,6 +159,7 @@ export function langPage(L, t, orgNode, websiteNode, subNav = '') {
           <p class="kick">${esc(t.kicker)}</p>
           <h1>${esc(t.h1)}</h1>
           <p>${esc(t.lead)}</p>
+          ${t.meraP ? `<p>${esc(t.meraP).replace('{MERA}', `<a href="${MERA}">MERA Robotics</a>`)}</p>` : ''}
           <div class="cta"><a class="btn" href="${bookUrl}">${esc(t.bookEvents)}</a><a class="btn o" href="#film">${esc(t.videoH)}</a></div>
         </div>
         <img src="/tlumy/tlum-01-600.webp" width="600" height="750" alt="${esc(t.imgAlt)}" fetchpriority="high" />

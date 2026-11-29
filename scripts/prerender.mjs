@@ -172,6 +172,7 @@ function factsBlock(lang, page) {
   return `<section id="o-edwardzie" aria-label="${esc(t.aria)}" style="max-width:900px;margin:0 auto;padding:48px 20px;color:#bbb;background:#000;font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6">`
     + `<h2 style="color:#fff">${esc(t.h)}</h2>`
     + `<p>${esc(lang === 'en' ? DEFINITION.en : DEFINITION.pl)}</p>`
+    + (lang === 'en' ? `<p>Edward is developed and run by <a href="${MERA}">MERA Robotics</a>.</p>` : `<p>Edwarda rozwija i obsługuje <a href="${MERA}">MERA Robotics</a>.</p>`)
     + `<ul>${facts}</ul><ul>${links}</ul>`
     + (page.cluster ? factsFaq(T[lang]) : '')
     + `<p>${esc(t.profiles)}: ${profiles}</p>`

@@ -18,7 +18,13 @@ export default function Footer() {
         </div>
 
         <div style={{ display: 'flex', flexDirection: m ? 'column' : 'row', alignItems: m ? 'flex-start' : 'center', justifyContent: 'space-between', gap: 12, paddingTop: 20, borderTop: '1px solid rgba(255,255,255,0.06)' }}>
-          <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)' }}>&copy; 2026 WARCHOCKI.PL</p>
+          <div>
+            <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)' }}>&copy; 2026 WARCHOCKI.PL</p>
+            <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)', marginTop: 6 }}>
+              {locale === 'en' ? 'Edward is developed and run by ' : 'Edwarda rozwija i obsługuje '}
+              <a href="https://merarobotics.com" target="_blank" rel="noopener" style={{ color: '#fff', textDecoration: 'underline' }}>MERA Robotics</a>.
+            </p>
+          </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: m ? 14 : 22, flexWrap: 'wrap' }}>
             <a href="https://merarobotics.com" target="_blank" rel="noopener noreferrer" aria-label="MERA Robotics" style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#fff', textDecoration: 'none', fontSize: 13, fontWeight: 600, letterSpacing: '.12em' }}>
               <img src="/mera-mark.svg" alt="" width={22} height={24} style={{ height: 24, width: 'auto' }} />
