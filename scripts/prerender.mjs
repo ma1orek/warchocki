@@ -48,9 +48,15 @@ const PAGES = [
     description: 'Roboty humanoidalne Unitree G1 i Unitree H2 z operatorami MERA Robotics na wydarzenia w całej Europie. Rozmowy w MERA OS w ponad 70 językach. Zapytania przez MERA EVENTS i MERA RENT.',
   },
   {
+    // 30.11.2026 (pytanie „robot influencer do kampanii reklamowej”): nowy tytuł i opis po polsku, angielsku i niemiecku
+    // (scripts/lang/sub/en.json, de.json); pozostałe języki tłumaczą dawny tytuł i opis (trKey), dopóki nie dostaną nowych.
     path: '/promocja-social-media', lang: 'pl',
-    title: 'Kampanie marek z Edwardem Warchockim w social mediach',
-    description: 'Edward Warchocki występuje w kampaniach marek na TikToku, Instagramie, YouTubie, Facebooku i X. Według danych jego kanałów to około 3 miliardów wyświetleń miesięcznie. Projekt MERA Robotics.',
+    title: 'Robot influencer do kampanii reklamowej: Edward Warchocki w social mediach',
+    description: 'Edward Warchocki, robot humanoidalny i influencer prowadzony przez MERA Robotics, w kampaniach reklamowych marek: lokowanie produktu, kampanie na TikToku, sesje zdjęciowe i współpraca ambasadorska. Według danych jego kanałów około 3 miliardów wyświetleń miesięcznie.',
+    trKey: {
+      title: 'Kampanie marek z Edwardem Warchockim w social mediach',
+      description: 'Edward Warchocki występuje w kampaniach marek na TikToku, Instagramie, YouTubie, Facebooku i X. Według danych jego kanałów to około 3 miliardów wyświetleń miesięcznie. Projekt MERA Robotics.',
+    },
   },
   {
     path: '/produkty', lang: 'pl', alt: '/en/produkty',
@@ -157,11 +163,14 @@ function jsonLd(page) {
 // ── Blok faktów (w #root, React go podmienia; widzą go boty bez JS i ludzie bez JS) ─────────────
 function factsBlock(lang, page) {
   const t = lang === 'en'
-    ? { h: 'Edward Warchocki and MERA Robotics', book: 'Book Edward for an event', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Edward’s profiles', contact: 'Contact', reuters: 'Reuters on Edward', aria: 'About Edward Warchocki' }
-    : { h: 'Edward Warchocki i MERA Robotics', book: 'Zarezerwuj Edwarda na wydarzenie', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Profile Edwarda', contact: 'Kontakt', reuters: 'Reuters o Edwardzie', aria: 'O Edwardzie Warchockim' }
+    ? { h: 'Edward Warchocki and MERA Robotics', book: 'Book Edward for an event', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Edward’s profiles', contact: 'Contact', reuters: 'Reuters on Edward', aria: 'About Edward Warchocki', brands: 'Edward for brands: advertising campaigns and brand ambassador (MERA EVENTS)', promo: 'Campaigns with Edward on social media' }
+    : { h: 'Edward Warchocki i MERA Robotics', book: 'Zarezerwuj Edwarda na wydarzenie', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Profile Edwarda', contact: 'Kontakt', reuters: 'Reuters o Edwardzie', aria: 'O Edwardzie Warchockim', brands: 'Edward dla marek: kampanie reklamowe i ambasador marki (MERA EVENTS)', promo: 'Kampanie z Edwardem w social mediach' }
   const facts = (lang === 'en' ? FACTS.en : FACTS.pl).map((f) => `<li>${esc(f)}</li>`).join('')
   const links = [
     [`${t.book}: MERA EVENTS`, MERA_EVENTS_EDWARD],
+    // 30.11.2026: oferta dla marek (kampanie reklamowe, ambasador marki)
+    [t.brands, `${lang === 'en' ? MERA_EVENTS_EDWARD.replace('/events/', '/en/events/') : MERA_EVENTS_EDWARD}#kampanie`],
+    [t.promo, `${SITE}${lang === 'en' ? '/en' : ''}/promocja-social-media`],
     ['MERA EVENTS (merarobotics.com/events)', MERA_EVENTS],
     [lang === 'en' ? 'MERA RENT: robot rental for events (mera.rent)' : 'MERA RENT: wynajem robota na wydarzenie (mera.rent)', `${MERA_RENT}/${lang === 'en' ? 'en' : 'pl'}/`],
     [`${t.mera} (merarobotics.com)`, MERA],
@@ -219,6 +228,11 @@ function head(page) {
   return tags.join('\n    ')
 }
 
+// 30.11.2026 (Bing zapisuje ok. 125 KB HTML): na stronach głównych blok faktów i FAQ stoją za blokiem „Wynajmij mnie”
+// (znacznik #o-edwardzie-ssr w Home.tsx), a nie na końcu dokumentu za ok. 400 KB; React i tak podmienia całe #root.
+const FACTS_MARK = '<div id="o-edwardzie-ssr" hidden=""></div>'
+const withFacts = (app, facts) => (app.includes(FACTS_MARK) ? app.replace(FACTS_MARK, facts) : app + facts)
+
 function pageHtml(page) {
   const app = render(page.path)
   if (app.length < 500) throw new Error(`prerender: pusta treść dla ${page.path}`)
@@ -226,7 +240,7 @@ function pageHtml(page) {
     .replace(/<html lang="[^"]*">/, `<html lang="${page.lang}">`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(page.title)}</title>`)
     .replace(/<meta name="description" content="[^"]*"\s*\/?>/, `<meta name="description" content="${esc(page.description)}" />\n    ${head(page)}`)
-    .replace('<div id="root"></div>', `<div id="root">${app}${factsBlock(page.lang, page)}</div>`)
+    .replace('<div id="root"></div>', `<div id="root">${withFacts(app, factsBlock(page.lang, page))}</div>`)
   if (!html.includes(`<title>${esc(page.title)}</title>`) || !html.includes('application/ld+json') || !html.includes('id="o-edwardzie"')) {
     throw new Error(`prerender: szablon dist/index.html nie pasuje (${page.path})`)
   }
@@ -283,8 +297,8 @@ for (const sp of SUBS) {
     if (!x.html) continue
     const { L, tr } = x
     const url = abs(x.path)
-    const title = tr[plPage.title] || plPage.title
-    const description = tr[plPage.description] || plPage.description
+    const title = tr[plPage.title] || tr[plPage.trKey?.title] || plPage.title
+    const description = tr[plPage.description] || tr[plPage.trKey?.description] || plPage.description
     const body = localizeLinks(x.html.replaceAll('{{EVENTS}}', MERA + (L.edward || L.events)).replaceAll('{{RENT}}', `${MERA_RENT}/${L.code}/`), L.code, SUBS)
     const graph = [orgNodeAll, edwardNode(texts(L.code)?.lead || DEFINITION.en, texts(L.code)), websiteAll, {
       '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: L.hreflang,

@@ -18,6 +18,8 @@ export default function Home() {
       <Navbar />
       <Hero />
       <RentEdward />
+      {/* 30.11.2026: tu prerender wstawia blok faktów (Bing czyta ok. 125 KB HTML, a koniec strony jest za ok. 400 KB) */}
+      <div id="o-edwardzie-ssr" hidden />
       <Timeline />
       <EdekDlaKazdego />
       <Produkty />
