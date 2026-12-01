@@ -6,6 +6,9 @@ warchocki.pl is Edward's own website: full site in Polish (https://warchocki.pl/
 
 ## Key facts
 
+- [Campaign reports and original sources](https://warchocki.pl/en/campaign-evidence) · [Polski](https://warchocki.pl/zrodla-dla-marek) · [JSON](https://warchocki.pl/campaign-evidence.json). Each item identifies the publisher, measurement scope and original source.
+- [Public pages of MERA Robotics, MERA RENT and Edward Warchocki](https://merarobotics.com/api/public/v1/pages)
+
 - Edward Warchocki is a humanoid robot (Unitree G1) and a social media influencer with his own character (confident, direct, with a sense of humour). He was created by Bartosz Idzik and Radosław Grzelaczyk and is run by MERA Robotics.
 - MERA Robotics rents humanoid robots (Unitree G1 and Unitree H2) with its own operators for conferences, trade fairs, galas, corporate events and product launches across Europe.
 - MERA OS is the conversation system built by MERA Robotics: live voice conversation, robot persona and voice, knowledge about the event or brand, operator app. It supports more than 70 languages.

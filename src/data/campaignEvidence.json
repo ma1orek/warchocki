@@ -1,0 +1,77 @@
+{
+  "publisher": "MERA Robotics",
+  "pages": {
+    "pl": "https://warchocki.pl/zrodla-dla-marek",
+    "en": "https://warchocki.pl/en/campaign-evidence"
+  },
+  "items": [
+    {
+      "id": "dino",
+      "type": "operator_campaign_report",
+      "publisher": "Edward Warchocki / MERA Robotics",
+      "period": {
+        "pl": "Od czerwca 2026",
+        "en": "From June 2026"
+      },
+      "title": {
+        "pl": "Kampania napojów Edwarda w DINO",
+        "en": "Edward’s drinks campaign at DINO"
+      },
+      "finding": {
+        "pl": "Według raportu zespołu filmy kampanii i ich ponowne publikacje na pięciu platformach przekroczyły łącznie 20 mln wyświetleń. W raporcie można obejrzeć konkretne filmy.",
+        "en": "The team reports more than 20 million combined views for the campaign videos and their reposts across five platforms. The report includes individual videos."
+      },
+      "scope": {
+        "pl": "Jednostką są wyświetlenia. Liczba unikalnych odbiorców i sprzedaż wymagają osobnego pomiaru.",
+        "en": "The unit is a view. Unique audience and sales require separate measurements."
+      },
+      "source": "https://warchocki.pl/raport-dino",
+      "image": "/dino-promo-2.jpg"
+    },
+    {
+      "id": "polandrock",
+      "type": "operator_event_report",
+      "publisher": "Edward Warchocki / MERA Robotics",
+      "period": {
+        "pl": "30 lipca do 1 sierpnia 2026",
+        "en": "30 July to 1 August 2026"
+      },
+      "title": {
+        "pl": "Trzy dni na Pol’and’Rock Festival",
+        "en": "Three days at Pol’and’Rock Festival"
+      },
+      "finding": {
+        "pl": "Zespół podaje ponad 20 mln wyświetleń materiałów z wizyty w Broczynie na kanałach Edwarda. Liczniki przy poszczególnych filmach z TikToka spisano 3 sierpnia 2026.",
+        "en": "The team reports more than 20 million views of content from the Broczyno visit on Edward’s channels. The individual TikTok counters were recorded on 3 August 2026."
+      },
+      "scope": {
+        "pl": "Wynik dotyczy tej wizyty. Do własnego briefu wpisz cel i sposób pomiaru swojej kampanii.",
+        "en": "This result covers the festival visit. Set a separate goal and measurement method for your own campaign."
+      },
+      "source": "https://warchocki.pl/raport-polandrock",
+      "image": "/pnr/hero-1.jpg"
+    },
+    {
+      "id": "reuters",
+      "type": "independent_editorial_video",
+      "publisher": "Reuters",
+      "period": {
+        "pl": "14 kwietnia 2026",
+        "en": "14 April 2026"
+      },
+      "title": {
+        "pl": "Materiał redakcyjny Reuters z Warszawy",
+        "en": "Reuters coverage from Warsaw"
+      },
+      "finding": {
+        "pl": "Reuters opublikował nagranie Edwarda i stada dzików w Warszawie. Oryginał jest dostępny na kanale agencji.",
+        "en": "Reuters published footage of Edward and wild boars in Warsaw. The original video is available on the agency’s own channel."
+      },
+      "scope": {
+        "pl": "Źródło potwierdza publikację redakcyjną. Zasady wykorzystania nagrania ustala jego właściciel.",
+        "en": "The source documents editorial coverage. The rights holder determines how the footage can be reused."
+      },
+      "source": "https://www.youtube.com/watch?v=BmwTEOGb88k"
+    }
+  ]
+}

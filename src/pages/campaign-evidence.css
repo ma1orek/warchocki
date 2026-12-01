@@ -1,0 +1,15 @@
+.campaign-evidence{min-height:100vh;background:#090909;color:#f8f6f1}
+.campaign-evidence main{max-width:66rem;margin:auto;padding:clamp(7rem,12vw,10rem) clamp(1.25rem,5vw,4rem) 4rem}
+.campaign-evidence main header{max-width:48rem;margin-bottom:3rem}
+.campaign-evidence h1,.campaign-evidence h2{color:#fff;line-height:1.04}
+.campaign-evidence h1{font-size:clamp(2.6rem,6.8vw,5.3rem);margin:.55rem 0 1.2rem;letter-spacing:-.045em}
+.campaign-evidence h2{font-size:clamp(1.55rem,3vw,2.4rem);margin:.45rem 0 1rem}
+.campaign-evidence main p{line-height:1.55;margin:.6rem 0 1rem}
+.campaign-evidence .evidence-meta{color:#e6c172;font-size:.95rem}
+.campaign-evidence main a{color:#f3d996;text-decoration:underline;text-underline-offset:.25em}
+.campaign-evidence main a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.campaign-evidence article,.campaign-evidence main section{border-top:1px solid #494741;padding:2rem 0}
+.campaign-evidence article{display:flex;align-items:flex-start;gap:clamp(1rem,4vw,3rem)}
+.campaign-evidence article>div{max-width:44rem}
+.campaign-evidence article img{width:28%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:.25rem}
+@media(max-width:650px){.campaign-evidence article{display:block}.campaign-evidence article img{width:min(100%,26rem);margin-bottom:1rem}}

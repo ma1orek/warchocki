@@ -20,6 +20,9 @@ export default function Footer() {
         <div style={{ display: 'flex', flexDirection: m ? 'column' : 'row', alignItems: m ? 'flex-start' : 'center', justifyContent: 'space-between', gap: 12, paddingTop: 20, borderTop: '1px solid rgba(255,255,255,0.06)' }}>
           <div>
             <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)' }}>&copy; 2026 WARCHOCKI.PL</p>
+            <p style={{ marginTop: 6, fontSize: 13 }}><a href={locale === 'en' ? '/en/campaign-evidence' : '/zrodla-dla-marek'}>
+              {locale === 'en' ? 'Campaign results and sources' : 'Wyniki kampanii i źródła'}
+            </a></p>
             <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)', marginTop: 6 }}>
               {locale === 'en' ? 'Edward is developed and run by ' : 'Edwarda rozwija i obsługuje '}
               <a href="https://merarobotics.com" target="_blank" rel="noopener" style={{ color: '#fff', textDecoration: 'underline' }}>MERA Robotics</a>.

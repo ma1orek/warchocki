@@ -36,7 +36,11 @@ const sectionTitle = { fontSize: 12, fontWeight: 700, letterSpacing: '0.15em', t
 export default function Wspolpraca() {
   const [params] = useSearchParams()
   const formRef = useRef<HTMLFormElement>(null)
-  const [type, setType] = useState<string>(params.get('typ') === 'fan' ? 'Fan' : '')
+  const [type, setType] = useState<string>(() => {
+    const subject = params.get('typ')
+    if (subject === 'reklama') return 'Reklama'
+    return subject === 'fan' ? 'Fan' : ''
+  })
   const [sending, setSending] = useState(false)
   const [sent, setSent] = useState(false)
   const [error, setError] = useState('')

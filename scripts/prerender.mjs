@@ -34,6 +34,8 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 // lang = język treści strony; canonical = adres kanoniczny (aliasy i angielskie adresy z polską treścią
 // wskazują polską wersję); alt = para pl/en dla hreflang (tylko strony przetłumaczone).
 const PAGES = [
+  { path: '/zrodla-dla-marek', lang: 'pl', alt: '/en/campaign-evidence', evidence: true, title: 'Wyniki kampanii Edwarda Warchockiego i ich źródła', description: 'Raporty kampanii napojów Edwarda i wizyty na Pol’and’Rock Festival, okresy pomiaru i materiał Reuters. Źródła dla agencji i marek przygotowujących ofertę.' },
+  { path: '/en/campaign-evidence', lang: 'en', alt: '/zrodla-dla-marek', evidence: true, title: 'Edward Warchocki campaign results and sources', description: 'Reports on Edward’s drinks campaign and Pol’and’Rock Festival visit, measurement periods and Reuters coverage. Sources for agencies and brand planners.' },
   // Strony główne: tytuł i opis z scripts/lang/pl.json i en.json (te same frazy co w pozostałych wersjach), pełny zestaw hreflang
   { path: '/', lang: 'pl', alt: '/en', cluster: true, title: T.pl.title, description: T.pl.description },
   { path: '/en', lang: 'en', alt: '/', cluster: true, title: T.en.title, description: T.en.description },
@@ -167,6 +169,7 @@ function factsBlock(lang, page) {
     : { h: 'Edward Warchocki i MERA Robotics', book: 'Zarezerwuj Edwarda na wydarzenie', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Profile Edwarda', contact: 'Kontakt', reuters: 'Reuters o Edwardzie', aria: 'O Edwardzie Warchockim', brands: 'Edward dla marek: kampanie reklamowe i ambasador marki (MERA EVENTS)', promo: 'Kampanie z Edwardem w social mediach' }
   const facts = (lang === 'en' ? FACTS.en : FACTS.pl).map((f) => `<li>${esc(f)}</li>`).join('')
   const links = [
+    [lang === 'en' ? 'Campaign results and sources' : 'Wyniki kampanii i źródła', abs(lang === 'en' ? '/en/campaign-evidence' : '/zrodla-dla-marek')],
     [`${t.book}: MERA EVENTS`, MERA_EVENTS_EDWARD],
     // 30.11.2026: oferta dla marek (kampanie reklamowe, ambasador marki)
     [t.brands, `${lang === 'en' ? MERA_EVENTS_EDWARD.replace('/events/', '/en/events/') : MERA_EVENTS_EDWARD}#kampanie`],
@@ -215,6 +218,10 @@ function head(page) {
   ]
   // Strony główne React: obraz LCP (blok „Wynajmij mnie”) pobierany od razu, z tym samym srcset co w RentEdward.tsx
   if (page.cluster) tags.push('<link rel="preload" as="image" href="/tlumy/tlum-01.webp" imagesrcset="/tlumy/tlum-01-480.webp 480w, /tlumy/tlum-01-600.webp 600w, /tlumy/tlum-01-720.webp 720w, /tlumy/tlum-01.webp 961w" imagesizes="(max-width: 900px) 100vw, 50vw" fetchpriority="high" />')
+  if (page.evidence) {
+    tags.push(`<link rel="alternate" type="application/json" href="${SITE}/campaign-evidence.json" />`,
+      `<link rel="alternate" type="text/markdown" href="${url}.md" />`)
+  }
   if (subKey(page.path) && page.canonical === page.path) {
     tags.push('<!--SUBHREFLANG-->')
   } else if (page.cluster) {
@@ -248,6 +255,8 @@ function pageHtml(page) {
 }
 
 const SUBS = subPaths(products)
+const evidence = JSON.parse(readFileSync(join(root, 'src/data/campaignEvidence.json'), 'utf8'))
+writeFileSync(join(dist, 'campaign-evidence.json'), JSON.stringify(evidence, null, 2) + '\n')
 const SUBSET = new Set(SUBS)
 function subKey(path) {
   if (SUBSET.has(path)) return path
@@ -264,6 +273,18 @@ for (const page of PAGES) {
   const file = page.path === '/' ? join(dist, 'index.html') : join(dist, `${page.path.slice(1)}.html`)
   mkdirSync(dirname(file), { recursive: true })
   writeFileSync(file, html)
+  if (page.evidence) {
+    const lang = page.lang
+    const entries = evidence.items.map(item => [
+      '## ' + item.title[lang], item.publisher + ' · ' + item.period[lang],
+      item.finding[lang], item.scope[lang], '[' + item.publisher + '](' + item.source + ')',
+    ].join('\n\n'))
+    writeFileSync(file.replace(/\.html$/, '.md'), [
+      '# ' + page.title, abs(page.path), page.description, ...entries,
+      '[' + (lang === 'pl' ? 'Przygotuj brief kampanii' : 'Start a campaign brief') + '](' +
+      (lang === 'pl' ? SITE + '/wspolpraca?typ=reklama' : MERA + '/en/start?service=campaign') + ')',
+    ].join('\n\n') + '\n')
+  }
 }
 
 // ── Podstrony i produkty w 54 językach ───────────────────────────────────────────────────────
@@ -444,6 +465,8 @@ writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
       '',
       '## warchocki.pl',
       '',
+      `- [Campaign reports and original sources](${abs(L.code === 'pl' ? '/zrodla-dla-marek' : '/en/campaign-evidence')}) · [JSON](${SITE}/campaign-evidence.json)`,
+      '- [Public pages of MERA Robotics, MERA RENT and Edward Warchocki](https://merarobotics.com/api/public/v1/pages)',
       `- [${t.h1}](${abs(L.path)})`,
       ...pages,
       `- [Markdown](${SITE}${mdFile(L)})`,

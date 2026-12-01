@@ -4,6 +4,7 @@ import Home from './pages/Home'
 import WynajemEdwarda from './pages/WynajemEdwarda'
 import WynajemRobotow from './pages/WynajemRobotow'
 import PromocjaSocialMedia from './pages/PromocjaSocialMedia'
+import CampaignEvidence from './pages/CampaignEvidence'
 import ProduktyPage from './pages/ProduktyPage'
 import ProduktPage from './pages/ProduktPage'
 import RaportDino from './pages/RaportDino'
@@ -35,6 +36,8 @@ export function AppRoutes() {
         <Route path="/wynajem-edwarda" element={<WynajemEdwarda />} />
         <Route path="/wynajem-robotow" element={<WynajemRobotow />} />
         <Route path="/promocja-social-media" element={<PromocjaSocialMedia />} />
+        <Route path="/zrodla-dla-marek" element={<CampaignEvidence />} />
+        <Route path="/en/campaign-evidence" element={<CampaignEvidence />} />
         <Route path="/produkty" element={<ProduktyPage />} />
         <Route path="/produkty/:slug" element={<ProduktPage />} />
         <Route path="/raport-dino" element={<RaportDino />} />
