@@ -169,6 +169,7 @@ export default function Wspolpraca() {
                     <button
                       type="button"
                       key={t.id}
+                      aria-pressed={active}
                       onClick={() => setType(t.id)}
                       style={{
                         display: 'flex', flexDirection: 'column', gap: 6, textAlign: 'left',
