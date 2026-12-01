@@ -13,3 +13,25 @@
 .campaign-evidence article>div{max-width:44rem}
 .campaign-evidence article img{width:28%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:.25rem}
 @media(max-width:650px){.campaign-evidence article{display:block}.campaign-evidence article img{width:min(100%,26rem);margin-bottom:1rem}}
+.evidence-actions{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.evidence-actions button{background:#f3d996;color:#17140c;border:0;border-radius:.2rem;padding:.7rem 1rem;font:inherit;cursor:pointer}
+.evidence-actions button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+@page campaign-sources{size:A4;margin:16mm}
+@media print{
+  body:has(.campaign-evidence){background:white}
+  body:has(.campaign-evidence)::after{display:none}
+  .campaign-evidence{page:campaign-sources;min-height:0;background:white;color:#111;font:11pt/1.4 Arial,sans-serif}
+  .campaign-evidence>:not(main),.campaign-evidence .evidence-actions,.campaign-evidence article img{display:none}
+  .campaign-evidence main{max-width:none;padding:0}
+  .campaign-evidence main header{max-width:none;margin-bottom:5mm}
+  .campaign-evidence h1,.campaign-evidence h2{color:#111;letter-spacing:normal}
+  .campaign-evidence h1{font-size:22pt;margin:2mm 0}
+  .campaign-evidence h2{font-size:14pt;margin:1mm 0}
+  .campaign-evidence main p{line-height:1.35;margin:1.5mm 0}
+  .campaign-evidence .evidence-meta{color:#404040;font-size:9pt}
+  .campaign-evidence article,.campaign-evidence main section{display:block;break-inside:avoid;border-top:1px solid #aaa;padding:4mm 0}
+  .campaign-evidence article>div{max-width:none}
+  .campaign-evidence main a{color:#171717;text-decoration:none}
+  .campaign-evidence main a[href^="https://"]::after{content:" " attr(href);font-size:9pt;overflow-wrap:anywhere}
+}

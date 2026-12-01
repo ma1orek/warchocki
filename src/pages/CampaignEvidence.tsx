@@ -7,14 +7,17 @@ import './campaign-evidence.css'
 export default function CampaignEvidence() {
   const en = useLocation().pathname.startsWith('/en/')
   const lang = en ? 'en' : 'pl'
-  const brief = en ? 'https://merarobotics.com/en/start?service=campaign' : '/wspolpraca?typ=reklama'
+  const brief = en ? 'https://merarobotics.com/en/start?service=campaign' : 'https://warchocki.pl/wspolpraca?typ=reklama'
   return <div className="campaign-evidence"><Navbar />
     <main>
       <header>
         <p>Edward Warchocki / MERA Robotics</p>
         <h1>{en ? 'Campaign evidence for your pitch' : 'Źródła do prezentacji dla klienta'}</h1>
         <p>{en ? 'Check where the numbers come from before putting them in a proposal. Each entry identifies the publisher, the period and what was measured.' : 'Sprawdź pochodzenie liczb, zanim wpiszesz je do oferty. Przy każdym przykładzie znajdziesz autora, okres pomiaru i link do materiału źródłowego.'}</p>
-        <a href="/campaign-evidence.json" download>{en ? 'Download the source list (JSON)' : 'Pobierz listę źródeł (JSON)'}</a>
+        <div className="evidence-actions">
+          <button type="button" onClick={() => window.print()}>{en ? 'Print or save as PDF' : 'Drukuj lub zapisz jako PDF'}</button>
+          <a href="/campaign-evidence.json" download>{en ? 'Download the source list (JSON)' : 'Pobierz listę źródeł (JSON)'}</a>
+        </div>
       </header>
       {evidence.items.map(item => <article id={item.id} key={item.id}>
         {item.image && <img src={item.image} alt="" width="360" height="230" loading="lazy" />}
