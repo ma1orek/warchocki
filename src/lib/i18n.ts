@@ -289,7 +289,12 @@ export function useT() {
   const locale: Locale = pathname.startsWith('/en') ? 'en' : 'pl'
   const otherLocale: Locale = locale === 'pl' ? 'en' : 'pl'
   const restPath = locale === 'en' ? pathname.replace(/^\/en/, '') || '/' : pathname
-  const otherPath = otherLocale === 'en' ? '/en' + (restPath === '/' ? '' : restPath) : restPath
+  const alternateSlugs: Record<string, string> = {
+    '/zrodla-dla-marek': '/en/campaign-evidence',
+    '/en/campaign-evidence': '/zrodla-dla-marek',
+  }
+  const otherPath = alternateSlugs[pathname.replace(/\/$/, '')] ??
+    (otherLocale === 'en' ? '/en' + (restPath === '/' ? '' : restPath) : restPath)
   const t = (key: TranslationKey): string => translations[locale][key] || translations.pl[key]
   return { t, locale, otherLocale, otherPath }
 }
