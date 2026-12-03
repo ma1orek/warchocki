@@ -282,7 +282,7 @@ for (const page of PAGES) {
     writeFileSync(file.replace(/\.html$/, '.md'), [
       '# ' + page.title, abs(page.path), page.description, ...entries,
       '[' + (lang === 'pl' ? 'Przygotuj brief kampanii' : 'Start a campaign brief') + '](' +
-      (lang === 'pl' ? SITE + '/wspolpraca?typ=reklama' : MERA + '/en/start?service=campaign') + ')',
+      (lang === 'pl' ? SITE + '/wspolpraca?typ=reklama' : inquiryUrl('en', 'campaign')) + ')',
     ].join('\n\n') + '\n')
   }
 }
@@ -320,7 +320,11 @@ for (const sp of SUBS) {
     const url = abs(x.path)
     const title = tr[plPage.title] || tr[plPage.trKey?.title] || plPage.title
     const description = tr[plPage.description] || tr[plPage.trKey?.description] || plPage.description
-    const body = localizeLinks(x.html.replaceAll('{{CAMPAIGN}}', inquiryUrl(L.code, 'campaign')).replaceAll('{{MEDIA}}', inquiryUrl(L.code, 'media')).replaceAll('{{EVENTS}}', MERA + (L.edward || L.events)).replaceAll('{{RENT}}', `${MERA_RENT}/${L.code}/`), L.code, SUBS)
+    const body = localizeLinks(x.html
+      .replaceAll('{{CAMPAIGN}}', esc(inquiryUrl(L.code, 'campaign')))
+      .replaceAll('{{MEDIA}}', esc(inquiryUrl(L.code, 'media')))
+      .replaceAll('{{EVENTS}}', MERA + (L.edward || L.events))
+      .replaceAll('{{RENT}}', `${MERA_RENT}/${L.code}/`), L.code, SUBS)
     const graph = [orgNodeAll, edwardNode(texts(L.code)?.lead || DEFINITION.en, texts(L.code)), websiteAll, {
       '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: L.hreflang,
       isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': EDWARD_ID }, publisher: { '@id': ORG_ID },

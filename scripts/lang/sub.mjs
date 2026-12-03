@@ -113,7 +113,7 @@ export function localizeLinks(html, code, paths) {
     const clean = p.replace(/\/$/, '') || '/'
     if (clean === '/wspolpraca' && (rest === '?typ=reklama' || rest === '?typ=eventy')) {
       const service = rest === '?typ=reklama' ? 'campaign' : 'events'
-      return `href="${inquiryUrl(code, service)}"`
+      return `href="${encAttr(inquiryUrl(code, service))}"`
     }
     if (clean === '/') return `href="${code === 'pl' ? '/' : code === 'en' ? '/en' : `/${code}/`}${rest}"`
     if (set.has(clean)) return `href="${langPath(code, clean)}${rest}"`
@@ -122,7 +122,7 @@ export function localizeLinks(html, code, paths) {
 }
 
 // Blok kontaktu zamiast formularza (polskie źródło; adresy podstawia render)
-export const inquiryUrl = (code, service) => `https://merarobotics.com${code === 'pl' ? '' : '/' + code}/start?service=${service}#brief`
+export const inquiryUrl = (code, service) => `https://merarobotics.com${code === 'pl' ? '' : '/' + code}/start?service=${service}&utm_source=warchocki.pl&utm_medium=referral#brief`
 export const CONTACT_PL = '<div style="display:flex;flex-direction:column;gap:18px;font-size:18px"><p><a href="{{CAMPAIGN}}">Kampanie w social mediach</a></p><p><a href="{{MEDIA}}">Telewizja i media</a></p><p>Napisz do nas: <a href="mailto:contact@merarobotics.com">contact@merarobotics.com</a></p><p><a href="{{EVENTS}}">Zarezerwuj Edwarda na wydarzenie w MERA EVENTS</a></p><p><a href="{{RENT}}">Sprawdź termin w MERA RENT</a></p></div>'
 
 export { LANGS, langOf }

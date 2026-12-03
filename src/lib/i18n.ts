@@ -303,3 +303,8 @@ export function localizedPath(path: string, locale: Locale): string {
   if (locale === 'en') return '/en' + (path === '/' ? '' : path)
   return path
 }
+
+export function businessInquiry(locale: Locale, service: 'campaign' | 'events') {
+  if (locale === 'pl') return `/wspolpraca?typ=${service === 'campaign' ? 'reklama' : 'eventy'}`
+  return `https://merarobotics.com/en/start?service=${service}&utm_source=warchocki.pl&utm_medium=referral#brief`
+}

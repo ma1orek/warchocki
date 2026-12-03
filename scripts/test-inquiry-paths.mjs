@@ -5,16 +5,16 @@ import { LANG_CODES } from './lang/langs.mjs'
 
 // Run after prerender to cover the HTML published for both React and static pages.
 const readPage = path => readFileSync(new URL('../dist/' + path + '.html', import.meta.url), 'utf8')
-const hasLink = (html, href) => html.includes(`href="${href}"`)
+const hasLink = (html, href) => html.includes(`href="${href.replaceAll('&','&amp;')}"`)
+const brief = (code, service) => `https://merarobotics.com/${code}/start?service=${service}&utm_source=warchocki.pl&utm_medium=referral#brief`
 
 test('campaign and event pages point to their own briefs in every published language', () => {
   for (const code of LANG_CODES.filter(code => code !== 'pl')) {
-    const brief = service => `https://merarobotics.com/${code}/start?service=${service}#brief`
     const cooperation = readPage(code + '/wspolpraca')
-    assert.ok(hasLink(cooperation, brief('campaign')), code + ' campaign')
-    assert.ok(hasLink(cooperation, brief('media')), code + ' press')
+    assert.ok(hasLink(cooperation, brief(code, 'campaign')), code + ' campaign')
+    assert.ok(hasLink(cooperation, brief(code, 'media')), code + ' press')
     for (const [page, service] of [['promocja-social-media', 'campaign'], ['raport-dino', 'campaign'], ['wynajem-edwarda', 'events'], ['wynajem-robotow', 'events']]) {
-      assert.ok(hasLink(readPage(code + '/' + page), brief(service)), code + '/' + page)
+      assert.ok(hasLink(readPage(code + '/' + page), brief(code, service)), code + '/' + page)
     }
   }
 })
@@ -23,5 +23,5 @@ test('Polish leads use the existing form and generic English enquiries retain a 
   assert.ok(hasLink(readPage('promocja-social-media'), '/wspolpraca?typ=reklama'))
   assert.ok(hasLink(readPage('wynajem-edwarda'), '/wspolpraca?typ=eventy'))
   assert.ok(hasLink(readPage('en'), '/en/wspolpraca'))
-  assert.ok(hasLink(readPage('en/campaign-evidence'), 'https://merarobotics.com/en/start?service=campaign'))
+  assert.ok(hasLink(readPage('en/campaign-evidence'), brief('en', 'campaign')))
 })

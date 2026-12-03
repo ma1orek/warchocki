@@ -3,11 +3,12 @@ import evidence from '../data/campaignEvidence.json'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import './campaign-evidence.css'
+import { businessInquiry } from '../lib/i18n'
 
 export default function CampaignEvidence() {
   const en = useLocation().pathname.startsWith('/en/')
   const lang = en ? 'en' : 'pl'
-  const brief = en ? 'https://merarobotics.com/en/start?service=campaign' : 'https://warchocki.pl/wspolpraca?typ=reklama'
+  const brief = businessInquiry(lang, 'campaign')
   return <div className="campaign-evidence"><Navbar />
     <main>
       <header>

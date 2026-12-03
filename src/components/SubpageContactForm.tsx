@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { useState } from 'react'
-import { useT } from '../lib/i18n'
+import { businessInquiry, useT } from '../lib/i18n'
 
 function ContactCard({ href, label, cta, desc, icon, dark = false }: { href: string; label: string; cta: string; desc: string; icon: React.ReactNode; dark?: boolean }) {
   const [hovered, setHovered] = useState(false)
@@ -107,7 +107,7 @@ export default function SubpageContactForm({ service }: { service: 'campaign' | 
           }
         />
         <ContactCard
-          href={isEn ? `https://merarobotics.com/en/start?service=${service}#brief` : `/wspolpraca?typ=${service === 'campaign' ? 'reklama' : 'eventy'}`}
+          href={businessInquiry(locale, service)}
           label={bizLabel}
           cta={bizCta}
           desc={bizDesc}
