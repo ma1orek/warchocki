@@ -1,3 +1,4 @@
+import { meraDestinations } from '../src/lib/mera-destinations.mjs'
 // Prerender warchocki.pl (krok `npm run build` po `vite build` i `vite build --ssr`).
 // Dla każdej trasy z App.tsx zapisuje statyczny HTML z treścią strony (renderToString), własnym <title>,
 // opisem, canonical, hreflang, Open Graph, JSON-LD (MERA Robotics + Edward Warchocki) i blokiem faktów.
@@ -168,16 +169,18 @@ function factsBlock(lang, page) {
     ? { h: 'Edward Warchocki and MERA Robotics', book: 'Book Edward for an event', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Edward’s profiles', contact: 'Contact', reuters: 'Reuters on Edward', aria: 'About Edward Warchocki', brands: 'Edward for brands: advertising campaigns and brand ambassador (MERA EVENTS)', promo: 'Campaigns with Edward on social media' }
     : { h: 'Edward Warchocki i MERA Robotics', book: 'Zarezerwuj Edwarda na wydarzenie', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Profile Edwarda', contact: 'Kontakt', reuters: 'Reuters o Edwardzie', aria: 'O Edwardzie Warchockim', brands: 'Edward dla marek: kampanie reklamowe i ambasador marki (MERA EVENTS)', promo: 'Kampanie z Edwardem w social mediach' }
   const facts = (lang === 'en' ? FACTS.en : FACTS.pl).map((f) => `<li>${esc(f)}</li>`).join('')
+  const company = meraDestinations(lang)
+  const events = LANGS.find(entry => entry.code === lang)
   const links = [
     [lang === 'en' ? 'Campaign results and sources' : 'Wyniki kampanii i źródła', abs(lang === 'en' ? '/en/campaign-evidence' : '/zrodla-dla-marek')],
-    [`${t.book}: MERA EVENTS`, MERA_EVENTS_EDWARD],
+    [`${t.book}: MERA EVENTS`, MERA + events.edward],
     // 30.11.2026: oferta dla marek (kampanie reklamowe, ambasador marki)
-    [t.brands, `${lang === 'en' ? MERA_EVENTS_EDWARD.replace('/events/', '/en/events/') : MERA_EVENTS_EDWARD}#kampanie`],
+    [t.brands, `${MERA}${events.edward}#kampanie`],
     [t.promo, `${SITE}${lang === 'en' ? '/en' : ''}/promocja-social-media`],
-    ['MERA EVENTS (merarobotics.com/events)', MERA_EVENTS],
+    ['MERA EVENTS (merarobotics.com/events)', MERA + events.events],
     [lang === 'en' ? 'MERA RENT: robot rental for events (mera.rent)' : 'MERA RENT: wynajem robota na wydarzenie (mera.rent)', `${MERA_RENT}/${lang === 'en' ? 'en' : 'pl'}/`],
-    [`${t.mera} (merarobotics.com)`, MERA],
-    [t.os, MERA_OS],
+    [`${t.mera} (merarobotics.com)`, company.home],
+    [t.os, company.app],
     [t.reuters, REUTERS],
   ].map(([label, href]) => `<li><a href="${esc(href)}">${esc(label)}</a></li>`).join('')
   const profiles = PROFILES.map(([label, href]) => `<a href="${esc(href)}" rel="me">${esc(label)}</a>`).join(' · ')

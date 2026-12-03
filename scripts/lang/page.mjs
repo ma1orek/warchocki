@@ -1,3 +1,4 @@
+import { meraDestinations } from '../../src/lib/mera-destinations.mjs'
 // warchocki.pl: strony Edwarda w 52 językach (/<kod>/) jako statyczny HTML bez JavaScriptu oraz wspólne węzły JSON-LD
 // (Edward, film z dzikami, FAQ) i zestaw hreflang 54 wersji dla stron głównych / i /en. Teksty: scripts/lang/<kod>.json
 // (pl i en piszemy ręcznie, resztę tłumaczy scripts/lang-fill.mjs). Fakty tylko z scripts/seo-facts.mjs.
@@ -5,7 +6,7 @@ import { readFileSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
-  SITE, MERA, MERA_RENT, MERA_OS, REUTERS, ORG, ORG_ID, EDWARD_ID, EDWARD_SAME_AS, PROFILES, BOARS_VIDEO,
+  SITE, MERA, MERA_RENT, REUTERS, ORG, ORG_ID, EDWARD_ID, EDWARD_SAME_AS, PROFILES, BOARS_VIDEO,
 } from '../seo-facts.mjs'
 import { LANGS, STATIC_LANGS, X_DEFAULT } from './langs.mjs'
 
@@ -159,7 +160,7 @@ export function langPage(L, t, orgNode, websiteNode, subNav = '') {
           <p class="kick">${esc(t.kicker)}</p>
           <h1>${esc(t.h1)}</h1>
           <p>${esc(t.lead)}</p>
-          ${t.meraP ? `<p>${esc(t.meraP).replace('{MERA}', `<a href="${MERA}">MERA Robotics</a>`)}</p>` : ''}
+          ${t.meraP ? `<p>${esc(t.meraP).replace('{MERA}', `<a href="${meraDestinations(L.code).home}">MERA Robotics</a>`)}</p>` : ''}
           <div class="cta"><a class="btn" href="${bookUrl}">${esc(t.bookEvents)}</a><a class="btn o" href="#film">${esc(t.videoH)}</a></div>
         </div>
         <img src="/tlumy/tlum-01-600.webp" width="600" height="750" alt="${esc(t.imgAlt)}" fetchpriority="high" />
@@ -199,7 +200,7 @@ ${subNav ? `      <section class="s"><div class="w"><p>${subNav}</p></div></sect
     </main>
     <footer><div class="w">
       ${subNav ? `<p>${subNav}</p>` : ''}
-      <p><a href="/">${esc(t.fullSitePl)}</a> · <a href="/en">${esc(t.fullSiteEn)}</a> · <a href="${MERA}">MERA Robotics</a> · <a href="${MERA_OS}">MERA OS</a></p>
+      <p><a href="/">${esc(t.fullSitePl)}</a> · <a href="/en">${esc(t.fullSiteEn)}</a> · <a href="${meraDestinations(L.code).home}">MERA Robotics</a> · <a href="${meraDestinations(L.code).app}">MERA OS</a></p>
       <p>${esc(t.contactH)}: <a href="mailto:${ORG.email}">${ORG.email}</a>, ${esc(ORG.legalName)}, KRS ${ORG.krs}, NIP ${ORG.nip}, ${esc(ORG.address.street)}, ${ORG.address.postalCode} ${ORG.address.city}.</p>
     </div></footer>
   </body>
@@ -261,7 +262,7 @@ export function subPage({ L, url, title, description, bodyHtml, hreflang, altern
     <main>${bodyHtml}</main>
     <footer class="wf"><div class="w">
       <p>${nav.replace(/<\/a><a/g, '</a> · <a')}</p>
-      <p><a href="${MERA}">MERA Robotics</a> · <a href="${MERA_OS}">MERA OS</a> · ${contact}: <a href="mailto:${ORG.email}">${ORG.email}</a>, ${esc(ORG.legalName)}, KRS ${ORG.krs}, ${esc(ORG.address.street)}, ${ORG.address.postalCode} ${ORG.address.city}.</p>
+      <p><a href="${meraDestinations(L.code).home}">MERA Robotics</a> · <a href="${meraDestinations(L.code).app}">MERA OS</a> · ${contact}: <a href="mailto:${ORG.email}">${ORG.email}</a>, ${esc(ORG.legalName)}, KRS ${ORG.krs}, ${esc(ORG.address.street)}, ${ORG.address.postalCode} ${ORG.address.city}.</p>
     </div></footer>
   </body>
 </html>

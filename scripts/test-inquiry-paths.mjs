@@ -8,6 +8,20 @@ const readPage = path => readFileSync(new URL('../dist/' + path + '.html', impor
 const hasLink = (html, href) => html.includes(`href="${href.replaceAll('&','&amp;')}"`)
 const brief = (code, service) => `https://merarobotics.com/${code}/start?service=${service}&utm_source=warchocki.pl&utm_medium=referral#brief`
 
+test('company and app links keep the language on product pages and reports', () => {
+  for (const code of LANG_CODES) {
+    const prefix = code === 'pl' ? '' : code + '/'
+    const app = 'https://merarobotics.com/' + prefix + 'aplikacja/'
+    const home = 'https://merarobotics.com/' + (code === 'en' ? '' : code)
+    for (const page of ['produkty/koncentrat-cola', 'raport-dino']) {
+      const html = readPage(prefix + page)
+      assert.ok(hasLink(html, app), code + ' ' + page + ' MERA OS')
+      assert.ok(hasLink(html, home), code + ' ' + page + ' MERA Robotics')
+      if (code !== 'pl') assert.ok(!hasLink(html, 'https://merarobotics.com/aplikacja/'), code + ' ' + page + ' Polish app')
+    }
+  }
+})
+
 test('campaign and event pages point to their own briefs in every published language', () => {
   for (const code of LANG_CODES.filter(code => code !== 'pl')) {
     const cooperation = readPage(code + '/wspolpraca')

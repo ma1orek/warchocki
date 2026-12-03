@@ -1,3 +1,4 @@
+import { meraDestinations } from '../lib/mera-destinations.mjs'
 import SocialLinks from './SocialLinks'
 import { Link } from 'react-router-dom'
 import useIsMobile from '../hooks/useIsMobile'
@@ -6,6 +7,7 @@ import { useT, localizedPath } from '../lib/i18n'
 export default function Footer() {
   const m = useIsMobile()
   const { locale } = useT()
+  const company = meraDestinations(locale)
 
   return (
     <footer style={{ position: 'relative', padding: m ? '40px 0' : '64px 0', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
@@ -25,17 +27,17 @@ export default function Footer() {
             </a></p>
             <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)', marginTop: 6 }}>
               {locale === 'en' ? 'Edward is developed and run by ' : 'Edwarda rozwija i obsługuje '}
-              <a href="https://merarobotics.com" target="_blank" rel="noopener" style={{ color: '#fff', textDecoration: 'underline' }}>MERA Robotics</a>.
+              <a href={company.home} target="_blank" rel="noopener" style={{ color: '#fff', textDecoration: 'underline' }}>MERA Robotics</a>.
             </p>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: m ? 14 : 22, flexWrap: 'wrap' }}>
-            <a href="https://merarobotics.com" target="_blank" rel="noopener noreferrer" aria-label="MERA Robotics" style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#fff', textDecoration: 'none', fontSize: 13, fontWeight: 600, letterSpacing: '.12em' }}>
+            <a href={company.home} target="_blank" rel="noopener noreferrer" aria-label="MERA Robotics" style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#fff', textDecoration: 'none', fontSize: 13, fontWeight: 600, letterSpacing: '.12em' }}>
               <img src="/mera-mark.svg" alt="" width={22} height={24} style={{ height: 24, width: 'auto' }} />
               MERA ROBOTICS
             </a>
             {[
-              ['merarobotics.com', 'https://merarobotics.com'],
-              ['MERA OS', 'https://merarobotics.com/aplikacja/'],
+              ['merarobotics.com', company.home],
+              ['MERA OS', company.app],
               ['MERA RENT', locale === 'pl' ? 'https://mera.rent/pl/' : 'https://mera.rent/en/'],
               ['MERA SHOP', locale === 'pl' ? 'https://merarobotics.com/pl/sklep' : 'https://merarobotics.com/en/shop'],
             ].map(([label, href]) => (
