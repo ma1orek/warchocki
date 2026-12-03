@@ -82,7 +82,7 @@ export default function PromocjaSocialMedia() {
             ))}
           </div>
 
-          <SubpageContactForm defaultSubject="Promocja Social Media" />
+          <SubpageContactForm service="campaign" />
         </div>
       </section>
 

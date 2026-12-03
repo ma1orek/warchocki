@@ -163,7 +163,7 @@ function ContactInline() {
           }
         />
         <ContactCard
-          href="/wspolpraca"
+          href={localizedPath('/wspolpraca', locale)}
           label={bizLabel}
           cta={bizCta}
           desc={bizDesc}

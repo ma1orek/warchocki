@@ -39,6 +39,7 @@ export default function Wspolpraca() {
   const [type, setType] = useState<string>(() => {
     const subject = params.get('typ')
     if (subject === 'reklama') return 'Reklama'
+    if (subject === 'eventy') return 'Eventy'
     return subject === 'fan' ? 'Fan' : ''
   })
   const [sending, setSending] = useState(false)

@@ -91,7 +91,7 @@ export default function WynajemRobotow() {
             ))}
           </div>
 
-          <SubpageContactForm defaultSubject="Wynajem robotów" />
+          <SubpageContactForm service="events" />
         </div>
       </section>
 

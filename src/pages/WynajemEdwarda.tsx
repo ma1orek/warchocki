@@ -131,7 +131,7 @@ export default function WynajemEdwarda() {
             ))}
           </div>
 
-          <SubpageContactForm defaultSubject="Wynajem Edwarda" />
+          <SubpageContactForm service="events" />
         </div>
       </section>
 

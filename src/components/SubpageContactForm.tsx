@@ -70,7 +70,7 @@ function ContactCard({ href, label, cta, desc, icon, dark = false }: { href: str
   )
 }
 
-export default function SubpageContactForm({ defaultSubject: _ }: { defaultSubject?: string }) {
+export default function SubpageContactForm({ service }: { service: 'campaign' | 'events' }) {
   const { locale } = useT()
   const isEn = locale === 'en'
 
@@ -79,7 +79,9 @@ export default function SubpageContactForm({ defaultSubject: _ }: { defaultSubje
   const fanDesc = isEn ? 'Got something to say? Want to chat? Edward reads every message.' : 'Masz coś do powiedzenia? Chcesz pogadać? Edek czyta każdą wiadomość.'
   const bizLabel = isEn ? 'For business' : 'Dla biznesu'
   const bizCta = isEn ? 'Business inquiry' : 'Zapytaj o współpracę'
-  const bizDesc = isEn ? "Events, campaigns, sponsorships, ambassadorships - let's do something big together." : 'Eventy, kampanie, sponsoringi, ambasadorstwa - zróbmy coś dużego razem.'
+  const bizDesc = service === 'campaign'
+    ? (isEn ? 'Brand campaigns with Edward Warchocki on social media' : 'Kampanie marek z Edwardem Warchockim w social mediach')
+    : (isEn ? 'Robot rental' : 'Wynajem robotów')
 
   return (
     <div id="kontakt" style={{ marginTop: 64, paddingTop: 48, borderTop: '1px solid rgba(255,255,255,0.08)', scrollMarginTop: 100 }}>
@@ -105,7 +107,7 @@ export default function SubpageContactForm({ defaultSubject: _ }: { defaultSubje
           }
         />
         <ContactCard
-          href="/wspolpraca"
+          href={isEn ? `https://merarobotics.com/en/start?service=${service}#brief` : `/wspolpraca?typ=${service === 'campaign' ? 'reklama' : 'eventy'}`}
           label={bizLabel}
           cta={bizCta}
           desc={bizDesc}

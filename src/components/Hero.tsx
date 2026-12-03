@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import SocialLinks from './SocialLinks'
 import DinoPromo from './DinoPromo'
 import useIsMobile from '../hooks/useIsMobile'
-import { useT } from '../lib/i18n'
+import { localizedPath, useT } from '../lib/i18n'
 
 
 export default function Hero() {
@@ -65,7 +65,7 @@ export default function Hero() {
               {locale === 'pl' ? 'Zobacz produkty' : 'See the products'}
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
             </a>
-            <a href="/wspolpraca" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', padding: m ? '13px 24px' : '15px 30px', border: '1px solid rgba(255,255,255,0.35)', color: '#fff', flex: m ? '1 1 100%' : 'none' }}>
+            <a href={localizedPath('/wspolpraca', locale)} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', padding: m ? '13px 24px' : '15px 30px', border: '1px solid rgba(255,255,255,0.35)', color: '#fff', flex: m ? '1 1 100%' : 'none' }}>
               {t('heroCtaBiz')}
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
             </a>
