@@ -319,6 +319,7 @@ for (const page of PAGES) {
     writeFileSync(file.replace(/\.html$/, '.md'), [
       '# ' + page.title, abs(page.path), page.description, ...entries,
       `[${BOARS_VIDEO.pages[lang].title}](${abs(BOARS_VIDEO.pages[lang].path)})`,
+      `[${evidence.measurementGuide[lang].title}](${evidence.measurementGuide[lang].url})`,
       lang === 'pl' ? '## Wzory zapytań' : '## Example briefs',
       ...campaignBriefs[lang].map(({ title, text }) => '### ' + title + '\n\n' + text),
       '[' + (lang === 'pl' ? 'Przygotuj brief kampanii' : 'Start a campaign brief') + '](' +

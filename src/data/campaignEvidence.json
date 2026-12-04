@@ -4,6 +4,16 @@
     "pl": "https://warchocki.pl/zrodla-dla-marek",
     "en": "https://warchocki.pl/en/campaign-evidence"
   },
+  "measurementGuide": {
+    "en": {
+      "title": "How do you track enquiries and sales from a campaign?",
+      "url": "https://merarobotics.com/blog/humanoid-robot-marketing-reach-edward-warchocki-campaign-numbers"
+    },
+    "pl": {
+      "title": "Jak policzyć zapytania i sprzedaż z kampanii?",
+      "url": "https://merarobotics.com/blog/zasieg-robota-humanoidalnego-w-marketingu-liczby-kampanii-edwarda-warchockiego"
+    }
+  },
   "press": {
     "pl": "https://merarobotics.com/media",
     "en": "https://merarobotics.com/en/media"

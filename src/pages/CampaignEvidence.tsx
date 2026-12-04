@@ -59,6 +59,7 @@ export default function CampaignEvidence() {
         </div></article>)}
       <section><h2>{en ? 'Plan a campaign with Edward' : 'Zaplanuj kampanię z Edwardem'}</h2>
         <p>{en ? 'Tell us about the product, audience, intended channel and publication window. Indicate where the material will be reused and whether you need paid promotion rights.' : 'Podaj produkt, odbiorców, kanał publikacji i termin. Dodaj, gdzie marka chce później wykorzystać materiał i czy planuje płatną promocję.'}</p>
+        <p><a href={evidence.measurementGuide[lang].url}>{evidence.measurementGuide[lang].title} ↗</a></p>
         <div className="campaign-samples" id="briefs">
           <h3>{en ? 'Example briefs' : 'Wzory zapytań'}</h3>
           <p>{en ? 'Choose a format. Copy the example into the enquiry form and replace the text in brackets.' : 'Wybierz format. Wklej wzór w formularzu i uzupełnij pola w nawiasach.'}</p>
