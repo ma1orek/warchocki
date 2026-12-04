@@ -4,10 +4,11 @@ export default function useIsMobile(breakpoint = 768) {
   const [isMobile, setIsMobile] = useState(false)
 
   useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth < breakpoint)
+    const wideViewport = window.matchMedia(`(min-width: ${breakpoint}px)`)
+    const check = () => setIsMobile(!wideViewport.matches)
     check()
-    window.addEventListener('resize', check)
-    return () => window.removeEventListener('resize', check)
+    wideViewport.addEventListener('change', check)
+    return () => wideViewport.removeEventListener('change', check)
   }, [breakpoint])
 
   return isMobile

@@ -9,6 +9,21 @@ const readPage = path => readFileSync(new URL('../dist/' + path + '.html', impor
 const hasLink = (html, href) => html.includes(`href="${href.replaceAll('&','&amp;')}"`)
 const brief = (code, service) => `https://merarobotics.com/${code}/start?service=${service}&utm_source=warchocki.pl&utm_medium=referral#brief`
 
+test('campaign clips have lazy thumbnails and playable links in prerendered pages', () => {
+  for (const [page, total] of [['index', 50], ['en', 50], ['de/raport-dino', 6]]) {
+    const html = readPage(page)
+    const clips = [...html.matchAll(/<video\b[^>]*data-ugc=""[^>]*>/g)]
+    assert.ok(clips.length >= total, page)
+    for (const [video] of clips) {
+      assert.doesNotMatch(video, /\bposter=/)
+      const base = video.match(/src="(\/ugc-video\/vid-\d+)\.mp4"/)?.[1]
+      assert.ok(base && hasLink(html, base + '.mp4'), page)
+      const image = [...html.matchAll(/<img\b[^>]*>/g)].find(([tag]) => tag.includes('src="' + base + '.jpg"'))
+      assert.match(image?.[0] ?? '', /loading="lazy"/, base)
+    }
+  }
+})
+
 test('a targeted IndexNow request contains just the published canonical pages', () => {
   const site = 'https://warchocki.pl'
   const pages = new Set([site + '/zrodla-dla-marek', site + '/en/campaign-evidence'])
