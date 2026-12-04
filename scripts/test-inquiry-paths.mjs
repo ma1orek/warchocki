@@ -2,11 +2,20 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { LANG_CODES } from './lang/langs.mjs'
+import { submissionUrls } from './indexnow.mjs'
 
 // Run after prerender to cover the HTML published for both React and static pages.
 const readPage = path => readFileSync(new URL('../dist/' + path + '.html', import.meta.url), 'utf8')
 const hasLink = (html, href) => html.includes(`href="${href.replaceAll('&','&amp;')}"`)
 const brief = (code, service) => `https://merarobotics.com/${code}/start?service=${service}&utm_source=warchocki.pl&utm_medium=referral#brief`
+
+test('a targeted IndexNow request contains just the published canonical pages', () => {
+  const site = 'https://warchocki.pl'
+  const pages = new Set([site + '/zrodla-dla-marek', site + '/en/campaign-evidence'])
+  assert.deepEqual(submissionUrls(['--path', '/en/campaign-evidence', '--path', '/en/campaign-evidence'], pages), [site + '/en/campaign-evidence'])
+  assert.throws(() => submissionUrls(['--path', '//external.test'], pages), /sitemap/)
+  assert.throws(() => submissionUrls(['--only-new', '--path', '/zrodla-dla-marek'], pages), /Choose/)
+})
 
 test('agency and press citations point to the original and the published report in the reader’s language', () => {
   const data = JSON.parse(readFileSync(new URL('../dist/campaign-evidence.json', import.meta.url)))
