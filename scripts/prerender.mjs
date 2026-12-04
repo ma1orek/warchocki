@@ -155,6 +155,13 @@ function jsonLd(page) {
     significantLink: [MERA_EVENTS, MERA_EVENTS_EDWARD, MERA_RENT, MERA],
   }
   const graph = [organization, edward, website, webpage]
+  if (page.evidence) {
+    webpage.citation = evidence.items.map(item => ({
+      '@type': item.type.endsWith('_report') ? 'Report' : 'CreativeWork',
+      url: item.source, name: item.title[lang], publisher: { '@type': 'Organization', name: item.publisher },
+      ...(item.englishReport ? { inLanguage: 'pl', workTranslation: { '@type': 'Report', url: item.englishReport, inLanguage: 'en' } } : {}),
+    }))
+  }
   // Strony główne: film z dzikami i FAQ (widoczne w bloku faktów #o-edwardzie)
   if (page.cluster) {
     webpage.video = { '@id': VIDEO_ID }
@@ -280,12 +287,15 @@ for (const page of PAGES) {
     const lang = page.lang
     const entries = evidence.items.map(item => [
       '## ' + item.title[lang], item.publisher + ' · ' + item.period[lang],
-      item.finding[lang], item.scope[lang], '[' + item.publisher + '](' + item.source + ')',
-    ].join('\n\n'))
+      item.finding[lang], item.scope[lang],
+      lang === 'en' && item.englishReport ? '[Read the report in English](' + item.englishReport + ')' : '',
+      '[' + item.publisher + '](' + item.source + ')',
+    ].filter(Boolean).join('\n\n'))
     writeFileSync(file.replace(/\.html$/, '.md'), [
       '# ' + page.title, abs(page.path), page.description, ...entries,
       '[' + (lang === 'pl' ? 'Przygotuj brief kampanii' : 'Start a campaign brief') + '](' +
       (lang === 'pl' ? SITE + '/wspolpraca?typ=reklama' : inquiryUrl('en', 'campaign')) + ')',
+      '[' + (lang === 'pl' ? 'Kontakt i zdjęcia dla redakcji' : 'Press enquiries and editorial photos') + '](' + evidence.press[lang] + ')',
     ].join('\n\n') + '\n')
   }
 }

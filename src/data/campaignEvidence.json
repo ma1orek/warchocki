@@ -4,6 +4,10 @@
     "pl": "https://warchocki.pl/zrodla-dla-marek",
     "en": "https://warchocki.pl/en/campaign-evidence"
   },
+  "press": {
+    "pl": "https://merarobotics.com/media",
+    "en": "https://merarobotics.com/en/media"
+  },
   "items": [
     {
       "id": "dino",
@@ -26,6 +30,7 @@
         "en": "The unit is a view. Unique audience and sales require separate measurements."
       },
       "source": "https://warchocki.pl/raport-dino",
+      "englishReport": "https://warchocki.pl/en/raport-dino",
       "image": "/dino-promo-2.jpg"
     },
     {
@@ -49,6 +54,7 @@
         "en": "This result covers the festival visit. Set a separate goal and measurement method for your own campaign."
       },
       "source": "https://warchocki.pl/raport-polandrock",
+      "englishReport": "https://warchocki.pl/en/raport-polandrock",
       "image": "/pnr/hero-1.jpg"
     },
     {

@@ -8,6 +8,29 @@ const readPage = path => readFileSync(new URL('../dist/' + path + '.html', impor
 const hasLink = (html, href) => html.includes(`href="${href.replaceAll('&','&amp;')}"`)
 const brief = (code, service) => `https://merarobotics.com/${code}/start?service=${service}&utm_source=warchocki.pl&utm_medium=referral#brief`
 
+test('agency and press citations point to the original and the published report in the reader’s language', () => {
+  const data = JSON.parse(readFileSync(new URL('../dist/campaign-evidence.json', import.meta.url)))
+  for (const [lang, canonical] of Object.entries(data.pages)) {
+    const slug = new URL(canonical).pathname.slice(1)
+    const html = readPage(slug)
+    const md = readFileSync(new URL('../dist/' + slug + '.md', import.meta.url), 'utf8')
+    const graphs = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].flatMap(match => JSON.parse(match[1])['@graph'] || [])
+    const citations = graphs.find(entity => entity['@type'] === 'WebPage')?.citation
+    assert.equal(citations.length, data.items.length)
+    assert.ok(hasLink(html, data.press[lang]) && md.includes(data.press[lang]))
+    for (const item of data.items) {
+      const citation = citations.find(c => c.url === item.source)
+      assert.equal(citation.publisher.name, item.publisher)
+      assert.ok(hasLink(html, item.source) && md.includes(item.source))
+      if (item.englishReport) {
+        assert.equal(citation.workTranslation.url, item.englishReport)
+        assert.ok(readPage(new URL(item.englishReport).pathname.slice(1)).includes('lang="en"'))
+        if (lang === 'en') assert.ok(hasLink(html, item.englishReport) && md.includes(item.englishReport))
+      } else assert.equal(citation.workTranslation, undefined)
+    }
+  }
+})
+
 test('company and app links keep the language on product pages and reports', () => {
   for (const code of LANG_CODES) {
     const prefix = code === 'pl' ? '' : code + '/'

@@ -11,8 +11,8 @@ export default function Footer() {
 
   return (
     <footer style={{ position: 'relative', padding: m ? '40px 0' : '64px 0', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
-      <div style={{ maxWidth: 1400, margin: '0 auto', padding: m ? '0 20px' : '0 48px' }}>
-        <div style={{ display: 'flex', flexDirection: m ? 'column' : 'row', alignItems: m ? 'flex-start' : 'center', justifyContent: 'space-between', gap: 20, marginBottom: 24 }}>
+      <div style={{ maxWidth: 1400, margin: '0 auto', padding: '0 clamp(20px,5vw,48px)' }}>
+        <div style={{ display: 'flex', flexDirection: m ? 'column' : 'row', flexWrap: 'wrap', alignItems: m ? 'flex-start' : 'center', justifyContent: 'space-between', gap: 20, marginBottom: 24 }}>
           <Link to={localizedPath('/', locale)} style={{ display: 'flex', alignItems: 'center' }}>
             <img src="/Layer_1 (1) 1.png" alt="Edward Warchocki" style={{ height: m ? 24 : 32, width: 'auto' }} />
           </Link>

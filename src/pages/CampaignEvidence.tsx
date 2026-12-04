@@ -24,11 +24,14 @@ export default function CampaignEvidence() {
         {item.image && <img src={item.image} alt="" width="360" height="230" loading="lazy" />}
         <div><p className="evidence-meta">{item.publisher} · {item.period[lang]}</p><h2>{item.title[lang]}</h2>
           <p>{item.finding[lang]}</p><p>{item.scope[lang]}</p>
-          <a href={item.source}>{en ? 'Open the source' : 'Otwórz źródło'} ↗</a>
+          {en && item.englishReport
+            ? <div className="evidence-links"><a href={item.englishReport} hrefLang="en">Read the report in English ↗</a><a href={item.source} hrefLang="pl">Original Polish report ↗</a></div>
+            : <a href={item.source}>{en ? 'Open the source' : 'Otwórz źródło'} ↗</a>}
         </div></article>)}
       <section><h2>{en ? 'Plan a campaign with Edward' : 'Zaplanuj kampanię z Edwardem'}</h2>
         <p>{en ? 'Tell us about the product, audience, intended channel and publication window. Indicate where the material will be reused and whether you need paid promotion rights.' : 'Podaj produkt, odbiorców, kanał publikacji i termin. Dodaj, gdzie marka chce później wykorzystać materiał i czy planuje płatną promocję.'}</p>
         <a href={brief}>{en ? 'Start a campaign brief' : 'Przygotuj brief kampanii'} ↗</a>
       </section>
+      <p><a href={evidence.press[lang]}>{en ? 'Press enquiries, image credits and editorial photos' : 'Kontakt dla redakcji, zdjęcia prasowe i zasady podpisu'} ↗</a></p>
     </main><Footer /></div>
 }
