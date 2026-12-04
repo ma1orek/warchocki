@@ -1,0 +1,30 @@
+{
+  "en": [
+    {
+      "title": "Launch a product on TikTok or Instagram",
+      "text": "We want [audience] to try [product]. Could Edward demonstrate [feature] in a short video for [channel] in [language]? We would like to publish during [dates] and direct viewers to [page or offer code]. Please quote filming, edits and publication separately. Suggest a way to report views and visits over [period]. We will track orders using [link or code]."
+    },
+    {
+      "title": "Film a demonstration at a trade show",
+      "text": "Our stand is at [show, venue, city, country] on [dates]. We would like Edward to demonstrate [product] at [times] in [languages] and invite interested visitors to [meeting point]. We also want [number] clips for [brand channels]. Can you confirm the dates and quote operator time, travel, filming and editing separately? Please indicate what access, space and permissions the venue needs to provide."
+    },
+    {
+      "title": "Use a video in paid ads",
+      "text": "We want to run [new video or link to existing clip] as paid ads on [channels] in [countries] for [period]. We need [aspect ratios, languages, subtitles] and would like to [edit or shorten the footage]. The advertiser is [brand]. The accounts running the ads belong to [brand, agency or creator]. Please specify the permitted uses, rights fee, required approvals and any limits on exclusivity or renewal."
+    }
+  ],
+  "pl": [
+    {
+      "title": "Premiera produktu na TikToku lub Instagramie",
+      "text": "Chcemy zachęcić [grupa odbiorców] do wypróbowania [produkt]. Czy Edward może w krótkim filmie pokazać [funkcja]? Planujemy publikację na [kanał] w języku [język] w terminie [daty]. Chcemy skierować widzów do [strona lub kod oferty]. Prosimy o osobną wycenę nagrania, montażu i publikacji oraz propozycję pomiaru wyświetleń i wizyt przez [okres]. Do pomiaru liczby zamówień wykorzystamy [link lub kod]."
+    },
+    {
+      "title": "Nagranie pokazu na stoisku targowym",
+      "text": "Wystawiamy się na [targi, obiekt, miasto, kraj] w dniach [daty]. Edward ma pokazać [produkt] o [godziny], rozmawiać w językach [lista] i zapraszać zainteresowanych do [miejsce spotkania]. Chcemy też otrzymać [liczba] filmów do publikacji na [kanały marki]. Prosimy o potwierdzenie terminów i osobną wycenę pracy operatora, dojazdu, nagrania i montażu. Jakiej przestrzeni, dostępu i zgód potrzebujemy od organizatora?"
+    },
+    {
+      "title": "Wykorzystanie filmu w płatnej reklamie",
+      "text": "Chcemy wykorzystać [nowe nagranie lub link do filmu] w płatnych reklamach na [kanały] w [kraje] przez [okres]. Potrzebujemy [proporcje obrazu, języki, napisy]. Planujemy [zmiany w montażu lub skróty]. Reklamodawcą jest [marka]. Reklamy będą emitowane z kont [marki, agencji lub twórcy]. Prosimy o zakres praw, koszt licencji, wymagane zgody oraz warunki wyłączności i przedłużenia."
+    }
+  ]
+}

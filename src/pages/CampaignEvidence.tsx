@@ -1,3 +1,5 @@
+import { useRef, useState } from 'react'
+import samples from '../data/campaignBriefs.json'
 import { useLocation } from 'react-router-dom'
 import evidence from '../data/campaignEvidence.json'
 import video from '../data/boarsVideo.json'
@@ -5,6 +7,30 @@ import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import './campaign-evidence.css'
 import { businessInquiry } from '../lib/i18n'
+
+function CampaignSample({ title, text, en }: { title: string; text: string; en: boolean }) {
+  const example = useRef<HTMLParagraphElement>(null)
+  const [message, setMessage] = useState('')
+
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(text)
+      setMessage(en ? 'Copied. Paste it into your enquiry.' : 'Skopiowano. Wklej tekst w formularzu.')
+    } catch {
+      if (example.current) window.getSelection()?.selectAllChildren(example.current)
+      setMessage(en ? 'Copy the text above manually.' : 'Skopiuj tekst powyżej ręcznie.')
+    }
+  }
+
+  return <details onToggle={() => setMessage('')}>
+    <summary>{title}</summary>
+    <p ref={example}>{text}</p>
+    {typeof window !== 'undefined' && <div className="evidence-actions">
+      <button type="button" onClick={copy}>{en ? 'Copy example' : 'Kopiuj wzór'}</button>
+      <span role="status">{message}</span>
+    </div>}
+  </details>
+}
 
 export default function CampaignEvidence() {
   const en = useLocation().pathname.startsWith('/en/')
@@ -32,6 +58,14 @@ export default function CampaignEvidence() {
         </div></article>)}
       <section><h2>{en ? 'Plan a campaign with Edward' : 'Zaplanuj kampanię z Edwardem'}</h2>
         <p>{en ? 'Tell us about the product, audience, intended channel and publication window. Indicate where the material will be reused and whether you need paid promotion rights.' : 'Podaj produkt, odbiorców, kanał publikacji i termin. Dodaj, gdzie marka chce później wykorzystać materiał i czy planuje płatną promocję.'}</p>
+        <div className="campaign-samples" id="briefs">
+          <h3>{en ? 'Example briefs' : 'Wzory zapytań'}</h3>
+          <p>{en ? 'Choose a format. Copy the example into the enquiry form and replace the text in brackets.' : 'Wybierz format. Wklej wzór w formularzu i uzupełnij pola w nawiasach.'}</p>
+          {samples[lang].map(sample => <CampaignSample key={sample.title} en={en} {...sample} />)}
+          <p><a href={en ? '/en/campaign-evidence.md' : '/zrodla-dla-marek.md'} download>
+            {en ? 'Download briefs and sources (.md)' : 'Pobierz wzory i źródła (.md)'}
+          </a></p>
+        </div>
         <a href={brief}>{en ? 'Start a campaign brief' : 'Przygotuj brief kampanii'} ↗</a>
       </section>
       <p><a href={evidence.press[lang]}>{en ? 'Press enquiries, image credits and editorial photos' : 'Kontakt dla redakcji, zdjęcia prasowe i zasady podpisu'} ↗</a></p>

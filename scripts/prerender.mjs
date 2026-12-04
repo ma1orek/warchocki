@@ -276,6 +276,7 @@ function pageHtml(page) {
   return html
 }
 
+const campaignBriefs = JSON.parse(readFileSync(join(root, 'src/data/campaignBriefs.json'), 'utf8'))
 const SUBS = subPaths(products)
 const evidence = JSON.parse(readFileSync(join(root, 'src/data/campaignEvidence.json'), 'utf8'))
 writeFileSync(join(dist, 'campaign-evidence.json'), JSON.stringify(evidence, null, 2) + '\n')
@@ -318,6 +319,8 @@ for (const page of PAGES) {
     writeFileSync(file.replace(/\.html$/, '.md'), [
       '# ' + page.title, abs(page.path), page.description, ...entries,
       `[${BOARS_VIDEO.pages[lang].title}](${abs(BOARS_VIDEO.pages[lang].path)})`,
+      lang === 'pl' ? '## Wzory zapytań' : '## Example briefs',
+      ...campaignBriefs[lang].map(({ title, text }) => '### ' + title + '\n\n' + text),
       '[' + (lang === 'pl' ? 'Przygotuj brief kampanii' : 'Start a campaign brief') + '](' +
       (lang === 'pl' ? SITE + '/wspolpraca?typ=reklama' : inquiryUrl('en', 'campaign')) + ')',
       '[' + (lang === 'pl' ? 'Kontakt i zdjęcia dla redakcji' : 'Press enquiries and editorial photos') + '](' + evidence.press[lang] + ')',

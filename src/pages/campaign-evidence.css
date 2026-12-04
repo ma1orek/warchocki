@@ -13,6 +13,15 @@
 .campaign-evidence article>div{max-width:44rem}
 .campaign-evidence article img{width:28%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:.25rem}
 @media(max-width:650px){.campaign-evidence article{display:block}.campaign-evidence article img{width:min(100%,26rem);margin-bottom:1rem}}
+.campaign-samples{max-width:44rem;margin:1.6rem 0;scroll-margin-top:7rem}
+.campaign-samples h3{margin:0;font-size:1.2rem}
+.campaign-samples details{border-top:1px solid #494741;padding:.85rem 0}
+.campaign-samples details:last-of-type{border-bottom:1px solid #494741}
+.campaign-samples summary{cursor:pointer;font-weight:600;line-height:1.45}
+.campaign-samples summary::marker{color:#f3d996}
+.campaign-samples summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.campaign-samples [role=status]{font-size:.93rem}
+@media print{.campaign-samples{display:none}}
 .evidence-actions{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
 .evidence-links{display:flex;flex-wrap:wrap;gap:.45rem 1.25rem}
 .evidence-actions button{background:#f3d996;color:#17140c;border:0;border-radius:.2rem;padding:.7rem 1rem;font:inherit;cursor:pointer}
