@@ -3,7 +3,7 @@ import { useRef, useState, type FormEvent, type FocusEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
-import { sendToCrm } from '../lib/crmInquiry'
+import { crmService, sendToCrm } from '../lib/crmInquiry'
 
 const TYPES = [
   { id: 'Urodziny', emoji: '🎂', desc: 'Przyjęcia urodzinowe, imprezy' },
@@ -21,7 +21,7 @@ const inputStyle = {
   background: 'rgba(255,255,255,0.03)',
   border: '1px solid rgba(255,255,255,0.1)',
   color: '#fff',
-  fontSize: 15,
+  fontSize: 16,
   fontFamily: "'Space Grotesk', sans-serif",
   outline: 'none',
   transition: 'border-color 0.2s ease',
@@ -42,6 +42,7 @@ export default function Wspolpraca() {
     if (subject === 'eventy') return 'Eventy'
     return subject === 'fan' ? 'Fan' : ''
   })
+  const isEvent = crmService(type)?.service === 'events'
   const [sending, setSending] = useState(false)
   const [sent, setSent] = useState(false)
   const [error, setError] = useState('')
@@ -58,6 +59,9 @@ export default function Wspolpraca() {
     setSending(true)
     setError('')
     const g = (k: string) => ((d.get(k) as string) || '').trim()
+    const city = g('Miasto wydarzenia')
+    const country = g('Kraj wydarzenia')
+    const place = [city, country].filter(Boolean).join(', ')
     const who = g('Nazwa firmy / organizacji') || `${g('Imię')} ${g('Nazwisko')}`.trim() || 'warchocki.pl'
     const stamp = new Date().toLocaleString('pl-PL', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' })
     const kat = (type || 'Ogólne').toUpperCase()
@@ -76,13 +80,13 @@ export default function Wspolpraca() {
         phone: g('Telefon'),
         email: g('email'),
         term: g('Termin / Data'),
-        message: g('Opis potrzeby'),
+        message: [place, g('Opis potrzeby')].filter(Boolean).join('\n'),
       }),
     }).catch(() => { /* rejestr opcjonalny, mail jest podstawą */ })
     // CRM MERA (19.11.2026): zapytania handlowe dostają rekord i zadanie w CRM ze źródłem „warchocki.pl” (lib/crmInquiry.ts).
     // Idzie równolegle z mailem; klient widzi sukces, gdy zadziała którakolwiek z dwóch dróg. Kategoria „Fan” zostaje przy mailu.
     const crm = sendToCrm({
-      type, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
+      type, city, country, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
       phone: g('Telefon'), email: g('email'), term: g('Termin / Data'), message: g('Opis potrzeby'),
     })
     let mailed = false
@@ -104,6 +108,7 @@ export default function Wspolpraca() {
           'Telefon': g('Telefon') || '—',
           email: g('email'),
           'Termin / Data': g('Termin / Data') || '—',
+          ...(place ? { 'Miejsce wydarzenia': place } : {}),
           'Opis potrzeby': g('Opis potrzeby'),
         }),
       })
@@ -195,31 +200,31 @@ export default function Wspolpraca() {
               <p style={sectionTitle}>2 · Dane kontaktowe</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 <div>
-                  <label style={label}>Nazwa firmy / organizacji</label>
-                  <input name="Nazwa firmy / organizacji" style={inputStyle} placeholder="np. Magiczna Księgarnia Sp. z o.o." onFocus={focusOn} onBlur={focusOff} />
+                  <label htmlFor="inquiry-organization" style={label}>Nazwa firmy / organizacji</label>
+                  <input id="inquiry-organization" autoComplete="organization" name="Nazwa firmy / organizacji" style={inputStyle} placeholder="np. Magiczna Księgarnia Sp. z o.o." onFocus={focusOn} onBlur={focusOff} />
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
                   <div>
-                    <label style={label}>Imię *</label>
-                    <input name="Imię" required style={inputStyle} placeholder="Imię" onFocus={focusOn} onBlur={focusOff} />
+                    <label htmlFor="inquiry-first-name" style={label}>Imię *</label>
+                    <input id="inquiry-first-name" autoComplete="given-name" name="Imię" required style={inputStyle} placeholder="Imię" onFocus={focusOn} onBlur={focusOff} />
                   </div>
                   <div>
-                    <label style={label}>Nazwisko *</label>
-                    <input name="Nazwisko" required style={inputStyle} placeholder="Nazwisko" onFocus={focusOn} onBlur={focusOff} />
+                    <label htmlFor="inquiry-last-name" style={label}>Nazwisko *</label>
+                    <input id="inquiry-last-name" autoComplete="family-name" name="Nazwisko" required style={inputStyle} placeholder="Nazwisko" onFocus={focusOn} onBlur={focusOff} />
                   </div>
                 </div>
                 <div>
-                  <label style={label}>Stanowisko</label>
-                  <input name="Stanowisko" style={inputStyle} placeholder="np. Marketing Manager" onFocus={focusOn} onBlur={focusOff} />
+                  <label htmlFor="inquiry-job" style={label}>Stanowisko</label>
+                  <input id="inquiry-job" autoComplete="organization-title" name="Stanowisko" style={inputStyle} placeholder="np. Marketing Manager" onFocus={focusOn} onBlur={focusOff} />
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
                   <div>
-                    <label style={label}>Telefon *</label>
-                    <input name="Telefon" type="tel" required style={inputStyle} placeholder="+48 600 000 000" onFocus={focusOn} onBlur={focusOff} />
+                    <label htmlFor="inquiry-phone" style={label}>Telefon *</label>
+                    <input id="inquiry-phone" autoComplete="tel" name="Telefon" type="tel" required style={inputStyle} placeholder="+48 600 000 000" onFocus={focusOn} onBlur={focusOff} />
                   </div>
                   <div>
-                    <label style={label}>E-mail *</label>
-                    <input name="email" type="email" required style={inputStyle} placeholder="kontakt@firma.pl" onFocus={focusOn} onBlur={focusOff} />
+                    <label htmlFor="inquiry-email" style={label}>E-mail *</label>
+                    <input id="inquiry-email" autoComplete="email" name="email" type="email" required style={inputStyle} placeholder="kontakt@firma.pl" onFocus={focusOn} onBlur={focusOff} />
                   </div>
                 </div>
               </div>
@@ -230,12 +235,24 @@ export default function Wspolpraca() {
               <p style={sectionTitle}>3 · Szczegóły</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 <div>
-                  <label style={label}>Termin / Data</label>
-                  <input name="Termin / Data" style={inputStyle} placeholder="np. 15 czerwca 2026 lub Q3" onFocus={focusOn} onBlur={focusOff} />
+                  <label htmlFor="inquiry-date" style={label}>Termin / Data</label>
+                  <input id="inquiry-date" autoComplete="off" name="Termin / Data" style={inputStyle} placeholder="dd.mm.rrrr lub wybrany miesiąc" onFocus={focusOn} onBlur={focusOff} />
                 </div>
+                {isEvent && (
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: 16 }}>
+                    <div>
+                      <label htmlFor="venue-city" style={label}>Miasto wydarzenia</label>
+                      <input id="venue-city" name="Miasto wydarzenia" maxLength={160} style={inputStyle} placeholder="np. Berlin" onFocus={focusOn} onBlur={focusOff} />
+                    </div>
+                    <div>
+                      <label htmlFor="venue-country" style={label}>Kraj wydarzenia</label>
+                      <input id="venue-country" name="Kraj wydarzenia" maxLength={80} style={inputStyle} placeholder="np. Niemcy" onFocus={focusOn} onBlur={focusOff} />
+                    </div>
+                  </div>
+                )}
                 <div>
-                  <label style={label}>Opisz czego potrzebujesz *</label>
-                  <textarea name="Opis potrzeby" required rows={5} style={{ ...inputStyle, resize: 'vertical' as const, minHeight: 130 }} placeholder="Opisz projekt, czego oczekujesz od Edwarda, co chcesz osiągnąć..." onFocus={focusOn} onBlur={focusOff} />
+                  <label htmlFor="inquiry-description" style={label}>Opisz, czego potrzebujesz *</label>
+                  <textarea id="inquiry-description" autoComplete="off" name="Opis potrzeby" required rows={5} style={{ ...inputStyle, resize: 'vertical' as const, minHeight: 130 }} placeholder="Opisz projekt, czego oczekujesz od Edwarda, co chcesz osiągnąć..." onFocus={focusOn} onBlur={focusOff} />
                 </div>
               </div>
             </div>
