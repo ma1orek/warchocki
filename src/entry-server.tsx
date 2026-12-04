@@ -6,6 +6,7 @@ import { StaticRouter } from 'react-router-dom'
 import { AppRoutes } from './App'
 
 export { products } from './lib/products'
+export { campaignServices } from './pages/PromocjaSocialMedia'
 
 export function render(url: string): string {
   return renderToString(

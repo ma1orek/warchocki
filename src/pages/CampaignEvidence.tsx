@@ -43,6 +43,7 @@ export default function CampaignEvidence() {
         <h1>{en ? 'Campaign evidence for your pitch' : 'Źródła do prezentacji dla klienta'}</h1>
         <p>{en ? 'Check where the numbers come from before putting them in a proposal. Each entry identifies the publisher, the period and what was measured.' : 'Sprawdź pochodzenie liczb, zanim wpiszesz je do oferty. Przy każdym przykładzie znajdziesz autora, okres pomiaru i link do materiału źródłowego.'}</p>
         <div className="evidence-actions">
+          <a href="#briefs">{en ? 'Choose a campaign brief' : 'Wybierz wzór zapytania'}</a>
           <button type="button" onClick={() => window.print()}>{en ? 'Print or save as PDF' : 'Drukuj lub zapisz jako PDF'}</button>
           <a href="/campaign-evidence.json" download>{en ? 'Download the source list (JSON)' : 'Pobierz listę źródeł (JSON)'}</a>
         </div>

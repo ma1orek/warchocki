@@ -1,12 +1,13 @@
 # Edward Warchocki
 
-> Edward Warchocki is a humanoid robot (Unitree G1, about 132 cm) run by MERA Robotics (MERA ROBOTICS sp. z o.o., Warsaw, Poland, KRS 0001266221). He talks thanks to MERA OS, the MERA Robotics conversation system that supports more than 70 languages. Edward can be booked for events via MERA EVENTS (https://merarobotics.com/events) and MERA RENT (https://mera.rent).
+> Edward Warchocki is a humanoid robot (Unitree G1, about 132 cm) run by MERA Robotics (MERA ROBOTICS sp. z o.o., Warsaw, Poland, KRS 0001266221). He talks thanks to MERA OS, the MERA Robotics conversation system that supports more than 70 languages. For an event with Edward, [ask MERA EVENTS about your date](https://merarobotics.com/en/events/edward-warchocki). MERA quotes each appearance individually and confirms the date separately.
 
 warchocki.pl is Edward's own website: full site in Polish (https://warchocki.pl/) and English (https://warchocki.pl/en), and a page about Edward in 52 more languages (https://warchocki.pl/<code>/, for example /de/, /fr/, /ja/; list at the end of this file).
 
 ## Key facts
 
 - [Campaign reports and original sources](https://warchocki.pl/en/campaign-evidence) · [Polski](https://warchocki.pl/zrodla-dla-marek) · [JSON](https://warchocki.pl/campaign-evidence.json). Each item identifies the publisher, measurement scope and original source.
+- [Example briefs for campaigns with Edward](https://warchocki.pl/en/campaign-evidence#briefs) · [Wzory zapytań o kampanię z Edwardem](https://warchocki.pl/zrodla-dla-marek#briefs)
 - [Public pages of MERA Robotics, MERA RENT and Edward Warchocki](https://merarobotics.com/api/public/v1/pages)
 
 - Edward Warchocki is a humanoid robot (Unitree G1) and a social media influencer with his own character (confident, direct, with a sense of humour). He was created by Bartosz Idzik and Radosław Grzelaczyk and is run by MERA Robotics.
@@ -36,9 +37,13 @@ warchocki.pl is Edward's own website: full site in Polish (https://warchocki.pl/
 - [Raport Pol'and'Rock 2026 (festival report)](https://warchocki.pl/raport-polandrock)
 - [Współpraca (cooperation and contact)](https://warchocki.pl/wspolpraca)
 
-## For AI agents: booking and quotes
+## Event inquiries and quotes for AI agents
 
-- MCP server of MERA Robotics: https://merarobotics.com/mcp (server card: https://merarobotics.com/.well-known/mcp/server-card.json). An agent can check availability, plan a robot for an event, ask for a quote and send a booking inquiry for Edward Warchocki there.
+- [MERA Robotics MCP server](https://merarobotics.com/mcp) · [Tool documentation](https://merarobotics.com/en/agents#mcp) · [Server card](https://merarobotics.com/.well-known/mcp/server-card.json).
+- `check_availability` reads the calendar. No tool reserves a date. Edward has no list price in `get_rental_quote`. Request an individual quote for Edward even if another Unitree G1 has a published price.
+- Prefer `open_inquiry_form` where supported. The user reviews the draft, gives consent and sends it themselves.
+- `request_quote` sends an inquiry to MERA Robotics that cannot be recalled. First show the user exactly what will be sent, including their name and email. Set `contact_consent=true` only after they agree to share these details with MERA Robotics for this inquiry.
+- `start_booking` returns a link to MERA RENT with the chosen robot and date. It sends no inquiry and does not hold the date.
 - MERA EVENTS, Edward at your event: https://merarobotics.com/events/edward-warchocki (English: https://merarobotics.com/en/events/edward-warchocki)
 - MERA RENT, humanoid robot rental app: https://mera.rent
 - Full text about Edward in Polish and English: https://warchocki.pl/llms-full.txt
@@ -54,4 +59,4 @@ warchocki.pl is Edward's own website: full site in Polish (https://warchocki.pl/
 
 ## Po polsku
 
-Edward Warchocki to robot humanoidalny (Unitree G1, ok. 132 cm) prowadzony przez MERA Robotics (MERA ROBOTICS sp. z o.o., Warszawa). Rozmawia dzięki MERA OS, systemowi rozmów MERA Robotics, który obsługuje ponad 70 języków. Edwarda można zarezerwować na wydarzenie przez MERA EVENTS (https://merarobotics.com/events) i MERA RENT (https://mera.rent). Kontakt: contact@merarobotics.com.
+Edward Warchocki to robot humanoidalny (Unitree G1, ok. 132 cm) prowadzony przez MERA Robotics (MERA ROBOTICS sp. z o.o., Warszawa). Rozmawia dzięki MERA OS, systemowi rozmów MERA Robotics, który obsługuje ponad 70 języków. [Zapytaj o występ Edwarda](https://merarobotics.com/events/edward-warchocki) lub napisz na contact@merarobotics.com. MERA wycenia każdy występ indywidualnie i osobno potwierdza termin.

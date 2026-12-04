@@ -17,7 +17,7 @@ const platforms = [
   { name: 'Facebook', desc: 'Posty, relacje z eventów, kampanie reklamowe z szerokim zasięgiem.' },
 ]
 
-const services = [
+export const campaignServices = [
   'Lokowanie produktu w filmikach Edwarda',
   'Dedykowane kampanie wiralowe na TikToku',
   'Sesje zdjęciowe z robotem influencerem',
@@ -37,13 +37,21 @@ export default function PromocjaSocialMedia() {
           <motion.p {...fadeUp(0.1)} style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.62)', marginBottom: 16 }}>
             Usługi
           </motion.p>
-          <motion.h1 {...fadeUp(0.2)} style={{ fontSize: 'clamp(32px, 5vw, 72px)', fontWeight: 700, letterSpacing: '-0.04em', marginBottom: 24 }}>
-            PROMOCJA SOCIAL MEDIA
+          <motion.h1 {...fadeUp(0.2)} style={{ fontSize: 'clamp(32px, 5vw, 72px)', fontWeight: 700, letterSpacing: '-0.04em', overflowWrap: 'anywhere', maxWidth: '20ch', marginBottom: 24 }}>
+            Kampanie marek z Edwardem Warchockim w social mediach
           </motion.h1>
           <motion.p {...fadeUp(0.3)} style={{ fontSize: 18, lineHeight: 1.7, color: 'rgba(255,255,255,0.62)', maxWidth: 600, marginBottom: 32 }}>
             Edward to influencer nowej ery. Około 3 miliardów wyświetleń miesięcznie mówi samo za siebie.
             Zasięgi, których nie da się kupić - ale można wynająć.
           </motion.p>
+          <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '12px 24px', marginBottom: 32 }}>
+            <a href="/wspolpraca?typ=reklama" style={{ display: 'inline-block', padding: '14px 22px', background: '#fff', color: '#111', fontWeight: 600 }}>
+              Zapytaj o współpracę
+            </a>
+            <a href="/raport-dino" style={{ paddingBlock: 12, textDecoration: 'underline', textUnderlineOffset: '0.25em' }}>
+              Raport kampanii DINO
+            </a>
+          </div>
           <motion.div {...fadeUp(0.4)}>
             <SocialLinks size="large" />
           </motion.div>
@@ -74,7 +82,7 @@ export default function PromocjaSocialMedia() {
             Co oferujemy
           </motion.h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 2 }}>
-            {services.map((s, i) => (
+            {campaignServices.map((s, i) => (
               <motion.div key={s} {...fadeUp(i * 0.05)} style={{ padding: '24px 40px', background: 'rgba(255,255,255,0.02)', border: '1px solid rgba(255,255,255,0.06)', display: 'flex', alignItems: 'center', gap: 16 }}>
                 <span style={{ color: 'rgba(255,255,255,0.62)', fontSize: 20 }}>&#x2192;</span>
                 <p style={{ fontSize: 16, fontWeight: 500 }}>{s}</p>

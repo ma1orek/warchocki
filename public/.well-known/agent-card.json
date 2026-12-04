@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
-  "name": "Edward Warchocki booking (MERA Robotics)",
-  "description": "Books Edward Warchocki, a humanoid robot (Unitree G1) and influencer run by MERA Robotics, for events across Europe: availability, event planning, quotes and booking inquiries. This agent is served by the MERA Robotics MCP server (Streamable HTTP, no A2A JSON-RPC endpoint): connect an MCP client to https://merarobotics.com/mcp. Server card: https://merarobotics.com/.well-known/mcp/server-card.json.",
+  "name": "Edward Warchocki event inquiries (MERA Robotics)",
+  "description": "Plan an event in Europe with Edward Warchocki, a Unitree G1 humanoid robot and influencer run by MERA Robotics. MERA quotes each appearance individually and confirms the date separately. No tool reserves a date. Connect an MCP client over Streamable HTTP to https://merarobotics.com/mcp. There is no A2A JSON-RPC endpoint. See https://merarobotics.com/.well-known/mcp/server-card.json.",
   "url": "https://merarobotics.com/mcp",
   "preferredTransport": "MCP",
   "version": "1.0.0",
-  "documentationUrl": "https://warchocki.pl/llms-full.txt",
+  "documentationUrl": "https://merarobotics.com/en/agents#mcp",
   "iconUrl": "https://warchocki.pl/favicon.svg",
   "provider": {
     "organization": "MERA Robotics (MERA ROBOTICS sp. z o.o.)",
@@ -22,7 +22,7 @@
     {
       "id": "check_availability",
       "name": "Check Edward's availability",
-      "description": "Checks whether Edward Warchocki or another MERA humanoid robot is available on a date and in a country (MCP tool check_availability).",
+      "description": "Reads the public MERA RENT calendar for the selected robot and dates. An open date still requires confirmation from MERA.",
       "tags": ["edward-warchocki", "humanoid-robot", "event", "availability"]
     },
     {
@@ -38,10 +38,22 @@
       "tags": ["quote", "rental", "mera-rent"]
     },
     {
+      "id": "open_inquiry_form",
+      "name": "Prepare an inquiry for Edward",
+      "description": "Prefer this tool where the client supports forms. It opens a draft. The user reviews the details, gives consent and sends the inquiry themselves.",
+      "tags": ["inquiry", "edward-warchocki", "mera-events"]
+    },
+    {
       "id": "request_quote",
-      "name": "Send a booking inquiry for Edward",
-      "description": "Sends an inquiry to the MERA Robotics team after the user has confirmed the details (MCP tools request_quote, open_inquiry_form, start_booking).",
+      "name": "Send an inquiry for Edward",
+      "description": "Sends an inquiry to MERA Robotics that cannot be recalled. First show the user the exact inquiry, including their name and email. Only send with contact_consent=true after they agree to share these details with MERA Robotics for this inquiry.",
       "tags": ["booking", "inquiry", "edward-warchocki", "mera-events"]
+    },
+    {
+      "id": "start_booking",
+      "name": "Continue in MERA RENT",
+      "description": "Returns a link to the rental app with the chosen robot and date. Edward requires an individual quote. This tool sends no inquiry and does not hold the date.",
+      "tags": ["booking", "mera-rent"]
     },
     {
       "id": "get_media_and_proof",

@@ -24,7 +24,7 @@ const T = { pl: texts('pl'), en: texts('en') }
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
-const { render, products } = await import(pathToFileURL(join(root, 'dist-ssr', 'entry-server.js')).href)
+const { render, products, campaignServices } = await import(pathToFileURL(join(root, 'dist-ssr', 'entry-server.js')).href)
 const template = readFileSync(join(dist, 'index.html'), 'utf8')
 
 const DASHES = /[\u2013\u2014]/
@@ -38,8 +38,8 @@ const PAGES = [
   ...Object.entries(BOARS_VIDEO.pages).map(([lang, page]) => ({
     ...page, lang, watch: true, alt: BOARS_VIDEO.pages[lang === 'pl' ? 'en' : 'pl'].path,
   })),
-  { path: '/zrodla-dla-marek', lang: 'pl', alt: '/en/campaign-evidence', evidence: true, title: 'Wyniki kampanii Edwarda Warchockiego i ich źródła', description: 'Raporty kampanii napojów Edwarda i wizyty na Pol’and’Rock Festival, okresy pomiaru i materiał Reuters. Źródła dla agencji i marek przygotowujących ofertę.' },
-  { path: '/en/campaign-evidence', lang: 'en', alt: '/zrodla-dla-marek', evidence: true, title: 'Edward Warchocki campaign results and sources', description: 'Reports on Edward’s drinks campaign and Pol’and’Rock Festival visit, measurement periods and Reuters coverage. Sources for agencies and brand planners.' },
+  { path: '/zrodla-dla-marek', lang: 'pl', alt: '/en/campaign-evidence', evidence: true, title: 'Wyniki kampanii Edwarda Warchockiego i ich źródła', description: 'Sprawdź wyniki kampanii DINO i wizyty Edwarda na Pol’and’Rock Festival. Skopiuj wzór zapytania o nagranie, publikację lub prawa do reklamy.' },
+  { path: '/en/campaign-evidence', lang: 'en', alt: '/zrodla-dla-marek', evidence: true, title: 'Edward Warchocki campaign results and sources', description: 'Check Edward’s DINO campaign and Pol’and’Rock Festival reports. Copy a brief for a product launch, trade show filming or paid video rights.' },
   // Strony główne: tytuł i opis z scripts/lang/pl.json i en.json (te same frazy co w pozostałych wersjach), pełny zestaw hreflang
   { path: '/', lang: 'pl', alt: '/en', cluster: true, title: T.pl.title, description: T.pl.description },
   { path: '/en', lang: 'en', alt: '/', cluster: true, title: T.en.title, description: T.en.description },
@@ -181,8 +181,8 @@ function jsonLd(page) {
 // ── Blok faktów (w #root, React go podmienia; widzą go boty bez JS i ludzie bez JS) ─────────────
 function factsBlock(lang, page) {
   const t = lang === 'en'
-    ? { h: 'Edward Warchocki and MERA Robotics', book: 'Book Edward for an event', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Edward’s profiles', contact: 'Contact', reuters: 'Reuters on Edward', aria: 'About Edward Warchocki', brands: 'Edward for brands: advertising campaigns and brand ambassador (MERA EVENTS)', promo: 'Campaigns with Edward on social media' }
-    : { h: 'Edward Warchocki i MERA Robotics', book: 'Zarezerwuj Edwarda na wydarzenie', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Profile Edwarda', contact: 'Kontakt', reuters: 'Reuters o Edwardzie', aria: 'O Edwardzie Warchockim', brands: 'Edward dla marek: kampanie reklamowe i ambasador marki (MERA EVENTS)', promo: 'Kampanie z Edwardem w social mediach' }
+    ? { h: 'Edward Warchocki and MERA Robotics', book: 'Ask about Edward for an event', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Edward’s profiles', contact: 'Contact', reuters: 'Reuters on Edward', aria: 'About Edward Warchocki', brands: 'Edward for brands: advertising campaigns and brand ambassador (MERA EVENTS)', promo: 'Campaigns with Edward on social media' }
+    : { h: 'Edward Warchocki i MERA Robotics', book: 'Zapytaj o udział Edwarda w wydarzeniu', mera: 'MERA Robotics', os: 'MERA OS', profiles: 'Profile Edwarda', contact: 'Kontakt', reuters: 'Reuters o Edwardzie', aria: 'O Edwardzie Warchockim', brands: 'Edward dla marek: kampanie reklamowe i ambasador marki (MERA EVENTS)', promo: 'Kampanie z Edwardem w social mediach' }
   const facts = (lang === 'en' ? FACTS.en : FACTS.pl).map((f) => `<li>${esc(f)}</li>`).join('')
   const company = meraDestinations(lang)
   const events = LANGS.find(entry => entry.code === lang)
@@ -390,6 +390,28 @@ for (const sp of SUBS) {
   }
 }
 
+// Ta sama oferta i ścieżka zapytania w HTML i Markdown w każdym opublikowanym języku.
+const campaignPath = '/promocja-social-media'
+for (const { L, path, tr } of READY[campaignPath]) {
+  const pl = L.code === 'pl'
+  const label = key => pl ? key : tr[key]
+  const form = pl ? abs('/wspolpraca?typ=reklama') : inquiryUrl(L.code, 'campaign')
+  const evidenceLink = pl ? '/zrodla-dla-marek' : '/en/campaign-evidence'
+  const report = langPath(L.code, '/raport-dino')
+  const lines = [
+    '# ' + label(byPath[campaignPath].trKey.title),
+    abs(path),
+    'MERA Robotics · Edward Warchocki',
+    campaignServices.map(service => '- ' + label(service)).join('\n'),
+    `[${label('Zapytaj o współpracę')}](${form})`,
+    `[${label('Raport kampanii DINO')}](${abs(report)})`,
+    `[${pl ? 'Źródła i wzory zapytań' : 'Sources and example briefs (EN)'}](${abs(evidenceLink)}#briefs)`,
+  ]
+  const file = join(dist, path.slice(1))
+  writeFileSync(file + '.md', lines.join('\n\n') + '\n')
+  writeFileSync(file + '.html', withMdLink(readFileSync(file + '.html', 'utf8'), L, path + '.md'))
+}
+
 // sitemap.xml: tylko adresy kanoniczne, z parami hreflang
 const today = new Date().toISOString().slice(0, 10)
 const canonicalPages = PAGES.filter((p) => p.canonical === p.path)
@@ -447,7 +469,9 @@ writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
     const book = MERA + (L.edward || L.events), rent = `${MERA_RENT}/${L.code}/`
     const pages = SUB_BASE.filter(([sp]) => READY[sp].some((x) => x.L.code === L.code)).map(([sp, name]) => {
       const tr = L.code === 'pl' ? null : subTexts(L.code)
-      return `- [${(tr && tr[name]) || name}](${abs(langPath(L.code, sp))})`
+      const url = abs(langPath(L.code, sp))
+      const md = sp === campaignPath ? ` · [Markdown](${url}.md)` : ''
+      return `- [${(tr && tr[name]) || name}](${url})${md}`
     })
     const md = [
       `# ${t.title}`,
@@ -571,9 +595,10 @@ writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
     '',
     'Source of facts: MERA Robotics (MERA ROBOTICS sp. z o.o., Warsaw, Poland). Short version: https://warchocki.pl/llms.txt',
     '',
-    '## Book Edward or get a quote (for AI agents)',
+    '## Request a quote for Edward',
     '',
-    '- MCP server of MERA Robotics: https://merarobotics.com/mcp (server card: https://merarobotics.com/.well-known/mcp/server-card.json): availability, event planning, quote and booking inquiry.',
+    '- MERA quotes each appearance by Edward individually and confirms the date separately. [MCP tools and consent requirements](https://merarobotics.com/en/agents#mcp) · [Server card](https://merarobotics.com/.well-known/mcp/server-card.json) · [MCP endpoint](https://merarobotics.com/mcp).',
+    '- [Brand campaign formats](https://warchocki.pl/en/promocja-social-media.md) · [Example briefs and measurement sources](https://warchocki.pl/en/campaign-evidence.md).',
     `- MERA EVENTS, Edward at your event: ${evEn} (Polish: ${ev})`,
     '- MERA RENT, humanoid robot rental app: https://mera.rent',
     `- Contact: ${ORG.email}`,
@@ -678,8 +703,8 @@ appendFileSync(join(dist, 'llms.txt'), `\nEvery page of warchocki.pl (services, 
 console.log(`prerender: ${PAGES.length} stron React, ${READY_LANGS.length - 2} stron językowych, ${subWritten} podstron w językach, sitemap: ${urls.length} adresów`)
 
 function mdFile(L) { return L.code === 'pl' ? '/index.md' : L.code === 'en' ? '/en.md' : `/${L.code}/index.md` }
-function withMdLink(html, L) {
-  const tag = `<link rel="alternate" type="text/markdown" href="${SITE}${mdFile(L)}" />`
+function withMdLink(html, L, path = mdFile(L)) {
+  const tag = `<link rel="alternate" type="text/markdown" href="${SITE}${path}" />`
   if (html.includes(tag)) return html
   const out = html.replace(/(<link rel="canonical" href="[^"]*" \/>)/, `$1\n    ${tag}`)
   if (out === html) throw new Error(`prerender: brak canonical przy wstawianiu Markdown (${L.code})`)

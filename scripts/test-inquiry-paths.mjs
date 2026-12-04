@@ -80,6 +80,21 @@ test('campaign and event pages point to their own briefs in every published lang
   }
 })
 
+test('campaign Markdown leads to the same local report and inquiry as the page', () => {
+  for (const code of LANG_CODES) {
+    const base = code === 'pl' ? '' : code + '/'
+    const page = base + 'promocja-social-media'
+    const html = readPage(page)
+    const md = readFileSync(new URL('../dist/' + page + '.md', import.meta.url), 'utf8')
+    const form = code === 'pl' ? 'https://warchocki.pl/wspolpraca?typ=reklama' : brief(code, 'campaign')
+    assert.ok(hasLink(html, 'https://warchocki.pl/' + page + '.md'), code)
+    assert.ok(md.includes(form), code)
+    assert.ok(md.includes('https://warchocki.pl/' + base + 'raport-dino'), code)
+    assert.ok(hasLink(html, '/' + base + 'raport-dino'), code)
+    assert.doesNotMatch(md, /undefined|\{\{/, code)
+  }
+})
+
 test('Polish leads use the existing form and generic English enquiries retain a choice of services', () => {
   assert.ok(hasLink(readPage('promocja-social-media'), '/wspolpraca?typ=reklama'))
   assert.ok(hasLink(readPage('wynajem-edwarda'), '/wspolpraca?typ=eventy'))
