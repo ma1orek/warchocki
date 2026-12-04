@@ -28,6 +28,7 @@ export default function WarsawVideo() {
         </div>
         <h2>{en ? 'Cite the original' : 'Jak podpisać źródło'}</h2>
         <p>{page.credit}</p>
+        <div className="video-links"><a href={page.reuseInquiry}>{page.reuseLabel} ↗</a></div>
         <p>{page.reuse}</p>
         <div className="video-links">
           <a href={evidence.press[locale]}>{en ? 'Press contact and photos' : 'Kontakt i zdjęcia dla redakcji'} ↗</a>

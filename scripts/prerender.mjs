@@ -302,7 +302,7 @@ for (const page of PAGES) {
       '# ' + page.title, abs(page.path), page.description,
       `[${page.credit}](${BOARS_VIDEO.url})`,
       `[Reuters](${evidence.items.find(item => item.id === 'reuters').source})`,
-      page.reuse,
+      `[${page.reuseLabel}](${page.reuseInquiry}) ${page.reuse}`,
       `[${lang === 'pl' ? 'Kontakt dla redakcji' : 'Press contact'}](${evidence.press[lang]})`,
       `[${lang === 'pl' ? 'Kampania z Edwardem' : 'Campaign with Edward'}](${campaign})`,
     ].join('\n\n') + '\n')

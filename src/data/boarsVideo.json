@@ -12,16 +12,20 @@
       "title": "Robot Edward Warchocki przegania dziki w Warszawie",
       "description": "Oryginalny film z kanału Edwarda Warchockiego, robota Unitree G1 obsługiwanego przez MERA Robotics. Dwa dni później nagranie z Warszawy opublikowała agencja Reuters.",
       "date": "12 kwietnia 2026",
-      "credit": "Edward Warchocki, „zaganiam dziki do lasu”, YouTube, 12 kwietnia 2026.",
-      "reuse": "W sprawie wykorzystania filmu napisz do MERA Robotics. Podaj fragment, miejsce publikacji i planowany termin."
+      "credit": "Edward Warchocki (MERA Robotics), „zaganiam dziki do lasu”, YouTube, 12 kwietnia 2026.",
+      "reuse": "Podaj fragment nagrania, miejsce publikacji i planowany termin.",
+      "reuseLabel": "Zapytaj MERA Robotics o zgodę na użycie filmu",
+      "reuseInquiry": "https://merarobotics.com/start?service=media&utm_source=warchocki.pl&utm_medium=referral&utm_campaign=warsaw-video#brief"
     },
     "en": {
       "path": "/en/video/warsaw-robot-wild-boars",
       "title": "Edward Warchocki, the robot that chased wild boars in Warsaw",
       "description": "Watch the original clip from Edward Warchocki, a Unitree G1 humanoid robot operated by MERA Robotics. Reuters published its coverage from Warsaw two days later.",
       "date": "12 April 2026",
-      "credit": "Edward Warchocki, “zaganiam dziki do lasu”, YouTube, 12 April 2026.",
-      "reuse": "For reuse of the original clip, contact MERA Robotics with the excerpt, publication channel and proposed date."
+      "credit": "Edward Warchocki (MERA Robotics), “zaganiam dziki do lasu”, YouTube, 12 April 2026.",
+      "reuse": "Include the excerpt, where you plan to publish it and the proposed date.",
+      "reuseLabel": "Ask MERA Robotics for permission to use the clip",
+      "reuseInquiry": "https://merarobotics.com/en/start?service=media&utm_source=warchocki.pl&utm_medium=referral&utm_campaign=warsaw-video#brief"
     }
   }
 }
