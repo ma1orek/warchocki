@@ -42,8 +42,8 @@ export const VIDEO_ID = `${SITE}/#film-dziki`
 export function videoNode(t) {
   return {
     '@type': 'VideoObject', '@id': VIDEO_ID, name: t.videoName, description: t.videoDesc,
-    thumbnailUrl: [BOARS_VIDEO.thumbnail], uploadDate: BOARS_VIDEO.uploadDate, duration: BOARS_VIDEO.duration,
-    contentUrl: BOARS_VIDEO.url, embedUrl: BOARS_VIDEO.embed, inLanguage: 'pl', about: { '@id': EDWARD_ID },
+    thumbnailUrl: [BOARS_VIDEO.thumbnail], uploadDate: BOARS_VIDEO.uploadDate, duration: `PT${BOARS_VIDEO.seconds}S`,
+    url: BOARS_VIDEO.url, embedUrl: BOARS_VIDEO.embed, inLanguage: 'pl', about: { '@id': EDWARD_ID },
     contentLocation: { '@type': 'Place', name: 'Warszawa, Polska' },
   }
 }
@@ -166,7 +166,7 @@ export function langPage(L, t, orgNode, websiteNode, subNav = '') {
         <img src="/tlumy/tlum-01-600.webp" width="600" height="750" alt="${esc(t.imgAlt)}" fetchpriority="high" />
       </div>
       <section class="s" id="film"><div class="w vid">
-        <a class="th" href="${BOARS_VIDEO.url}" rel="noopener"><img src="${BOARS_VIDEO.thumbnail}" width="480" height="360" alt="${esc(t.videoName)}" loading="lazy" /><span aria-hidden="true">▶</span></a>
+        <a class="th" href="${BOARS_VIDEO.pages.en.path}" hreflang="en"><img src="${BOARS_VIDEO.thumbnail}" width="480" height="360" alt="${esc(t.videoName)}" loading="lazy" /><span aria-hidden="true">▶</span></a>
         <div>
           <h2>${esc(t.videoH)}</h2>
           <p>${esc(t.videoP)}</p>

@@ -1,4 +1,5 @@
 import { meraDestinations } from '../lib/mera-destinations.mjs'
+import video from '../data/boarsVideo.json'
 import SocialLinks from './SocialLinks'
 import { Link } from 'react-router-dom'
 import useIsMobile from '../hooks/useIsMobile'
@@ -22,6 +23,9 @@ export default function Footer() {
         <div style={{ display: 'flex', flexDirection: m ? 'column' : 'row', alignItems: m ? 'flex-start' : 'center', justifyContent: 'space-between', gap: 12, paddingTop: 20, borderTop: '1px solid rgba(255,255,255,0.06)' }}>
           <div>
             <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)' }}>&copy; 2026 WARCHOCKI.PL</p>
+            <p style={{ marginTop: 6, fontSize: 13 }}><a href={video.pages[locale].path}>
+              {locale === 'en' ? 'Warsaw wild boar video' : 'Film z dzikami w Warszawie'}
+            </a></p>
             <p style={{ marginTop: 6, fontSize: 13 }}><a href={locale === 'en' ? '/en/campaign-evidence' : '/zrodla-dla-marek'}>
               {locale === 'en' ? 'Campaign results and sources' : 'Wyniki kampanii i źródła'}
             </a></p>

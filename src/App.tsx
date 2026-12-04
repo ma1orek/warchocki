@@ -5,6 +5,8 @@ import WynajemEdwarda from './pages/WynajemEdwarda'
 import WynajemRobotow from './pages/WynajemRobotow'
 import PromocjaSocialMedia from './pages/PromocjaSocialMedia'
 import CampaignEvidence from './pages/CampaignEvidence'
+import WarsawVideo from './pages/WarsawVideo'
+import video from './data/boarsVideo.json'
 import ProduktyPage from './pages/ProduktyPage'
 import ProduktPage from './pages/ProduktPage'
 import RaportDino from './pages/RaportDino'
@@ -36,6 +38,8 @@ export function AppRoutes() {
         <Route path="/wynajem-edwarda" element={<WynajemEdwarda />} />
         <Route path="/wynajem-robotow" element={<WynajemRobotow />} />
         <Route path="/promocja-social-media" element={<PromocjaSocialMedia />} />
+        <Route path={video.pages.pl.path} element={<WarsawVideo />} />
+        <Route path={video.pages.en.path} element={<WarsawVideo />} />
         <Route path="/zrodla-dla-marek" element={<CampaignEvidence />} />
         <Route path="/en/campaign-evidence" element={<CampaignEvidence />} />
         <Route path="/produkty" element={<ProduktyPage />} />

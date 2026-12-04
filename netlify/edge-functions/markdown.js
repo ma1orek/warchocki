@@ -10,9 +10,9 @@ const wantsMarkdown = (accept) => {
   return html < 0 || md < html
 }
 
-const evidencePaths = ['/zrodla-dla-marek', '/en/campaign-evidence']
+const articlePaths = ['/zrodla-dla-marek', '/en/campaign-evidence', '/film/robot-i-dziki-w-warszawie', '/en/video/warsaw-robot-wild-boars']
 const mdPathOf = (p) => {
-  if (evidencePaths.includes(p)) return p + '.md'
+  if (articlePaths.includes(p)) return p + '.md'
   if (p === '/') return '/index.md'
   if (p === '/en') return '/en.md'
   const code = p.split('/').filter(Boolean)[0]
@@ -24,7 +24,7 @@ export default async (request, context) => {
     const url = new URL(request.url)
     const res = await fetch(new URL(mdPathOf(url.pathname), url.origin))
     if (res.ok) {
-      const needsSlash = !evidencePaths.includes(url.pathname) && url.pathname.length > 1 && !url.pathname.endsWith('/') && url.pathname !== '/en'
+      const needsSlash = !articlePaths.includes(url.pathname) && url.pathname.length > 1 && !url.pathname.endsWith('/') && url.pathname !== '/en'
       const canonical = needsSlash ? url.pathname + '/' : url.pathname
       return new Response(res.body, {
         status: 200,
@@ -43,5 +43,5 @@ export default async (request, context) => {
 }
 
 export const config = {
-  path: ["/zrodla-dla-marek","/en/campaign-evidence","/","/en","/de","/de/","/fr","/fr/","/it","/it/","/es","/es/","/nl","/nl/","/pt","/pt/","/sv","/sv/","/da","/da/","/no","/no/","/fi","/fi/","/et","/et/","/lv","/lv/","/lt","/lt/","/uk","/uk/","/cs","/cs/","/sk","/sk/","/hu","/hu/","/ro","/ro/","/bg","/bg/","/hr","/hr/","/sl","/sl/","/el","/el/","/ca","/ca/","/eu","/eu/","/gl","/gl/","/cy","/cy/","/ga","/ga/","/mt","/mt/","/lb","/lb/","/is","/is/","/tr","/tr/","/sq","/sq/","/sr","/sr/","/bs","/bs/","/mk","/mk/","/ka","/ka/","/hy","/hy/","/az","/az/","/ru","/ru/","/ar","/ar/","/he","/he/","/zh","/zh/","/ja","/ja/","/ko","/ko/","/hi","/hi/","/id","/id/","/ms","/ms/","/th","/th/","/vi","/vi/","/en-us","/en-us/","/es-la","/es-la/","/pt-br","/pt-br/"],
+  path: ["/film/robot-i-dziki-w-warszawie","/en/video/warsaw-robot-wild-boars","/zrodla-dla-marek","/en/campaign-evidence","/","/en","/de","/de/","/fr","/fr/","/it","/it/","/es","/es/","/nl","/nl/","/pt","/pt/","/sv","/sv/","/da","/da/","/no","/no/","/fi","/fi/","/et","/et/","/lv","/lv/","/lt","/lt/","/uk","/uk/","/cs","/cs/","/sk","/sk/","/hu","/hu/","/ro","/ro/","/bg","/bg/","/hr","/hr/","/sl","/sl/","/el","/el/","/ca","/ca/","/eu","/eu/","/gl","/gl/","/cy","/cy/","/ga","/ga/","/mt","/mt/","/lb","/lb/","/is","/is/","/tr","/tr/","/sq","/sq/","/sr","/sr/","/bs","/bs/","/mk","/mk/","/ka","/ka/","/hy","/hy/","/az","/az/","/ru","/ru/","/ar","/ar/","/he","/he/","/zh","/zh/","/ja","/ja/","/ko","/ko/","/hi","/hi/","/id","/id/","/ms","/ms/","/th","/th/","/vi","/vi/","/en-us","/en-us/","/es-la","/es-la/","/pt-br","/pt-br/"],
 }

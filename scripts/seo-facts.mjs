@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 // Fakty o Edwardzie i MERA Robotics dla prerenderu, JSON-LD i llms.txt.
 // ŹRÓDŁO: C:\Users\idzik\merarobotics\netlify\functions\lib\seo-facts.mjs (ORG, EDWARD_ENTITY, F7, F11, F12, F30-F35, F38).
 // Kopia, bo build warchocki.pl (GitHub Action) nie ma repo merarobotics. Zmiana faktu = najpierw tam, potem tutaj.
@@ -11,15 +12,7 @@ export const MERA_RENT = 'https://mera.rent'
 export const MERA_OS = 'https://merarobotics.com/aplikacja/'
 export const REUTERS = 'https://x.com/Reuters/status/2044092064657199303'
 // Film z dzikami (F12) na kanale YouTube Edwarda: „zaganiam dziki do lasu”, dane z YouTube (20.11.2026)
-export const BOARS_VIDEO = {
-  id: 'cLPW4AHcLdA',
-  url: 'https://www.youtube.com/shorts/cLPW4AHcLdA',
-  embed: 'https://www.youtube.com/embed/cLPW4AHcLdA',
-  thumbnail: 'https://i.ytimg.com/vi/cLPW4AHcLdA/hqdefault.jpg',
-  uploadDate: '2026-04-12T05:20:49-07:00',
-  duration: 'PT26S',
-  title: 'zaganiam dziki do lasu',
-}
+export const BOARS_VIDEO = JSON.parse(readFileSync(new URL('../src/data/boarsVideo.json', import.meta.url), 'utf8'))
 
 export const ORG = {
   name: 'MERA Robotics',

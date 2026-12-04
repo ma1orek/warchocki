@@ -1,5 +1,6 @@
 import { useLocation } from 'react-router-dom'
 import evidence from '../data/campaignEvidence.json'
+import video from '../data/boarsVideo.json'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import './campaign-evidence.css'
@@ -27,6 +28,7 @@ export default function CampaignEvidence() {
           {en && item.englishReport
             ? <div className="evidence-links"><a href={item.englishReport} hrefLang="en">Read the report in English ↗</a><a href={item.source} hrefLang="pl">Original Polish report ↗</a></div>
             : <a href={item.source}>{en ? 'Open the source' : 'Otwórz źródło'} ↗</a>}
+          {item.id === 'reuters' && <p><a href={video.pages[lang].path}>{en ? 'Watch Edward’s original clip' : 'Obejrzyj oryginalny film Edwarda'}</a></p>}
         </div></article>)}
       <section><h2>{en ? 'Plan a campaign with Edward' : 'Zaplanuj kampanię z Edwardem'}</h2>
         <p>{en ? 'Tell us about the product, audience, intended channel and publication window. Indicate where the material will be reused and whether you need paid promotion rights.' : 'Podaj produkt, odbiorców, kanał publikacji i termin. Dodaj, gdzie marka chce później wykorzystać materiał i czy planuje płatną promocję.'}</p>

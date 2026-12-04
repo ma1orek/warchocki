@@ -35,6 +35,9 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 // lang = język treści strony; canonical = adres kanoniczny (aliasy i angielskie adresy z polską treścią
 // wskazują polską wersję); alt = para pl/en dla hreflang (tylko strony przetłumaczone).
 const PAGES = [
+  ...Object.entries(BOARS_VIDEO.pages).map(([lang, page]) => ({
+    ...page, lang, watch: true, alt: BOARS_VIDEO.pages[lang === 'pl' ? 'en' : 'pl'].path,
+  })),
   { path: '/zrodla-dla-marek', lang: 'pl', alt: '/en/campaign-evidence', evidence: true, title: 'Wyniki kampanii Edwarda Warchockiego i ich źródła', description: 'Raporty kampanii napojów Edwarda i wizyty na Pol’and’Rock Festival, okresy pomiaru i materiał Reuters. Źródła dla agencji i marek przygotowujących ofertę.' },
   { path: '/en/campaign-evidence', lang: 'en', alt: '/zrodla-dla-marek', evidence: true, title: 'Edward Warchocki campaign results and sources', description: 'Reports on Edward’s drinks campaign and Pol’and’Rock Festival visit, measurement periods and Reuters coverage. Sources for agencies and brand planners.' },
   // Strony główne: tytuł i opis z scripts/lang/pl.json i en.json (te same frazy co w pozostałych wersjach), pełny zestaw hreflang
@@ -162,6 +165,11 @@ function jsonLd(page) {
       ...(item.englishReport ? { inLanguage: 'pl', workTranslation: { '@type': 'Report', url: item.englishReport, inLanguage: 'en' } } : {}),
     }))
   }
+  if (page.watch) {
+    webpage.mainEntity = { '@id': VIDEO_ID }
+    graph.push({ ...videoNode(T[lang]), name: page.title, description: page.description,
+      mainEntityOfPage: { '@id': webpage['@id'] }, sameAs: BOARS_VIDEO.url, url: webpage.url })
+  }
   // Strony główne: film z dzikami i FAQ (widoczne w bloku faktów #o-edwardzie)
   if (page.cluster) {
     webpage.video = { '@id': VIDEO_ID }
@@ -215,19 +223,23 @@ function head(page) {
   const tags = [
     `<link rel="canonical" href="${url}" />`,
     `<meta name="robots" content="index, follow, max-image-preview:large" />`,
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${page.watch ? 'video.other' : 'website'}" />`,
     `<meta property="og:site_name" content="warchocki.pl" />`,
     `<meta property="og:locale" content="${page.lang === 'en' ? 'en_US' : 'pl_PL'}" />`,
     `<meta property="og:title" content="${esc(page.title)}" />`,
     `<meta property="og:description" content="${esc(page.description)}" />`,
     `<meta property="og:url" content="${url}" />`,
-    `<meta property="og:image" content="${SITE}/tlumy/tlum-01.webp" />`,
+    `<meta property="og:image" content="${page.watch ? BOARS_VIDEO.thumbnail : SITE + '/tlumy/tlum-01.webp'}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:site" content="@edwardwarchocki" />`,
     `<link rel="author" href="${MERA}" />`,
   ]
   // Strony główne React: obraz LCP (blok „Wynajmij mnie”) pobierany od razu, z tym samym srcset co w RentEdward.tsx
   if (page.cluster) tags.push('<link rel="preload" as="image" href="/tlumy/tlum-01.webp" imagesrcset="/tlumy/tlum-01-480.webp 480w, /tlumy/tlum-01-600.webp 600w, /tlumy/tlum-01-720.webp 720w, /tlumy/tlum-01.webp 961w" imagesizes="(max-width: 900px) 100vw, 50vw" fetchpriority="high" />')
+  if (page.watch) {
+    tags.push(`<link rel="alternate" type="text/markdown" href="${url}.md" />`,
+      `<meta property="og:video" content="${BOARS_VIDEO.embed}" />`)
+  }
   if (page.evidence) {
     tags.push(`<link rel="alternate" type="application/json" href="${SITE}/campaign-evidence.json" />`,
       `<link rel="alternate" type="text/markdown" href="${url}.md" />`)
@@ -283,6 +295,18 @@ for (const page of PAGES) {
   const file = page.path === '/' ? join(dist, 'index.html') : join(dist, `${page.path.slice(1)}.html`)
   mkdirSync(dirname(file), { recursive: true })
   writeFileSync(file, html)
+  if (page.watch) {
+    const { lang } = page
+    const campaign = lang === 'pl' ? SITE + '/wspolpraca?typ=reklama' : inquiryUrl('en', 'campaign')
+    writeFileSync(file.replace(/\.html$/, '.md'), [
+      '# ' + page.title, abs(page.path), page.description,
+      `[${page.credit}](${BOARS_VIDEO.url})`,
+      `[Reuters](${evidence.items.find(item => item.id === 'reuters').source})`,
+      page.reuse,
+      `[${lang === 'pl' ? 'Kontakt dla redakcji' : 'Press contact'}](${evidence.press[lang]})`,
+      `[${lang === 'pl' ? 'Kampania z Edwardem' : 'Campaign with Edward'}](${campaign})`,
+    ].join('\n\n') + '\n')
+  }
   if (page.evidence) {
     const lang = page.lang
     const entries = evidence.items.map(item => [
@@ -293,6 +317,7 @@ for (const page of PAGES) {
     ].filter(Boolean).join('\n\n'))
     writeFileSync(file.replace(/\.html$/, '.md'), [
       '# ' + page.title, abs(page.path), page.description, ...entries,
+      `[${BOARS_VIDEO.pages[lang].title}](${abs(BOARS_VIDEO.pages[lang].path)})`,
       '[' + (lang === 'pl' ? 'Przygotuj brief kampanii' : 'Start a campaign brief') + '](' +
       (lang === 'pl' ? SITE + '/wspolpraca?typ=reklama' : inquiryUrl('en', 'campaign')) + ')',
       '[' + (lang === 'pl' ? 'Kontakt i zdjęcia dla redakcji' : 'Press enquiries and editorial photos') + '](' + evidence.press[lang] + ')',
@@ -366,11 +391,20 @@ for (const sp of SUBS) {
 const today = new Date().toISOString().slice(0, 10)
 const canonicalPages = PAGES.filter((p) => p.canonical === p.path)
 const urls = canonicalPages.map((p) => {
+  const video = p.watch ? `
+    <video:video>
+      <video:thumbnail_loc>${BOARS_VIDEO.thumbnail}</video:thumbnail_loc>
+      <video:title>${esc(p.title)}</video:title>
+      <video:description>${esc(p.description)}</video:description>
+      <video:player_loc>${BOARS_VIDEO.embed}</video:player_loc>
+      <video:duration>${BOARS_VIDEO.seconds}</video:duration>
+      <video:publication_date>${BOARS_VIDEO.uploadDate}</video:publication_date>
+    </video:video>` : ''
   const sk = subKey(p.path)
   const alt = sk ? subHreflangSitemap(sk) : p.cluster ? hreflangSitemap() : p.alt
     ? `\n    <xhtml:link rel="alternate" hreflang="${p.lang}" href="${abs(p.path)}"/>\n    <xhtml:link rel="alternate" hreflang="${p.lang === 'pl' ? 'en' : 'pl'}" href="${abs(p.alt)}"/>`
     : ''
-  return `  <url>\n    <loc>${abs(p.path)}</loc>\n    <lastmod>${today}</lastmod>${alt}\n  </url>`
+  return `  <url>\n    <loc>${abs(p.path)}</loc>\n    <lastmod>${today}</lastmod>${alt}${video}\n  </url>`
 })
 // Strony językowe /<kod>/ (statyczny HTML, każda z pełnym zestawem hreflang)
 const missing = STATIC_LANGS.filter((L) => !texts(L.code)).map((L) => L.code)
@@ -393,10 +427,13 @@ for (const sp of SUBS) for (const x of READY[sp].filter((y) => y.html)) {
   urls.push(`  <url>\n    <loc>${abs(x.path)}</loc>\n    <lastmod>${today}</lastmod>${subHreflangSitemap(sp)}\n  </url>`)
 }
 
+appendFileSync(join(dist, 'llms.txt'), '\n## Warsaw video and credits\n\n' +
+  Object.values(BOARS_VIDEO.pages).map(p => `- [${p.title}](${abs(p.path)}) · [Markdown](${abs(p.path)}.md)`).join('\n') + '\n')
+
 // llms.txt: lista wersji językowych
 appendFileSync(join(dist, 'llms.txt'), `\n## Edward Warchocki in ${READY_LANGS.length} languages\n\n` + READY_LANGS.map((L) => `- [${L.enName} (${L.name})](${abs(L.path)}): ${texts(L.code).title}`).join('\n') + '\n')
 
-writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`)
+writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n${urls.join('\n')}\n</urlset>\n`)
 
 // ── Markdown stron głównych (21.11.2026, dla agentów): /index.md, /en.md, /<kod>/index.md ─────────────────
 // Ten sam tekst co strona (scripts/lang/<kod>.json), w <head> <link rel="alternate" type="text/markdown">,
@@ -420,6 +457,7 @@ writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
       '',
       t.videoP,
       '',
+      `[${t.videoH}](${abs(BOARS_VIDEO.pages[L.code === 'pl' ? 'pl' : 'en'].path)})`,
       `[${t.videoCta}](${BOARS_VIDEO.url})`,
       '',
       `## ${t.reachH}`,

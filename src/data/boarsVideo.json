@@ -1,0 +1,27 @@
+{
+  "id": "cLPW4AHcLdA",
+  "url": "https://www.youtube.com/shorts/cLPW4AHcLdA",
+  "embed": "https://www.youtube-nocookie.com/embed/cLPW4AHcLdA",
+  "thumbnail": "https://i.ytimg.com/vi/cLPW4AHcLdA/maxresdefault.jpg",
+  "uploadDate": "2026-04-12T05:20:49-07:00",
+  "seconds": 26,
+  "title": "zaganiam dziki do lasu",
+  "pages": {
+    "pl": {
+      "path": "/film/robot-i-dziki-w-warszawie",
+      "title": "Robot Edward Warchocki przegania dziki w Warszawie",
+      "description": "Oryginalny film z kanału Edwarda Warchockiego, robota Unitree G1 obsługiwanego przez MERA Robotics. Dwa dni później nagranie z Warszawy opublikowała agencja Reuters.",
+      "date": "12 kwietnia 2026",
+      "credit": "Edward Warchocki, „zaganiam dziki do lasu”, YouTube, 12 kwietnia 2026.",
+      "reuse": "W sprawie wykorzystania filmu napisz do MERA Robotics. Podaj fragment, miejsce publikacji i planowany termin."
+    },
+    "en": {
+      "path": "/en/video/warsaw-robot-wild-boars",
+      "title": "Edward Warchocki, the robot that chased wild boars in Warsaw",
+      "description": "Watch the original clip from Edward Warchocki, a Unitree G1 humanoid robot operated by MERA Robotics. Reuters published its coverage from Warsaw two days later.",
+      "date": "12 April 2026",
+      "credit": "Edward Warchocki, “zaganiam dziki do lasu”, YouTube, 12 April 2026.",
+      "reuse": "For reuse of the original clip, contact MERA Robotics with the excerpt, publication channel and proposed date."
+    }
+  }
+}

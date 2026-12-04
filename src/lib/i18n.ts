@@ -1,3 +1,4 @@
+import video from '../data/boarsVideo.json'
 import { useLocation } from 'react-router-dom'
 
 export type Locale = 'pl' | 'en'
@@ -290,6 +291,8 @@ export function useT() {
   const otherLocale: Locale = locale === 'pl' ? 'en' : 'pl'
   const restPath = locale === 'en' ? pathname.replace(/^\/en/, '') || '/' : pathname
   const alternateSlugs: Record<string, string> = {
+    [video.pages.pl.path]: video.pages.en.path,
+    [video.pages.en.path]: video.pages.pl.path,
     '/zrodla-dla-marek': '/en/campaign-evidence',
     '/en/campaign-evidence': '/zrodla-dla-marek',
   }
