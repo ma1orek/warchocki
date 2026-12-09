@@ -63,6 +63,9 @@ export const translations = {
     edekStat1: 'Lat - mój zasięg',
     edekStat2: 'Uśmiechów dziennie',
     edekStat3: 'Przeszło obojętnie',
+    edekKidsTag: 'Dla rodziców',
+    edekKidsIntro: 'Jak powstaje tęcza? Dlaczego wulkan wybucha? Mój młodszy kolega, robot Edek, tłumaczy to dzieciom w wieku 3-7 lat. Po każdym odcinku możecie razem rozwiązać trzy zagadki.',
+    edekKidsLink: 'Zobacz filmy i quizy',
 
     productsTag: 'Moje produkty',
     productsTitle: 'PRODUKTY EDKA',
@@ -201,6 +204,9 @@ export const translations = {
     edekStat1: 'Age - my range',
     edekStat2: 'Smiles per day',
     edekStat3: 'Passed me by',
+    edekKidsTag: 'For parents',
+    edekKidsIntro: 'How do rainbows form? Why do volcanoes erupt? My younger friend Edek the robot explains it all in Polish for children aged 3-7. After each episode, you can try a three-question quiz together.',
+    edekKidsLink: 'Watch and play in Polish',
 
     productsTag: 'My products',
     productsTitle: "EDEK'S PRODUCTS",

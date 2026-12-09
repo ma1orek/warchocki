@@ -56,6 +56,29 @@ export default function EdekDlaKazdego() {
             </motion.div>
           )}
         </div>
+
+        <aside aria-labelledby="edek-kids" style={{
+          display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between',
+          gap: 20, marginTop: m ? 36 : 56, padding: m ? 22 : 32, borderRadius: 24,
+          background: '#151515', border: '1px solid rgba(255,255,255,0.12)',
+        }}>
+          <div style={{ flex: '1 1 420px', maxWidth: 700 }}>
+            <p style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#ffcf47' }}>
+              {t('edekKidsTag')}
+            </p>
+            <h3 id="edek-kids" style={{ fontSize: m ? 26 : 32, letterSpacing: '-0.03em', margin: '6px 0 8px' }}>EDEK Kids</h3>
+            <p style={{ fontSize: m ? 15 : 17, lineHeight: 1.6, color: 'rgba(255,255,255,0.78)' }}>{t('edekKidsIntro')}</p>
+          </div>
+          <a href="https://edek.kids/pytania/" hrefLang="pl" style={{
+            display: 'inline-flex', alignItems: 'center', gap: 12, padding: '15px 22px',
+            borderRadius: 999, background: '#ffcf47', color: '#000', fontSize: 16, fontWeight: 700,
+          }}>
+            {t('edekKidsLink')}
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </aside>
       </div>
     </section>
   )
