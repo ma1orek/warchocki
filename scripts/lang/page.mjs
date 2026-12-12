@@ -63,6 +63,39 @@ export function edwardNode(description, t) {
 }
 
 // ── Strona statyczna /<kod>/ ─────────────────────────────────────────────────────────────────
+// The subpages already include the Vite stylesheet. The translated home pages have inline CSS only.
+const channelCss = readFileSync(join(DIR, '../../src/components/edek-channel.css'), 'utf8')
+const channelLabels = {
+  en: 'Kids’ channel', de: 'Kinderkanal', fr: 'Chaîne jeunesse', it: 'Canale per bambini',
+  es: 'Canal infantil', nl: 'Kinderkanaal', pt: 'Canal infantil', sv: 'Barnkanal',
+  da: 'Børnekanal', no: 'Barnekanal', fi: 'Lastenkanava', et: 'Lastekanal', lv: 'Bērnu kanāls',
+  lt: 'Vaikų kanalas', uk: 'Дитячий канал', cs: 'Dětský kanál', sk: 'Detský kanál',
+  hu: 'Gyerekcsatorna', ro: 'Canal pentru copii', bg: 'Детски канал', hr: 'Dječji kanal',
+  sl: 'Otroški kanal', el: 'Παιδικό κανάλι', ca: 'Canal infantil', eu: 'Haurrentzako kanala',
+  gl: 'Canle infantil', cy: 'Sianel i blant', ga: 'Cainéal do pháistí', mt: 'Kanal għat-tfal',
+  lb: 'Kannerkanal', is: 'Barnarás', tr: 'Çocuk kanalı', sq: 'Kanal për fëmijë',
+  sr: 'Dečji kanal', bs: 'Dječiji kanal', mk: 'Детски канал', ka: 'საბავშვო არხი',
+  hy: 'Մանկական ալիք', az: 'Uşaq kanalı', ru: 'Детский канал', ar: 'قناة للأطفال',
+  he: 'ערוץ לילדים', zh: '儿童频道', ja: '子ども向けチャンネル', ko: '어린이 채널',
+  hi: 'बच्चों का चैनल', id: 'Kanal anak', ms: 'Saluran kanak-kanak', th: 'ช่องสำหรับเด็ก', vi: 'Kênh thiếu nhi',
+}
+function kidsChannel(L) {
+  const label = channelLabels[L.base || L.code] || 'Kids’ channel'
+  return `<a class="edek-channel" href="https://edek.kids/" aria-label="EDEK Kids · ${esc(label)}"><span><img src="/edek-kids/logo.png" width="438" height="238" alt="EDEK Kids"><small dir="auto">${esc(label)}</small></span></a>`
+}
+const compactHeader = `
+.kids-header details summary{white-space:nowrap}
+@media (max-width:520px){
+  header.kids-header .w{padding:0 8px;gap:6px}
+  .kids-header .brand,.kids-header .b{font-size:14px}
+  .kids-header details{min-width:0}
+  .kids-header details summary{font-size:13px;padding:8px 5px;overflow:hidden;text-overflow:ellipsis}
+}
+@media (max-width:410px){
+  .kids-header .edek-channel small{display:none}
+  .kids-header .edek-channel{font-size:13px}
+}
+`
 const CSS = `
 :root{--bg:#000;--fg:#f2f2f2;--mut:#b8b8b8;--acc:#E3F1FF;--acc2:#B9DCFF;--line:#222}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -147,11 +180,12 @@ export function langPage(L, t, orgNode, websiteNode, subNav = '') {
     <title>${esc(t.title)}</title>
     <meta name="description" content="${esc(t.description)}" />
     ${head}
-    <style>${CSS}</style>
+    <style>${CSS}${channelCss}${compactHeader}</style>
   </head>
   <body>
-    <header><div class="w">
+    <header class="kids-header"><div class="w">
       <a class="brand" href="${L.path}">warchocki.pl</a>
+      ${kidsChannel(L)}
       <details class="lang"><summary aria-label="${esc(t.langsH)}">${esc(L.name)} ▾</summary><ul>${langList()}</ul></details>
     </div></header>
     <main>
@@ -250,13 +284,14 @@ export function subPage({ L, url, title, description, bodyHtml, hreflang, altern
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="author" href="${MERA}" />
     ${cssTags}
-    <style>${SUB_CSS}</style>
+    <style>${SUB_CSS}${compactHeader}</style>
     <script type="application/ld+json">${ld}</script>
   </head>
   <body style="background:#000">
-    <header class="wh"><div class="w">
+    <header class="wh kids-header"><div class="w">
       <a class="b" href="${homeHref}">warchocki.pl</a>
       <nav>${nav}</nav>
+      ${kidsChannel(L)}
       <details><summary>${esc(L.name)} ▾</summary><ul>${langs}</ul></details>
     </div></header>
     <main>${bodyHtml}</main>

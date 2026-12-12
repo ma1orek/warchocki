@@ -1,13 +1,59 @@
-import { motion, useInView } from 'framer-motion'
-import { useRef } from 'react'
+import { motion, useInView, useReducedMotion } from 'framer-motion'
+import { useEffect, useRef } from 'react'
 import useIsMobile from '../hooks/useIsMobile'
 import { useT } from '../lib/i18n'
+import './edek-episodes.css'
+
+function Preview({ clip, path, title }: { clip: string; path: string; title: string }) {
+  const game = path.startsWith('gry/')
+  const ref = useRef<HTMLVideoElement>(null)
+  const inView = useInView(ref, { amount: 0.6 })
+  const reduced = useReducedMotion()
+  const src = '/edek-kids/' + clip
+
+  useEffect(() => {
+    const video = ref.current
+    if (!video || !inView || reduced) return
+    // Play a single silent preview, then reveal the cover again.
+    video.play().catch(() => {})
+    return () => video.pause()
+  }, [inView, reduced])
+
+  function replay() {
+    if (!reduced && ref.current?.paused) ref.current.play().catch(() => {})
+  }
+
+  return (
+    <a className={game ? 'edek-episode edek-game' : 'edek-episode'} href={`https://edek.kids/${path}/`}
+      hrefLang={game ? undefined : 'pl'}
+      onMouseEnter={replay} onFocus={replay}>
+      <video ref={ref} muted playsInline preload="none" aria-hidden="true" tabIndex={-1}
+        src={src + '.mp4'} poster={src + '.jpg'} width={game ? 576 : 288} height={game ? 324 : 512}
+        onEnded={e => e.currentTarget.load()} />
+      <span>
+        <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14" fill="currentColor">
+          <path d="M1 1L11 7L1 13Z" />
+        </svg>
+        {title}
+      </span>
+    </a>
+  )
+}
 
 export default function EdekDlaKazdego() {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: '-80px' })
   const m = useIsMobile()
   const { t } = useT()
+
+  // The mobile layout above the channel changes height just after the initial hash scroll.
+  useEffect(() => {
+    if (window.location.hash !== '#edek-kids') return
+    const frame = requestAnimationFrame(() => {
+      document.getElementById('edek-kids')?.scrollIntoView({ behavior: 'instant' })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [m])
 
   return (
     <section style={{ position: 'relative', padding: m ? '80px 0' : '120px 0', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
@@ -57,27 +103,50 @@ export default function EdekDlaKazdego() {
           )}
         </div>
 
-        <aside aria-labelledby="edek-kids" style={{
-          display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between',
-          gap: 20, marginTop: m ? 36 : 56, padding: m ? 22 : 32, borderRadius: 24,
-          background: '#151515', border: '1px solid rgba(255,255,255,0.12)',
-        }}>
-          <div style={{ flex: '1 1 420px', maxWidth: 700 }}>
+        <aside id="edek-kids" aria-labelledby="edek-kids-title" className="edek-episodes">
+          <div>
             <p style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#ffcf47' }}>
-              {t('edekKidsTag')}
+              {t('navKids')}
             </p>
-            <h3 id="edek-kids" style={{ fontSize: m ? 26 : 32, letterSpacing: '-0.03em', margin: '6px 0 8px' }}>EDEK Kids</h3>
+            <h3 id="edek-kids-title">
+              <a href="https://edek.kids/" aria-label="EDEK Kids">
+                <svg aria-hidden="true" viewBox="-8 -8 454 254">
+                  <defs>
+                    <filter id="edek-keyline" x="-10%" y="-10%" width="120%" height="120%" colorInterpolationFilters="sRGB">
+                      <feComponentTransfer in="SourceAlpha" result="shape"><feFuncA type="linear" slope="7" intercept="-4.4" /></feComponentTransfer>
+                      <feMorphology in="shape" operator="dilate" radius="4.65" result="wide" />
+                      <feFlood floodColor="white" result="white" />
+                      <feComposite in="white" in2="wide" operator="in" result="outline" />
+                      <feComposite in="SourceGraphic" in2="shape" operator="in" result="clean" />
+                      <feMerge><feMergeNode in="outline" /><feMergeNode in="clean" /></feMerge>
+                    </filter>
+                  </defs>
+                  <image href="/edek-kids/logo.png" width="438" height="238" filter="url(#edek-keyline)" />
+                </svg>
+              </a>
+            </h3>
             <p style={{ fontSize: m ? 15 : 17, lineHeight: 1.6, color: 'rgba(255,255,255,0.78)' }}>{t('edekKidsIntro')}</p>
+            <div className="edek-actions">
+              <a href="https://edek.kids/gry/">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M8 5h8c3 0 4 2 5 7l1 5c.5 3-3 4-5 1l-2-3H9l-2 3c-2 3-5.5 2-5-1l1-5c1-5 2-7 5-7Z M6 10h4M8 8v4M15 11h.1M18 9h.1" />
+                </svg>
+                {t('edekGames')}
+              </a>
+              <a href="https://edek.kids/pytania/" hrefLang="pl">
+                <svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16" fill="currentColor">
+                  <path d="M2 1L13 8L2 15Z" />
+                </svg>
+                {t('edekKidsLink')}
+              </a>
+            </div>
           </div>
-          <a href="https://edek.kids/pytania/" hrefLang="pl" style={{
-            display: 'inline-flex', alignItems: 'center', gap: 12, padding: '15px 22px',
-            borderRadius: 999, background: '#ffcf47', color: '#000', fontSize: 16, fontWeight: 700,
-          }}>
-            {t('edekKidsLink')}
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
-              <path d="M5 12h14M13 6l6 6-6 6" />
-            </svg>
-          </a>
+          <div className="edek-previews">
+            <Preview clip="tecza" path="pytania/jak-powstaje-tecza" title={t('edekRainbow')} />
+            <Preview clip="wulkan" path="pytania/dlaczego-wulkan-wybucha" title={t('edekVolcano')} />
+            <Preview clip="jazda" path="gry/turbo-deska" title="Turbo Deska" />
+            <Preview clip="farma" path="gry/farma-edka" title={t('edekFarm')} />
+          </div>
         </aside>
       </div>
     </section>

@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { Link, useLocation } from 'react-router-dom'
 import useIsMobile from '../hooks/useIsMobile'
 import { useT, localizedPath } from '../lib/i18n'
+import './edek-channel.css'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -10,7 +11,7 @@ export default function Navbar() {
   const location = useLocation()
   const { t, locale, otherLocale, otherPath } = useT()
   const isHome = location.pathname === '/' || location.pathname === '/en'
-  const isMobile = useIsMobile(1024)
+  const isMobile = useIsMobile(1180)
 
   const navLinks = [
     { label: t('navAbout'), href: '#o-mnie' },
@@ -48,6 +49,18 @@ export default function Navbar() {
     whiteSpace: 'nowrap' as const,
   }
 
+  const kidsChannel = (
+    <a className="edek-channel" href="https://edek.kids/">
+      <span>
+        <img src="/edek-kids/logo.png" width="438" height="238" alt="EDEK Kids" />
+        <small>{t('navKids')}</small>
+      </span>
+      <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M7 17L17 7M7 7h10v10" />
+      </svg>
+    </a>
+  )
+
   const LanguageSwitcher = ({ big = false }: { big?: boolean }) => (
     <Link
       to={otherPath}
@@ -57,7 +70,8 @@ export default function Navbar() {
         letterSpacing: '0.1em',
         color: 'rgba(255,255,255,0.6)',
         border: '1px solid rgba(255,255,255,0.15)',
-        padding: big ? '8px 14px' : '6px 10px',
+        padding: big ? '8px 14px' : '6px clamp(4px, 6vw - 15px, 10px)',
+        whiteSpace: 'nowrap',
         transition: 'all 0.2s ease',
         textTransform: 'uppercase',
       }}
@@ -98,15 +112,16 @@ export default function Navbar() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          padding: isMobile ? '12px 20px' : '14px 48px',
+          padding: isMobile ? '8px clamp(8px, 4vw - 5px, 20px)' : '9px clamp(24px, 10vw - 96px, 48px)',
         }}
       >
         <Link to={locale === 'en' ? '/en' : '/'} style={{ display: 'flex', alignItems: 'center' }}>
-          <img src="/Layer_1 (1) 1.png" alt="Edward Warchocki" style={{ height: isMobile ? 28 : 40, width: 'auto' }} />
+          <img src="/Layer_1 (1) 1.png" alt="Edward Warchocki" style={{ height: isMobile ? 'clamp(20px, 10vw - 12px, 32px)' : 40, width: 'auto' }} />
         </Link>
 
         {isMobile ? (
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 'clamp(4px, 3vw - 6px, 12px)' }}>
+            {kidsChannel}
             <LanguageSwitcher />
             <button
               onClick={() => setMenuOpen(!menuOpen)}
@@ -120,7 +135,7 @@ export default function Navbar() {
             </button>
           </div>
         ) : (
-          <div style={{ display: 'flex', alignItems: 'center', gap: 28 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 'clamp(12px, 7vw - 71px, 28px)' }}>
             {navLinks.map((item) =>
               isHome ? (
                 <a key={item.label} href={item.href} onClick={(e) => { e.preventDefault(); handleNavClick(item.href) }} style={linkStyle}
@@ -136,6 +151,7 @@ export default function Navbar() {
                 </Link>
               )
             )}
+            {kidsChannel}
             <LanguageSwitcher />
             {/* było: sklep warchockishop.pl (nie działa) → teraz kontakt */}
             <a
@@ -165,7 +181,7 @@ export default function Navbar() {
           }}
         >
           {navLinks.map((item) => (
-            <a key={item.label} href={item.href} onClick={(e) => { e.preventDefault(); handleNavClick(item.href) }} style={linkStyle}>
+            <a key={item.label} href={localizedPath('/', locale) + item.href} onClick={isHome ? (e) => { e.preventDefault(); handleNavClick(item.href) } : undefined} style={linkStyle}>
               {item.label}
             </a>
           ))}

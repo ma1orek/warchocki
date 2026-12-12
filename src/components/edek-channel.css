@@ -1,0 +1,53 @@
+/* Also used by the static language pages. The 44 frames come from the EDEK Kids 3D greeting. */
+a.edek-channel {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 12px 0 4px;
+  border-radius: 12px;
+  background: #ffcf47;
+  color: #141414;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-decoration: none;
+  white-space: nowrap;
+  direction: ltr;
+}
+.edek-channel span { padding: 3px 0; text-align: center; }
+.edek-channel img { display: block; width: 62px; height: auto; margin: auto; }
+.edek-channel small {
+  display: block;
+  font-weight: 600;
+  font-size: 11px;
+  margin-top: 1px;
+}
+.edek-channel::before {
+  content: '';
+  width: 54px;
+  height: 45px;
+  align-self: flex-end;
+  background: url('/edek-kids/edek-wita.webp') 0 0 / 4400% 100% no-repeat;
+}
+a.edek-channel:hover, a.edek-channel:focus-visible { background: #ffe075; color: #000; }
+.edek-channel:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes edek-wave { to { background-position: 100% 0; } }
+  @keyframes edek-hello { to { background-position: 100% 0; } }
+  .edek-channel::before { animation: edek-wave 2.15s .55s steps(43) both; }
+  .edek-channel:is(:hover, :focus-visible)::before { animation: edek-hello 2.15s steps(43) both; }
+}
+@media (max-width: 520px) {
+  a.edek-channel { gap: 4px; padding: 0 10px 0 2px; font-size: 14px; }
+  .edek-channel img { width: 54px; }
+  .edek-channel small { font-size: 10px; }
+  .edek-channel::before { width: 48px; height: 40px; }
+  .edek-channel svg { display: none; }
+}
+@media (max-width: 359px) {
+  a.edek-channel { gap: 2px; padding-right: 6px; min-height: 38px; }
+  .edek-channel img { width: 49px; }
+  .edek-channel::before { width: 42px; height: 35px; }
+}

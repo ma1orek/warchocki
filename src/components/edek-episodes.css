@@ -1,0 +1,80 @@
+.edek-episodes {
+  scroll-margin-top: 86px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 56%;
+  justify-content: space-between;
+  align-items: center;
+  gap: clamp(24px, 3vw, 42px);
+  margin-top: 56px;
+  padding: 32px clamp(24px, 3vw, 42px);
+  border: 1px solid #ffffff20;
+  border-radius: 24px;
+  background: #151515;
+}
+.edek-episodes h3 a {
+  display: block;
+  width: clamp(150px, 14vw, 196px);
+  margin: 12px 0 17px;
+  transform: rotate(-3deg);
+}
+.edek-episodes h3 svg { width: 100%; display: block; }
+.edek-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.edek-actions a {
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid #ffffff50;
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+.edek-actions a:first-child { color: #101010; background: #ffcf47; border-color: transparent; }
+.edek-actions a:first-child:hover { background: #ffe075; }
+.edek-actions a:hover { border-color: #ffcf47; }
+.edek-previews {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.46fr;
+  gap: clamp(12px, 1.2vw, 18px);
+}
+.edek-episode { min-width: 0; grid-row: span 2; }
+.edek-game { grid-column: 3; grid-row: span 1; }
+.edek-game video { aspect-ratio: 16 / 9; }
+.edek-episode:not(.edek-game) video { aspect-ratio: 9 / 16; }
+.edek-episode video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+  background: #252525;
+}
+.edek-episode span {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-top: 10px;
+  font-size: clamp(13px, 1.2vw, 16px);
+  font-weight: 600;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.edek-episode svg { flex: none; align-self: flex-start; margin-top: 2px; color: #ffcf47; }
+.edek-episode:hover { color: #ffcf47; }
+.edek-episodes a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+@media (max-width: 1000px) {
+  .edek-episodes { grid-template-columns: minmax(0, 1fr); margin-top: 36px; padding: clamp(16px, 5vw, 28px); }
+  .edek-actions { margin-top: 16px; }
+}
+@media (max-width: 650px) {
+  .edek-previews { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 22px; }
+  .edek-episode { grid-row: auto; }
+  .edek-game { grid-column: 1 / -1; }
+  .edek-actions a { flex: 1 1 auto; padding: 11px 14px; }
+}
