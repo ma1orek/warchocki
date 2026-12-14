@@ -1021,7 +1021,7 @@
     "question": "Which drop would you skip to get a clearer landing?"
   },
   "dziki-do-lasu": {
-    "title": "Back to the Woods!",
+    "title": "Boars to the Forest!",
     "path": "back-to-the-woods",
     "heading": "A story from the smallest boar",
     "lead": "A family of wild boars is lost in the city. Edek runs down the street, switches lanes, dodges cars and gathers the boars to lead them back to the woods. A whole family is worth 3 points, and you have three hearts.",
@@ -1174,5 +1174,14 @@
     "scene": "One player chooses a match while the other predicts where the next sweets will come from. Before turning the wind, each points to the square most likely to change. Mime a favourite power after the first land.",
     "activity": "Draw four rows of coloured sweets. Cover one row and rotate the page. Point to where the remaining sweets would slide.",
     "question": "When would you make a square instead of a line of three?"
+  },
+  "edek-craft": {
+    "title": "Edek Craft",
+    "path": "edek-craft",
+    "heading": "The post office above the clouds",
+    "lead": "Build a home above the clouds, mine a prism and grow a flower that launches Edek skyward. Explore your planets solo or with up to three friends.",
+    "scene": "One builder makes a home while a second player becomes a flying postal worker. Give the address using just three details of the house. When the delivery arrives, trade roles and pick another starting point.",
+    "activity": "Draw three floating islands on separate pieces of paper. Design a different postal sign for each and trace the first delivery route.",
+    "question": "Which clue was easiest to spot from the air, a roof, an island shape or a flower?"
   }
 }

@@ -2540,5 +2540,25 @@
     "scene": "Jedna osoba układa słodycze, druga zapowiada, skąd nadleci kolejna porcja. Zanim obrócicie wiatr, każde z was wskazuje miejsce, które najbardziej się zmieni. Po pierwszej krainie wybierzcie ulubioną moc i spróbujcie pokazać jej działanie samym gestem.",
     "question": "Kiedy lepiej ułożyć kwadrat niż trzy słodycze w rzędzie?",
     "activity": "Narysujcie planszę z czterech rzędów kolorowych cukierków. Zakryjcie jeden rząd i obróćcie kartkę. Dokąd przesunęłyby się pozostałe słodycze?"
+  },
+  {
+    "slug": "edek-craft",
+    "title": "Edek Craft",
+    "image": "/gry/edek-craft/cover.webp",
+    "video": "/gry/edek-craft/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "przygody"
+    ],
+    "focus": "razem",
+    "heading": "Poczta na wyspach nad chmurami",
+    "lead": "Zbuduj dom nad chmurami, wykop pryzmat i wyhoduj kwiat, który wyrzuci Edka w niebo. Odkrywaj własne planety solo lub w ekipie do czterech osób.",
+    "scene": "Jedna osoba buduje dom, druga zostaje podniebnym listonoszem. Właściciel ma podać adres, używając tylko trzech szczegółów budowli. Gdy listonosz trafi pod właściwy dach, zamieńcie się zadaniami i znajdźcie nowy punkt startu dla kolejnej dostawy.",
+    "question": "Co najłatwiej rozpoznać w locie, kolor dachu, kształt wyspy czy kwiat?",
+    "activity": "Narysujcie trzy latające wyspy na osobnych kartkach. Na każdej umieśćcie inny znak dla listonosza i zaprojektujcie trasę pierwszego lotu."
   }
 ]
