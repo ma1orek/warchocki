@@ -459,6 +459,8 @@ appendFileSync(join(dist, 'llms.txt'), '\n## Warsaw video and credits\n\n' +
 // llms.txt: lista wersji językowych
 appendFileSync(join(dist, 'llms.txt'), `\n## Edward Warchocki in ${READY_LANGS.length} languages\n\n` + READY_LANGS.map((L) => `- [${L.enName} (${L.name})](${abs(L.path)}): ${texts(L.code).title}`).join('\n') + '\n')
 
+const { paths: edekPaths } = await import('./edek-world/build.mjs')
+urls.push(...edekPaths.map(path => `  <url><loc>${SITE}${path}</loc></url>`))
 writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n${urls.join('\n')}\n</urlset>\n`)
 
 // ── Markdown stron głównych (21.11.2026, dla agentów): /index.md, /en.md, /<kod>/index.md ─────────────────
@@ -710,4 +712,8 @@ function withMdLink(html, L, path = mdFile(L)) {
   const out = html.replace(/(<link rel="canonical" href="[^"]*" \/>)/, `$1\n    ${tag}`)
   if (out === html) throw new Error(`prerender: brak canonical przy wstawianiu Markdown (${L.code})`)
   return out
+}
+
+for (const name of ['llms.txt', 'llms-full.txt']) {
+  appendFileSync(join(dist, name), `\n## EDEK World (PL)\n\n[Family activities for free, ad-free browser games](${SITE}/edek-world/). Discover local play and private online rooms by player count. [Polish guide index](${SITE}/edek-world/llms.txt) · [Game data](${SITE}/edek-world/gry.json) · [Play](https://edek.kids/gry/)\n`)
 }

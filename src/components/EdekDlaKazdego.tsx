@@ -44,7 +44,7 @@ export default function EdekDlaKazdego() {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: '-80px' })
   const m = useIsMobile()
-  const { t } = useT()
+  const { t, locale } = useT()
 
   // The mobile layout above the channel changes height just after the initial hash scroll.
   useEffect(() => {
@@ -140,6 +140,9 @@ export default function EdekDlaKazdego() {
                 {t('edekKidsLink')}
               </a>
             </div>
+            <a href="/edek-world/" hrefLang="pl" style={{ display: 'inline-block', marginTop: 16, color: '#ffcf47', fontWeight: 700 }}>
+              {locale === 'pl' ? 'EDEK World. Gry na jednym ekranie i online dla całej rodziny' : 'EDEK World family game guides (in Polish)'}
+            </a>
           </div>
           <div className="edek-previews">
             <Preview clip="tecza" path="pytania/jak-powstaje-tecza" title={t('edekRainbow')} />

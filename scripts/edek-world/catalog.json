@@ -1,0 +1,2524 @@
+[
+  {
+    "slug": "klub-edka",
+    "title": "Klub Edka",
+    "image": "/gry/klub-edka/cover.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 32,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Przewodnik po porcie ma dzisiaj wolne",
+    "lead": "Otwarty port dla 32 graczy. Pięć gier, stroje i domki. Wejdź bez kodu i zagraj z innymi.",
+    "scene": "Daj dziecku mapę, a sobie rolę turysty, który zgubił drogę do wybranej zabawy. Poproś o wskazówki bez pokazywania palcem. Razem sprawdźcie, co oznacza gest napotkanej postaci. Zaproszenie do gry można zostawić bez odpowiedzi.",
+    "question": "Po czym poznamy, że dotarliśmy na właściwy plac?",
+    "activity": "Narysujcie plan portu na kartce. Wymyślcie gest, którym można zaprosić gościa na konkretny plac bez mówienia."
+  },
+  {
+    "slug": "ostatni-na-tratwie",
+    "title": "Ostatni na tratwie",
+    "image": "/gry/ostatni-na-tratwie/cover.webp",
+    "video": "/gry/ostatni-na-tratwie/clip.mp4",
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Kto pierwszy zauważy płetwę?",
+    "lead": "Rekiny odrywają deski. Przeskocz falę i utrzymaj się na tratwie.",
+    "scene": "Jedna osoba gra, druga prowadzi prognozę pogody. Niech wypowiada tylko dwa słowa, „płetwa” albo „piana”. Po zmianie ról porównajcie, przy którym ostrzeżeniu łatwiej było ocalić Edka. W większej grupie spróbujcie raz ostrzec nawet osobę, która właśnie prowadzi.",
+    "question": "Którą deskę wybralibyście na ostatni skok?",
+    "activity": "Ułóżcie tratwę z kartek. Na hasło „płetwa” znika jedna deska. Ile dróg zostanie papierowemu Edkowi?"
+  },
+  {
+    "slug": "krol-kanapy",
+    "title": "Król Kanapy",
+    "image": "/gry/krol-kanapy/cover.webp",
+    "video": "/gry/krol-kanapy/clip.mp4",
+    "privateMax": 10,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Kanapowy komentator przejmuje mikrofon",
+    "lead": "Zajmij złote koło na rozkołysanej kanapie. Odbijaj się od poduszek i przetrwaj finał. Solo, na jednej klawiaturze lub online dla 2-10 graczy.",
+    "scene": "Ustalcie przed startem, kto opisze najzabawniejsze odbicie. W połowie meczu komentator ma za zadanie zauważyć jeden dobry ruch każdej osoby. Na ostatnie osiem sekund wszyscy milkną. Po wszystkim odtwórzcie palcami na stole skok, który zdecydował o wyniku.",
+    "question": "Czy dało się utrzymać koronę mniejszym skokiem?",
+    "activity": "Zróbcie koronę z paska papieru i przyznajcie ją za najdokładniejszy opis finału. Co opowiedziałby o nim sam materac?"
+  },
+  {
+    "slug": "krol-gory",
+    "title": "Król Góry",
+    "image": "/gry/krol-gory/cover.webp",
+    "video": "/gry/krol-gory/clip.mp4",
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Zawody z własną mapą góry",
+    "lead": "Wejdź na lodowiec z dowolnej strony. Przeskakuj śnieżki i zdobądź najwięcej czasu przy fladze.",
+    "scene": "Przed rundą wybierzcie różne strony lodowca. Jedna osoba zapamiętuje drogę przez półki, druga szuka sprężyn. W następnym podejściu zamieńcie się trasami. Kto się poślizgnie, daje nazwę miejscu, z którego najtrudniej było wrócić.",
+    "question": "Gdzie stanęłaby tablica z drogowskazem na szczyt?",
+    "activity": "Narysujcie na kartce górę z trzema drogami do flagi. Jedna znika pod śniegiem. Jak zmieni się plan?"
+  },
+  {
+    "slug": "zlomowisko",
+    "title": "Złomowisko",
+    "image": "/gry/zlomowisko/cover.webp",
+    "video": null,
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Ostatnia podróż starego auta",
+    "lead": "Symulator złomowiska. Odzyskaj części, podnieś wrak magnesem i zgnieć go w prasie.",
+    "scene": "Nadajcie wrakowi imię i wymyślcie, dokąd jeździł. Dziecko wybiera część, która jeszcze komuś posłuży, dorosły śledzi ruch magnesu. Zamieńcie się przy kolejnym samochodzie. Zróbcie krótką pauzę, zanim ktoś wyda komendę do prasowania.",
+    "question": "Którą odzyskaną część wykorzystacie w pojeździe przyszłości?",
+    "activity": "Podzielcie rysunek starego auta na części. Którą z nich dalibyście nowemu robotowi i do czego mogłaby służyć?"
+  },
+  {
+    "slug": "kosiarka",
+    "title": "Kosiarka",
+    "image": "/gry/kosiarka/cover.webp",
+    "video": "/gry/kosiarka/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Wiadomość ukryta w trawie",
+    "lead": "Symulator koszenia z Edkiem. Wytnij literę E, skomponuj wzór na trawniku i poprowadź równe pasy przez stadion.",
+    "scene": "Jedna osoba szkicuje palcem w powietrzu literę E, druga powtarza ten ruch kosiarką. Na zakrętach pomocnik przypomina, kiedy unieść głowicę. Potem wspólnie wymyślcie prosty znak dla swojej drużyny i spróbujcie odwzorować go w trybie tworzenia wzorów.",
+    "question": "Ile razy można zawrócić bez przecinania wcześniejszych śladów?",
+    "activity": "Na kartce w kratkę zaprojektujcie własny trawnik. Poprowadźcie ołówek tak, by wykosić inicjał bez odrywania ręki."
+  },
+  {
+    "slug": "kolorowe-kulki",
+    "title": "Kolorowe kulki",
+    "image": "/gry/kolorowe-kulki/cover.webp",
+    "video": "/gry/kolorowe-kulki/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "kreatywne",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Szklana poczta i zagubiona przesyłka",
+    "lead": "Symulator szklanych kaskad z Edkiem. Kop tunele, otwieraj zapory i kieruj kulki do słoików.",
+    "scene": "Nazwijcie słoiki miejscowościami. Jedna osoba wyznacza adres, druga kopie drogę. Zanim otworzycie zaporę, każdy wskazuje miejsce, w którym kulki mogą skręcić inaczej, niż zakładaliście. Zatrzymajcie się po pierwszej pomyłce i razem zaprojektujcie objazd.",
+    "question": "Jak zmieni się strumień, gdy rozszerzycie tylko jeden zakręt?",
+    "activity": "Narysujcie labirynt dla trzech kolorów. Zamieńcie się kartkami i sprawdźcie palcem, czy wszystkie drogi kończą się w dobrym słoiku."
+  },
+  {
+    "slug": "moja-wyspa",
+    "title": "Rozbitkowie",
+    "image": "/gry/moja-wyspa/cover.webp",
+    "video": "/gry/moja-wyspa/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "budowanie",
+      "kreatywne"
+    ],
+    "focus": "razem",
+    "heading": "Rozbitkowie zakładają własną osadę",
+    "lead": "Wyspiarski symulator przetrwania. Ścinaj palmy, łów ryby, buduj domy i żegluj z ekipą.",
+    "scene": "Zacznijcie od wymyślenia nazwy wyspy. Dziecko jako kapitan wybiera pierwszą wyprawę, a dorosły liczy, czego jeszcze brakuje do wykonania narzędzia. Po pierwszej złowionej rybie kapitan przekazuje dowodzenie. Przed zmrokiem zwołajcie naradę przy ogniu.",
+    "question": "Co zabralibyście w kolejny rejs, gdyby w łodzi zostało jedno miejsce?",
+    "activity": "Zaprojektujcie pocztówkę z wyspy po pierwszej nocy. Co na odwrocie napisałby Edek, gdyby mógł poprosić tylko o jedną rzecz?"
+  },
+  {
+    "slug": "kopalnia",
+    "title": "Kopalnia",
+    "image": "/gry/kopalnia/cover.webp",
+    "video": "/gry/kopalnia/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "budowanie",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Echo z głębi kopalni",
+    "lead": "Symulator kopalni 3D. Odszukaj trzy rdzenie, krusz skały impulsem i ulepszaj sprzęt.",
+    "scene": "Zagrajcie w poszukiwaczy trzech rdzeni. Obserwator stuka w blat, gdy widzi błysk, a osoba przy sterowaniu próbuje trafić w ten moment. Po znalezieniu rdzenia sprawdźcie odwrotny układ. Może łatwiej złapać rytm bez dźwięku?",
+    "question": "Jak nazwiecie każdy z trzech znalezionych rdzeni?",
+    "activity": "Narysujcie przekrój góry i ukryjcie w nim skarby. Druga osoba rysuje jeden tunel. Które znaleziska zabierze po drodze?"
+  },
+  {
+    "slug": "chowany",
+    "title": "Chowany",
+    "image": "/gry/chowany/cover.webp",
+    "video": "/gry/chowany/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "W sklepie pojawił się dodatkowy fotel",
+    "lead": "Zamień się w mebel i zmyl tropiącego. Ukryj się w domu olbrzyma albo w sklepie meblowym. Szukaj z Edkiem lub graj ze znajomymi w grupie do 5 osób.",
+    "scene": "Przed szukaniem każdy wymyśla mebel, który pasowałby do pokoju olbrzyma. Po rundzie opowiedzcie, który szczegół zdradził przebranie. Dajcie też punkt poza grą za najśmieszniejszą pomyłkę tropiącego, nawet jeśli ostatecznie nikogo tam nie znalazł.",
+    "question": "Który przedmiot najtrudniej odróżnić od jego kopii?",
+    "activity": "Poproście jedną osobę, żeby zamknęła oczy. Przestawcie jeden przedmiot na stole. Po czym można odkryć zmianę?"
+  },
+  {
+    "slug": "wielka-ucieczka",
+    "title": "Wielka ucieczka",
+    "image": "/gry/wielka-ucieczka/cover.webp",
+    "video": "/gry/wielka-ucieczka/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Kto zajmie kota, kiedy reszta skacze?",
+    "lead": "Przeprowadź pięciu małych Edków przez pokój, zanim wstanie słońce. Przeskocz odkurzacz i odciągnij kota kłębkiem.",
+    "scene": "Przy pierwszej bramie dorosły ostrzega przed szumem odkurzacza. Za bramą dziecko decyduje, gdzie poleci kłębek. Rozstawcie się przy dwóch polach i odliczcie wspólnie do trzech. Na końcu jedna osoba nuci kolejne dźwięki, a druga szuka właściwych zabawek.",
+    "question": "W którym momencie najłatwiej było zgubić jednego z pięciu Edków?",
+    "activity": "Ustawcie na stole trzy bramy z klocków. Narysujcie kredką trasę omijającą śpiącego kota i zaznaczcie miejsce, gdzie warto poczekać na resztę."
+  },
+  {
+    "slug": "korki",
+    "title": "KORKI",
+    "image": "/gry/korki/cover.webp",
+    "video": "/gry/korki/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Koci dyspozytor planuje przystanki",
+    "lead": "Ustaw koty tak, żeby jeden wyhamował drugiego. Zaprowadź wszystkie do koszyków na 15 planszach.",
+    "scene": "Każdemu kotu nadajcie imię. Zanim ktokolwiek przesunie zwierzaka, dyspozytor zapowiada, przy kim albo przy czym nastąpi postój. Druga osoba może zaproponować inny ruch i wyjaśnić go bez dotykania planszy. Sprawdźcie, czy obie drogi działają.",
+    "question": "Który kot pomógł innym najbardziej, chociaż stał w miejscu?",
+    "activity": "Ułóżcie papierowe koty w wąskim przejściu. Oznaczcie ich koszyki kolorami i ustalcie kolejność wyjścia, zanim ktokolwiek ruszy figurkę."
+  },
+  {
+    "slug": "tor-dla-chomika",
+    "title": "Tor dla chomika",
+    "image": "/gry/tor-dla-chomika/cover.webp",
+    "video": "/gry/tor-dla-chomika/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "kreatywne",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Fistaszek testuje rodzinny lunapark",
+    "lead": "Symulator budowy toru. Zbuduj 10 tras z tunelami i mostkami, popraw zakręty po próbie Fistaszka i zaprojektuj własny tor. Solo lub razem w 2-4 osoby.",
+    "scene": "Oddaj dziecku projekt mostu, a sobie zostaw tunel. Spotkajcie się w połowie trasy i spróbujcie dopasować oba fragmenty. Podczas przejazdu każde z was zapamiętuje jedno miejsce, w którym chomik potrzebował pomocy. Wybierzcie wspólnie pierwszą poprawkę.",
+    "question": "Gdzie postawilibyście gwiazdkę za najciekawszy zakręt?",
+    "activity": "Narysujcie dwa tory dla chomika, wolny i szybki. Co warto dodać przed metą, żeby zapewnić mu miękkie lądowanie?"
+  },
+  {
+    "slug": "owocki",
+    "title": "Owocki",
+    "image": "/gry/owocki/cover.webp",
+    "video": "/gry/owocki/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Rodzinna sokarnia otwiera okienko",
+    "lead": "Przetnij trzy owoce jednym ruchem, uruchom wir i wyciśnij sok z Edkiem. W szklarni czeka 12 przepisów.",
+    "scene": "Niech jedna osoba zamawia sok i pilnuje składników, a druga wypatruje trójki owoców do jednego cięcia. Gdy pojawi się wir, zamawiający wymienia kolejne składniki. Po przygotowaniu napoju nadajcie mu absurdalnie długą nazwę i zamieńcie się zadaniami.",
+    "question": "Jaki owoc dodałbyś do waszego specjalnego przepisu?",
+    "activity": "Narysujcie przepis na sok w trzech kolorach. Zamieńcie jeden owoc na inny. Jak nazwiecie nową mieszankę?"
+  },
+  {
+    "slug": "gdzie-jest-edek",
+    "title": "Gdzie jest Edek?",
+    "image": "/gry/gdzie-jest-edek/cover.webp",
+    "video": "/gry/gdzie-jest-edek/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "przygody"
+    ],
+    "focus": "razem",
+    "heading": "Rodzinne biuro poszukiwań",
+    "lead": "Wypatrz Edka wśród straganów, na festynie i w porcie. Zbliżaj mapę i szukaj samodzielnie, w drużynie lub na wyścigi.",
+    "scene": "Podzielcie obraz na dwie połowy i opiszcie granicę, na przykład „od daszku do wody”. Jeśli ktoś wypatrzy Edka, najpierw mówi o przedmiocie obok niego. Reszta szuka po tej wskazówce. Potem spróbujcie rundy wyścigowej bez podpowiedzi.",
+    "question": "Który element tła najłatwiej pomylić z Edkiem?",
+    "activity": "Każdy dorysowuje po trzy stoiska na wspólnej kartce. Ukryjcie między nimi małe logo Edka i dajcie rodzinie minutę na odnalezienie go."
+  },
+  {
+    "slug": "supermarket",
+    "title": "Supermarket",
+    "image": "/gry/supermarket/cover.webp",
+    "video": "/gry/supermarket/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Kto dzisiaj otwiera sklep?",
+    "lead": "Rodzinny symulator supermarketu. Rozłóż 12 produktów na półkach i w lodówkach, przygotuj napoje w barze i obsłuż dwie kasy.",
+    "scene": "Dziecko zostaje kierownikiem zmiany i wybiera, od której półki zacząć. Dorosły zgaduje, co powinno trafić do chłodni. Gdy sklep ruszy, podzielcie się obserwacją baru i kas. Na zakończenie kierownik wymyśla nazwę napoju dnia.",
+    "question": "Jak ułożylibyście drogę od dostawy do ostatniego klienta?",
+    "activity": "Przygotujcie sklepik z rysunkami zamiast towarów. Ułóżcie listę zakupów dla pikniku i zamówienie dla klienta, który zgubił swoją listę."
+  },
+  {
+    "slug": "fabryka-zabawek",
+    "title": "Fabryka zabawek",
+    "image": "/gry/fabryka-zabawek/cover.webp",
+    "video": "/gry/fabryka-zabawek/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "kreatywne",
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Kontrola jakości skaczących żabek",
+    "lead": "Symulator fabryki zabawek. Wytłocz skorupkę, nawiń sprężynę i sprawdź skok żabki. Wyślij dziewięć zabawek solo lub w ekipie do 4 osób.",
+    "scene": "Urządźcie pokaz każdej gotowej żabki. Jedna osoba pilnuje sprężyny, druga ogłasza wynik próby skoku i sprawdza bramę wysyłkową. Gdy gra zaproponuje automat, każdy ma jedno zdanie, by przekonać drugą osobę do swojego wyboru.",
+    "question": "Której pracy w fabryce nie oddalibyście automatowi?",
+    "activity": "Zaprojektujcie na papierze zabawkę z ruchomym elementem. Po czym osoba odbierająca paczkę pozna, że wszystko dobrze działa?"
+  },
+  {
+    "slug": "remont",
+    "title": "REMONT",
+    "image": "/gry/remont/cover.webp",
+    "video": "/gry/remont/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "kreatywne",
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Bilety na pierwszy seans w zajezdni",
+    "lead": "Symulator remontu. Zmień zajezdnię w kino, klub jazzowy i galerię. Sprawdź widok z każdego rzędu.",
+    "scene": "Jedno z was urządza kino, drugie wybiera najgorsze miejsce na widowni i zgłasza, co zasłania film. Po poprawce sprawdźcie ten sam fotel. Przy klubie jazzowym albo galerii zamieńcie się rolami projektanta i wymagającego gościa.",
+    "question": "Jak brzmiałby tytuł filmu na otwarcie waszego kina?",
+    "activity": "Zbudujcie widownię dla pluszaków. Spójrzcie na scenę z wysokości najmniejszego widza. Gdzie posadzicie żyrafę?"
+  },
+  {
+    "slug": "policjanci-i-zlodzieje",
+    "title": "Policjanci i złodzieje",
+    "image": "/gry/policjanci-i-zlodzieje/cover.webp",
+    "video": "/gry/policjanci-i-zlodzieje/clip.mp4",
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Miejski berek ze zmianą drużyn",
+    "lead": "Symulator miejskiego berka. Ścigaj się pieszo i autem, chowaj w zaułkach i dołącz do patrolu po złapaniu.",
+    "scene": "Wybierzcie jeden rozpoznawalny narożnik miasta. Każdy, kto go mija, próbuje zapamiętać, z której strony nadbiegli inni. Po przejściu do patrolu sprawdźcie, czy odgadlibyście własną poprzednią trasę. Na koniec narysujcie wspólny plan ulic.",
+    "question": "Czy ten sam skrót pomógł obu stronom?",
+    "activity": "Narysujcie uliczki i połóżcie na nich dwa papierowe pionki. Najpierw każdy zaznacza ruch w tajemnicy, potem odkrywacie obie drogi."
+  },
+  {
+    "slug": "rozbiorka",
+    "title": "Rozbiórka",
+    "image": "/gry/rozbiorka/cover.webp",
+    "video": "/gry/rozbiorka/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Turkusowy dom ma dziś urodziny",
+    "lead": "Symulator rozbiórki w porcie. Rozbujaj kulę, skrusz podpory i ocal turkusowy budynek.",
+    "scene": "Wyobraźcie sobie, że w turkusowym domu trwa przyjęcie. Obserwator pilnuje jego granicy i mówi „stop”, kiedy kula podchodzi zbyt blisko. Operator ma prawo do jednego ruchu przed każdą wspólną oceną. Po opadnięciu dachu zmieńcie role.",
+    "question": "Który fragment konstrukcji trzymał się najdłużej?",
+    "activity": "Ustawcie dwa budynki z kart. Jak zabrać jedną konstrukcję po kawałku i zachować nienaruszoną wieżę obok?"
+  },
+  {
+    "slug": "magazynier",
+    "title": "Magazynier",
+    "image": "/gry/magazynier/cover.webp",
+    "video": "/gry/magazynier/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Kto nauczy robota drogi?",
+    "lead": "Symulator magazynu. Zeskanuj paczkę, ustaw widły i zawieź ją do właściwej bramy. Naucz automat swojej trasy.",
+    "scene": "Dziecko wybiera bramę i tłumaczy drogę bez słów „tu” oraz „tam”. Dorosły próbuje wykonać instrukcję dosłownie. Po pierwszej dostawie sprawdźcie, co zapamiętała maszyna. Dajcie sobie gwiazdkę na kartce za każdą trasę, którą udało się przekazać bez dodatkowych pytań.",
+    "question": "Który zakręt najtrudniej opisać komuś, kto jeszcze nie zna hali?",
+    "activity": "Na kartce w kratkę narysujcie magazyn. Jedna osoba zapisuje trasę strzałkami, druga wykonuje ją palcem dokładnie według instrukcji."
+  },
+  {
+    "slug": "kamper-na-spolke",
+    "title": "Kamper na spółkę",
+    "image": "/gry/kamper-na-spolke/cover.webp",
+    "video": "/gry/kamper-na-spolke/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Wyprawa z pilotem na prawym fotelu",
+    "lead": "Rodzinny symulator wypraw po Karpatach. Zapakuj kamper, pokonaj slalom i dowieź zapasy do schroniska. Sześć tras solo lub online w 2 do 5 osób.",
+    "scene": "Kierowca patrzy na drogę, pilot wypatruje flag i miejsca na zdjęcie. Przed kolejnym przejazdem pilot wybiera jeden punkt, o którym uprzedzi wcześniej. Po dostawie wyobraźcie sobie, że wysyłacie ze schroniska pocztówkę. Każdy dyktuje po jednym zdaniu.",
+    "question": "Jak podpiszecie najzabawniejsze zdjęcie z podróży?",
+    "activity": "Spakujcie na rysunku kamper na wyprawę w Karpaty. Zaznaczcie, co musi być pod ręką, gdy pojawi się piękny widok."
+  },
+  {
+    "slug": "fabryka-robotow",
+    "title": "Fabryka Robotów",
+    "image": "/gry/fabryka-robotow/cover.webp",
+    "video": "/gry/fabryka-robotow/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Casting na robota do naszego zespołu",
+    "lead": "Symulator montażu robotów 3D z Edkiem. Dobierz napęd, pokaż gesty i trafiaj w rytm.",
+    "scene": "Dorosły wymyśla prosty gest powitania, dziecko pokazuje go niczym robot. Potem na ekranie wybierzcie napęd i zobaczcie, czy łatwo utrzymać rytm. Przy kolejnej próbie niech dorosły naśladuje ruch z gry. Ogłoście zwycięzcę w kategorii „najdokładniejsze machanie”.",
+    "question": "Który gest lepiej wychodził powoli?",
+    "activity": "Wymyślcie taniec robota z trzech gestów. Powtórzcie go jako mały robot stołowy, potem jako wielka maszyna fabryczna."
+  },
+  {
+    "slug": "port",
+    "title": "PORT",
+    "image": "/gry/port/cover.webp",
+    "video": "/gry/port/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Portowa zmiana i kapitan płynący tyłem",
+    "lead": "Symulator portowy z Edkiem. Wpłyń rufą do fiordu, otwórz most i omiń rafę. Osiem map, dwa holowniki i dwie suwnice.",
+    "scene": "Jedna osoba opisuje położenie rufy, druga zajmuje się sterowaniem. Umówcie się, że „lewo” zawsze oznacza lewą stronę ekranu. Po udanym wejściu do fiordu zamieńcie się i sprawdźcie, czy te same komendy pomagają pod mostem.",
+    "question": "Kiedy najtrudniej odróżnić lewą stronę statku od lewej strony ekranu?",
+    "activity": "Nałóżcie na narysowaną mapę papierowy statek. Zaznaczcie, gdzie holownik musi zacząć skręcać, żeby cały zestaw minął brzeg."
+  },
+  {
+    "slug": "tsunami",
+    "title": "TSUNAMI",
+    "image": "/gry/tsunami/cover.webp",
+    "video": "/gry/tsunami/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Ekipa od ratowania maleńkiej chaty",
+    "lead": "Symulator zapory na wyspie. Wzmocnij przęsła, włącz pompę w porę i ocal chatę Edka.",
+    "scene": "Narysujcie na kartce linię brzegu i zaznaczcie dom Edka. Dziecko wybiera odcinek zapory, który najbardziej je niepokoi, a dorosły pilnuje pompy. Po fali dorysujcie na planie miejsce, w którym woda zaskoczyła was najbardziej.",
+    "question": "Gdzie położylibyście ostatni worek w tej grze?",
+    "activity": "Ułóżcie most z papieru między dwiema książkami. Złóżcie kartkę w harmonijkę i zobaczcie, jak zmieni się kształt przęsła."
+  },
+  {
+    "slug": "budowa",
+    "title": "BUDOWA",
+    "image": "/gry/budowa/cover.webp",
+    "video": "/gry/budowa/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Osiedle z trzema adresami",
+    "lead": "Symulator budowy osiedla z Edkiem. Przejmuj maszyny na trzech działkach, od wykopu po dach.",
+    "scene": "Każdy projektant wybiera nazwę ulicy i wymyśla, kto zamieszka pod nowym dachem. W czasie pracy raz zatrzymajcie się przy wykopie i raz na końcu. Spróbujcie opisać zmianę na działce sąsiada. Wspólnie narysujcie tabliczkę z nazwą osiedla.",
+    "question": "Jaką wspólną przestrzeń dodalibyście między domami?",
+    "activity": "Narysujcie trzy działki na jednym placu. Rozdzielcie miejsca dla maszyn tak, aby każda mogła wrócić do bramy."
+  },
+  {
+    "slug": "lotnisko",
+    "title": "Lotnisko",
+    "image": "/gry/lotnisko/cover.webp",
+    "video": "/gry/lotnisko/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "budowanie"
+    ],
+    "focus": "inne",
+    "heading": "Wieża woła ekipę od walizek",
+    "lead": "Symulator lotniska 3D z Edkiem. Kieruj samolotami z wieży, zlecaj odprawę i załadunek bagażu, rozbuduj terminal.",
+    "scene": "Dziecko prowadzi rozmowę z wyobrażoną załogą samolotu, a druga osoba zdaje krótkie raporty o bagażu. Po odlocie każdy losuje z głowy nowe miasto docelowe. Spróbujcie obsłużyć następny lot, zanim ucichnie ostatni komunikat o walizkach.",
+    "question": "Co powinno pojawić się na waszej tablicy odlotów?",
+    "activity": "Rozpiszcie na karteczkach prace przy samolocie. Które można wykonać jednocześnie, a na które trzeba poczekać?"
+  },
+  {
+    "slug": "schronisko",
+    "title": "Schronisko",
+    "image": "/gry/schronisko/cover.webp",
+    "video": "/gry/schronisko/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Ogłoszenie napisane łapą",
+    "lead": "Symulator schroniska 3D z Edkiem. Poznaj 12 psów i kotów, wyczyść im futerka, pobaw się i znajdź im domy.",
+    "scene": "Wybierzcie zwierzaka. Jedna osoba mówi w jego imieniu, co lubi i czego potrzebuje. Druga proponuje dom i tłumaczy swój wybór. Po udanej adopcji ułóżcie razem jednozdaniową wiadomość od pupila z jego nowego miejsca. Zostawcie ją w rodzinnym zeszycie.",
+    "question": "Jaki szczegół o zwierzaku najbardziej zmienił waszą decyzję?",
+    "activity": "Narysujcie ogłoszenie o wymarzonym domu z perspektywy kota lub psa. Jak opisałby własnymi słowami idealny poranek?"
+  },
+  {
+    "slug": "jedno-cialo",
+    "title": "Jedno ciało",
+    "image": "/gry/jedno-cialo/cover.webp",
+    "video": "/gry/jedno-cialo/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Cztery osoby i jeden bardzo chwiejny Edek",
+    "lead": "Rodzinny symulator równowagi. Poprowadź dłonie i stopy Edka od tostera przez schody aż do mety.",
+    "scene": "Kto dostał rękę, a kto stopę? Po podziale kończyn wymyślcie krótkie zawołania, na przykład „fiolet” i „zielony”. Prowadzący wywołuje tylko jedną osobę naraz. Po dojściu do schodów oddaje prowadzenie komuś, kto dotąd pilnował ręki.",
+    "question": "Przy którym kroku najbardziej przydały się dłonie?",
+    "activity": "Jedno z was rysuje lewą połowę robota, drugie prawą. Jak ustalić wysokość barków i kolan bez podglądania?"
+  },
+  {
+    "slug": "laweta",
+    "title": "Laweta",
+    "image": "/gry/laweta/cover.webp",
+    "video": "/gry/laweta/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Dyspozytornia odbiera dziwne zgłoszenie",
+    "lead": "Symulator pomocy drogowej. Wyciągnij pickupa z błota, podłóż wózek pod przebite koło i uratuj terenówkę w śniegu. Sześć zleceń solo lub w ekipie do 5 osób.",
+    "scene": "Rodzic opisuje jedno ze zleceń oczami pechowego kierowcy. Dziecko zgaduje, który sprzęt w grze się przyda. Podczas załadunku jedna osoba śledzi położenie auta, a druga pilnuje jego stanu. Po akcji zamieńcie się przy telefonie do wyobrażonej dyspozytorni.",
+    "question": "Co podpowiedzielibyście następnej ekipie jadącej do tego samego auta?",
+    "activity": "Zaprojektujcie znak dla kierowcy lawety ostrzegający o wyjątkowo wąskim zakręcie. Czy da się zrozumieć go bez napisu?"
+  },
+  {
+    "slug": "pociag-bez-hamulcow",
+    "title": "Pociąg bez hamulców",
+    "image": "/gry/pociag-bez-hamulcow/cover.webp",
+    "video": null,
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Ekspres z przesyłką specjalną",
+    "lead": "Dopasuj znaki i podaj rdzeń w biegu. Zatrzymaj ekspres na sześciu trasach, solo lub w załodze do 5 osób.",
+    "scene": "Wyznaczcie zawiadowcę, który czyta mapę i mówi, ile wagonów zostało. Kiedy rdzeń zmienia ręce, kolejna osoba potwierdza odbiór wymyślonym hasłem. Na końcu odliczcie wspólnie przed wejściem na płyty. Jeśli się nie uda, spróbujcie krótszego hasła.",
+    "question": "Ile słów wystarczyło, żeby przekazać właściwy kierunek?",
+    "activity": "Ułóżcie pociąg z prostokątów i nadajcie każdemu wagonowi symbol. Po jednej zamianie miejsc odtwórzcie pierwotną kolejność."
+  },
+  {
+    "slug": "wielki-karton",
+    "title": "Wielki Karton",
+    "image": "/gry/wielki-karton/cover.webp",
+    "video": "/gry/wielki-karton/clip.mp4",
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Karton, który za głośno szeleścił",
+    "lead": "Co 10 sekund kartony zamieniają się miejscami. Tylko twój ma strzałkę. Obserwuj klapy i zmyl rywali szelestem pustej paczki.",
+    "scene": "Każdy wybiera przed rundą własną teorię. Jedna osoba ufa dźwiękom, druga obserwuje ruch klap. Po pierwszych dziesięciu sekundach porównajcie podejrzenia, nie zdradzając swojej kryjówki. Po zakończeniu opowiedzcie o najbardziej przekonującym blefie.",
+    "question": "Jak zrobilibyście taki szelest samą kartką papieru?",
+    "activity": "Za kartką zaszeleśćcie papierem lub tkaniną. Czy druga osoba rozpozna materiał po dźwięku? Zamieńcie się rolami."
+  },
+  {
+    "slug": "czerwone-zielone",
+    "title": "Czerwone Zielone",
+    "image": "/gry/czerwone-zielone/cover.webp",
+    "video": null,
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe",
+      "wyscigi"
+    ],
+    "focus": "pojedynek",
+    "heading": "Rodzinny konkurs na najśmieszniejszy bezruch",
+    "lead": "Biegnij parkową aleją i zastygnij, gdy Edek się odwraca.",
+    "scene": "Na zielonym wszyscy kibicują biegaczom, na czerwonym zamierają nawet osoby siedzące obok. Po wyścigu przyznajcie własną nagrodę za najlepszą minę podczas zatrzymania. W rewanżu obserwator ma wypatrzyć pierwszy ruch Edka i dać bezgłośny znak dłonią.",
+    "question": "Kto pierwszy zauważył, że Edek zaczyna się obracać?",
+    "activity": "Narysujcie zielone i czerwone koło. Pokazujcie je w różnym rytmie osobie, która palcem pokonuje narysowaną drogę."
+  },
+  {
+    "slug": "wielki-plac-budowy",
+    "title": "Wielki plac budowy",
+    "image": "/gry/wielki-plac-budowy/cover.webp",
+    "video": null,
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Największa rodzinna ekipa budowlana",
+    "lead": "Symulator budowy mostu. Przekazuj ładunki, nituj i razem z ekipą opuść przęsła na dwóch linach. Solo lub w zespole do 20 osób.",
+    "scene": "Przydzielcie jednej osobie meldunki z lewego końca mostu, drugiej z prawego. Pozostali przekazują ładunki albo pilnują nitów. Na komendę „równo” zróbcie krótką pauzę. Uroczyste otwarcie należy do osoby, która najcierpliwiej wypatrywała przechyłu.",
+    "question": "Jak nazwiecie most po pierwszym udanym przejeździe?",
+    "activity": "Połączcie dwie książki paskiem papieru. Każda osoba przesuwa tylko swój koniec, aż krawędzie znajdą się na równi."
+  },
+  {
+    "slug": "gromada",
+    "title": "Gromada",
+    "image": "/gry/gromada/cover.webp",
+    "video": "/gry/gromada/clip.mp4",
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Kibice też mają zadanie",
+    "lead": "Przeskakuj piankowe ramiona i uciekaj z cienia popcornu. Kto najdłużej utrzyma się na ruchomym placu?",
+    "scene": "Osoba, która wypadnie z zabawy, zostaje komentatorem ruchomego placu. Może używać przycisku kibicowania i wypatrywać cienia popcornu. Po zakończeniu wybiera jeden skok do opisania w zwolnionym tempie. Następną rundę zacznijcie od wspólnego szukania żółtych numerów.",
+    "question": "Jaki okrzyk pasuje do przeskoczenia dwóch ramion?",
+    "activity": "Rozsypcie papierowe kółeczka na rysunku areny. Wskażcie trzy miejsca, przez które może przejść cała gromada."
+  },
+  {
+    "slug": "wyspa-znika",
+    "title": "Wyspa znika",
+    "image": "/gry/wyspa-znika/cover.webp",
+    "video": null,
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Archipelag z dobrą umową na start",
+    "lead": "Uciekaj z pękających skał i uskakuj przed mewami. Zbieraj bursztyny na dłuższe skoki.",
+    "scene": "Zagrajcie najpierw rundę z własną zasadą „bez popychania”. Każdy ma pokazać innym najdłuższy skok, jaki udało mu się wykonać po zebraniu bursztynów. Jeśli wszyscy mają ochotę na rywalizację, w następnej rundzie dopuśćcie przycisk pchnięcia.",
+    "question": "Co zmieniło się w wyborze skał, gdy można już było popychać?",
+    "activity": "Zróbcie mapę archipelagu. Po każdym ruchu zakreślcie wysepkę, która znika. Ile skarbów można jeszcze odwiedzić?"
+  },
+  {
+    "slug": "drwal",
+    "title": "Drwal",
+    "image": "/gry/drwal/cover.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe",
+      "muzyka"
+    ],
+    "focus": "inne",
+    "heading": "Leśny duet wystukuje rytm",
+    "lead": "Błękitna strzałka w lewo, żółta w prawo. Tnij w rytmie, omijaj gałęzie i zasadź las z Edkiem.",
+    "scene": "Dziecko wywołuje kolory, a druga osoba stuka lewą lub prawą dłonią w kolano. Po krótkiej rozgrzewce włączcie grę. Spróbujcie zachować ten sam spokojny rytm, kiedy pojawi się gałąź. Przy sadzeniu lasu zamieńcie się osobą prowadzącą.",
+    "question": "Jak brzmiałby wasz rytm, gdyby każda strona miała inny dźwięk?",
+    "activity": "Usiądźcie naprzeciwko siebie. Pierwsza osoba wystukuje rytm na przemian dłońmi, druga odbija jej ruchy jak w lustrze."
+  },
+  {
+    "slug": "edek-miasto",
+    "title": "EDEK Miasto",
+    "image": "/gry/edek-miasto/cover.webp",
+    "video": "/klipy/game-cards/edek-miasto-a703e743a4.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "wyscigi"
+    ],
+    "focus": "inne",
+    "heading": "Wycieczka z najmłodszym przewodnikiem",
+    "lead": "Spotkaj znajomych na rynku, wybierz strój, ścigaj się gokartem i wyruszcie razem do kolejnej gry.",
+    "scene": "Pozwól dziecku wybrać strój przewodnika i punkt spotkania na rynku. Poproś o trasę z jednym przystankiem tramwajowym i atrakcją dla fanów wyścigów. Zróbcie sobie przystanek na wymyślenie miejskiej legendy o pierwszym gokarcie Edka.",
+    "question": "Jak trafić na rynek, gdy rozpoznajesz miasto tylko po budynkach?",
+    "activity": "Zaprojektujcie bilet tramwajowy z trzema przystankami i obrazkami atrakcji. Który przystanek pokażecie najpierw nowemu mieszkańcowi?"
+  },
+  {
+    "slug": "kolor",
+    "title": "KOLOR!",
+    "image": "/gry/kolor/cover.webp",
+    "video": "/gry/kolor/clip.mp4",
+    "privateMax": 20,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Narysuj trasę palcem w powietrzu",
+    "lead": "Stań z Edkiem na właściwym znaku, zanim podłoga zniknie. Zbieraj znaki po kolei i odtwórz drogę z pamięci.",
+    "scene": "Każdy wymyśla własne imię dla znaku. Przy pierwszej sekwencji wypowiedzcie te nazwy razem. Przy następnej jedna osoba zapamiętuje początek, druga koniec. W rundzie pamięciowej narysujcie trasę w powietrzu i zobaczcie, czy wasze rysunki wyglądają podobnie.",
+    "question": "Którą drogę łatwiej odtworzyć po zamknięciu oczu?",
+    "activity": "Ułóżcie wzór z kolorowych papierków. Przykryjcie jeden rząd i poproście drugą osobę o odtworzenie kolejności."
+  },
+  {
+    "slug": "satysfakcja",
+    "title": "Satysfakcja ASMR",
+    "image": "/gry/satysfakcja/cover.webp",
+    "video": "/gry/satysfakcja/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Głosowanie na najprzyjemniejszy dźwięk",
+    "lead": "Relaksujący symulator 3D z Edkiem. Odklej folię, nawlecz perły i zagraj na harfie. Odkryj 30 czynności i 12 wzorów solo lub razem w pokoju dla 2 do 4 osób.",
+    "scene": "Ustawcie cichy dźwięk i pozwólcie każdej osobie wybrać jedną czynność. Reszta słucha przez chwilę bez patrzenia na ekran i zgaduje, co dzieje się w warsztacie. Gdy ktoś woli ciszę, powtórzcie zagadkę, pokazując dłonią sam ruch.",
+    "question": "Co było łatwiej rozpoznać, odklejanie folii czy przesuwanie palca po strunach?",
+    "activity": "Każdy wybiera jeden przedmiot o przyjemnej fakturze i opisuje go trzema słowami. Zgadnijcie, co wybrała druga osoba."
+  },
+  {
+    "slug": "winda-do-chmur",
+    "title": "Winda do chmur",
+    "image": "/gry/winda-do-chmur/cover.webp",
+    "video": "/gry/winda-do-chmur/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Trzynaście biletów do chmur",
+    "lead": "Rodzinny symulator windy. Rozstaw pasażerów z bagażem, wyważ kabinę i zaplanuj postoje w drodze ponad chmury.",
+    "scene": "Niech dziecko zapowiada piętra, a dorosły występuje w roli pasażera z bardzo ciężką walizką. Przed każdym kursem zapytajcie, gdzie usiądzie następny podróżny. Jeśli kabina się przechyla, pozwólcie bileterowi jako pierwszemu zaproponować zamianę miejsc.",
+    "question": "Co może wieźć w walizce najcięższy pasażer?",
+    "activity": "Narysujcie kabinę windy, wytnijcie z papieru walizki różnych rozmiarów i znajdźcie dwa sposoby ułożenia ich na podłodze."
+  },
+  {
+    "slug": "gaski",
+    "title": "Gąski",
+    "image": "/gry/gaski/cover.webp",
+    "video": "/gry/gaski/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Kto widział ostatnią gąskę?",
+    "lead": "Poprowadź z Edkiem stado przez kwitnące miasteczko. Zbieraj pióra, przeskakuj piłki i wołaj pisklęta. Wybierz przygodę lub swobodny spacer solo albo w grupie od 2 do 5 osób.",
+    "scene": "Podzielcie się na przewodnika i strażnika ogonka. Przewodnik wypatruje piłek, a strażnik liczy maluchy na zakręcie. Umówcie się na ciche „gę, gę”, kiedy trzeba kogoś zawołać. Po minięciu charakterystycznego domu przekażcie prowadzenie kolejnej osobie.",
+    "question": "Jak poprowadzić długi szereg, żeby ostatnia gąska nadążyła?",
+    "activity": "Narysujcie szlak kaczym krokiem. Niech każda kolejna papierowa gąska stanie w śladach poprzedniej. Co zrobi ogon na zakręcie?"
+  },
+  {
+    "slug": "fabryka-czekolady",
+    "title": "Fabryka czekolady",
+    "image": "/gry/fabryka-czekolady/cover.webp",
+    "video": "/gry/fabryka-czekolady/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Cukiernia przyjmuje zamówienie od kosmity",
+    "lead": "Symulator czekoladziarni z Edkiem. Napełnij wirujące foremki, dodaj nadzienie i zapakuj słodkości w złotko. Twórz własne receptury solo lub w zespole do 5 osób.",
+    "scene": "Wymyślcie klienta, który pierwszy raz widzi tabliczkę czekolady. Dziecko wybiera dla niego kształt i nadzienie, dorosły wymyśla nazwę. Przy nalewaniu zmieniajcie się po każdej foremce. Na koniec opowiedzcie klientowi, po czym rozpozna waszą paczuszkę w złotku.",
+    "question": "Co narysujecie na opakowaniu bez używania liter?",
+    "activity": "Zaprojektujcie czekoladkę w kształcie robota. Gdzie umieścicie nadzienie, a gdzie zostawicie miejsce na chrupiący dodatek?"
+  },
+  {
+    "slug": "squishy",
+    "title": "Squishy",
+    "image": "/gry/squishy/cover.webp",
+    "video": "/gry/squishy/karta.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "budowanie"
+    ],
+    "focus": "inne",
+    "heading": "Potworek o bardzo rozciągliwym nosie",
+    "lead": "Symulator gniotków 3D. Wybierz spośród 20 kształtów. Dodaj wzór, buźkę i ozdoby. Ustaw miękkość, zgniataj bez limitu i wypróbuj gniotki przyjaciół.",
+    "scene": "Dziecko wybiera bryłę, dorosły proponuje minę, a ozdobę wybieracie na zmianę. Dajcie stworzeniu imię, kiedy pierwszy raz odzyska kształt. Potem ukryjcie część ekranu dłonią i sprawdźcie, czy po samej buźce rozpoznacie, jak mocno ktoś je ścisnął.",
+    "question": "Jaką minę zrobiłby ten stworek po obudzeniu?",
+    "activity": "Narysujcie trzy miny tego samego gniotka przed ściśnięciem, w trakcie i tuż po. Którą minę wybierzecie na okładkę?"
+  },
+  {
+    "slug": "glina",
+    "title": "Glina",
+    "image": "/gry/glina/cover.webp",
+    "video": "/gry/glina/karta.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "budowanie"
+    ],
+    "focus": "razem",
+    "heading": "Czy wysoki wazon wygra z pękatym dzbankiem?",
+    "lead": "Symulator garncarstwa. Wytocz naczynie z Edkiem, ozdób je i sprawdź, ile wody pomieści. Z przyjaciółmi stwórz wspólną kolekcję.",
+    "scene": "Każdy projektuje naczynie, a przed nalaniem wody wszyscy obstawiają wynik. Zapiszcie przewidywania na dwóch karteczkach. Po próbie ułóżcie opowieść o tym, do czego Edek użyje każdego wazonu. Na rodzinną wystawę wybierzcie też ulubiony wzór.",
+    "question": "Co zmienicie w następnym naczyniu, aby zmieściło więcej wody?",
+    "activity": "Obrysujcie na kartce wymyślone wazony. Dorysujcie linię wody i spróbujcie przewidzieć, w którym zmieści się najwięcej."
+  },
+  {
+    "slug": "traktor-edka",
+    "title": "Traktor Edka",
+    "image": "/gry/traktor-edka/cover.webp",
+    "video": "/klipy/game-cards/traktor-edka-110d282478.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "przygody"
+    ],
+    "focus": "inne",
+    "heading": "Poranek z listą spraw gospodarza",
+    "lead": "Pomóż Edkowi skosić pszenicę, posadzić i podlać marchewki, nakarmić zwierzęta i zebrać jajka.",
+    "scene": "Narysujcie kłos, marchewkę i jajko. Dziecko wybiera pierwsze zadanie, dorosły skreśla załatwione sprawy na kartce. W połowie pracy niech kierowca opowie pomocnikowi, co widzi z kabiny. Potem zmieńcie perspektywę i poszukajcie miejsca, które łatwo było przeoczyć.",
+    "question": "Od jakiej pracy zaczęlibyście następny poranek u Edka?",
+    "activity": "Podzielcie narysowaną farmę na grządki, pola i zagrody. Poprowadźcie drogę traktora od stodoły do ostatniej marchewki."
+  },
+  {
+    "slug": "przeprowadzka-gigantow",
+    "title": "Przeprowadzka gigantów",
+    "image": "/gry/przeprowadzka-gigantow/cover.webp",
+    "video": "/gry/przeprowadzka-gigantow/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "przygody"
+    ],
+    "focus": "razem",
+    "heading": "Przeprowadzka wazonu po prababci",
+    "lead": "Rodzinny symulator przeprowadzki. Zbuduj most z książki i dowieź ogromny wazon bez stłuczki.",
+    "scene": "Wymyślcie, dlaczego wazon jest tak ważny dla rodziny gigantów. Osoba przy pierwszym uchwycie zapowiada skręt. Kto jest z tyłu, ma prawo zawołać „stop” przed mostem. Po przeprawie spróbujcie jeszcze raz, zmieniając osobę wydającą komendy.",
+    "question": "Które słowo pomogło najbardziej na wąskim przejściu?",
+    "activity": "Zaprojektujcie pokój dla olbrzyma. Jak malutki robot mógłby przejść z biurka na półkę, nie dotykając podłogi?"
+  },
+  {
+    "slug": "minigolf",
+    "title": "Minigolf",
+    "image": "/gry/minigolf/cover.webp",
+    "video": "/klipy/game-cards/minigolf-eccc6136c8.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 4,
+    "tags": [
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "pojedynek",
+    "heading": "Puchar domowej pracowni",
+    "lead": "Dziewięć pól w pracowni Edka. Odbij piłkę od bandy, omiń wirniki i zdobądź puchar Edka.",
+    "scene": "Zanim piłka ruszy, druga osoba pokazuje palcem przewidywane miejsce jej zatrzymania. Po strzale przyznajcie punkt za trafną prognozę. Na następnym polu zawodnik i komentator zamieniają się. Możecie zdobyć dwa puchary, za uderzenia i za przewidywanie toru piłki.",
+    "question": "Przy którym dołku banda okazała się najlepszym pomocnikiem?",
+    "activity": "Narysujcie własny dołek z ruchomą przeszkodą. Zaznaczcie linię uderzenia oraz drugi wariant, gdy droga na wprost jest zamknięta."
+  },
+  {
+    "slug": "pociag-donikad",
+    "title": "Pociąg donikąd",
+    "image": "/img/game-cards/pociag-donikad-4d15b7f849.webp",
+    "video": "/klipy/game-cards/pociag-donikad-858b815b32.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "budowanie"
+    ],
+    "focus": "razem",
+    "heading": "Maszynista nie może zatrzymać pociągu",
+    "lead": "Zbuduj mosty, wydrąż tunele i ułóż tory, zanim rozpędzony parowóz dojedzie do luki. Samodzielnie lub z załogą!",
+    "scene": "Jedno z was zostaje dyżurnym ruchu i śledzi parowóz. Drugie wypatruje miejsc na most albo tunel. Dyżurny może mówić tylko o najbliższej przerwie. Zmieńcie role po pierwszym udanym przejeździe i wymyślcie nazwę stacji końcowej.",
+    "question": "Jak brzmiałby komunikat dla pasażerów tuż przed tunelem?",
+    "activity": "Ułóżcie tory z pasków papieru. Ktoś dorysowuje po drodze górę i rzekę. Gdzie zbudujecie most, a gdzie tunel?"
+  },
+  {
+    "slug": "edek-party",
+    "title": "EDEK Party",
+    "image": "/gry/edek-party/cover.webp",
+    "video": "/klipy/game-cards/edek-party-ae065c3333.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Rodzinny turniej z nagrodą za cierpliwość",
+    "lead": "Cztery losowe rundy, pięć aren i jedno podium. Zagraj z Edkiem na kanapie lub online!",
+    "scene": "Przed startem wybierzcie specjalną nagrodę za najlepsze wyczucie chwili. W zabawie z kwiatem każdy po cichu zgaduje, kiedy zrobi się zielony. Po czterech rundach pozwólcie ostatniej osobie na podium wybrać najzabawniejszą konkurencję i poprowadzić dekorację.",
+    "question": "W której zabawie czekanie okazało się trudniejsze od szybkiego ruchu?",
+    "activity": "Wymyślcie piątą konkurencję na rodzinny turniej. Powinna mieć takie zasady, które można wytłumaczyć w jednym zdaniu."
+  },
+  {
+    "slug": "piaskownica",
+    "title": "Piaskownica",
+    "image": "/gry/piaskownica/cover.webp",
+    "video": "/klipy/game-cards/piaskownica-7087ec4395.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "budowanie",
+      "dla-najmlodszych"
+    ],
+    "focus": "inne",
+    "heading": "Kaczuszka zamawia rejs pod zamek",
+    "lead": "Wykop kanał dla kaczuszki, ulep babki i zbuduj zamki razem z Edkiem.",
+    "scene": "Mała pasażerka chce obejrzeć wszystkie wieże bez wysiadania. Jedna osoba buduje zamek, druga szuka drogi dla łódki z kaczuszką. Podczas kopania wymyślcie nazwy kolejnych przystani. Gdy woda ruszy, niech dziecko opowiada, co kaczuszka mija po drodze.",
+    "question": "Gdzie powinna znaleźć się przystań dla gości zamku?",
+    "activity": "Narysujcie zamek z fosą i zgubioną kaczuszkę. Jedną kreską połączcie oba miejsca bez naruszenia murów."
+  },
+  {
+    "slug": "dobranoc-edku",
+    "title": "Dobranoc Edku",
+    "image": "/gry/dobranoc-edku/cover.webp",
+    "video": "/klipy/game-cards/dobranoc-edku-9ec7afb96c.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "dla-najmlodszych",
+      "muzyka"
+    ],
+    "focus": "inne",
+    "heading": "Królik nie wie, którą piżamę wybrać",
+    "lead": "Umyj ząbki królikowi i kotkowi, wybierz piżamę dla Edka i otul całą trójkę. Zgaś lampkę i posłuchaj kołysanki.",
+    "scene": "Niech dziecko powie w imieniu królika, dlaczego dana piżama spodoba się Edkowi. Dorosły odpowiada jako zaspany kotek. Każde z was układa jedno zdanie na dobranoc. Po zgaszeniu lampki odłóżcie urządzenie i dokończcie własną kołysankę bez ekranu.",
+    "question": "Jakie ostatnie zdanie szepnie kotek do ucha Edka?",
+    "activity": "Złóżcie kartkę na cztery części. Narysujcie własny wieczorny rytuał, a w ostatnim okienku sen Edka."
+  },
+  {
+    "slug": "wyspa-edka",
+    "title": "Wyspa Edka",
+    "image": "/img/game-cards/wyspa-edka-d4f681ab65.webp",
+    "video": "/klipy/game-cards/wyspa-edka-9f06434d97.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "kreatywne"
+    ],
+    "focus": "inne",
+    "heading": "Rodzinne muzeum jednego eksponatu",
+    "lead": "Odwiedź Polę, łów ryby, łap owady i urządzaj domek. Wypełnij muzeum razem ze znajomymi.",
+    "scene": "Każda osoba wybiera jeden okaz i wymyśla dla niego podpis, jak w prawdziwym muzeum. Opowiedzcie sobie, gdzie trafił do torby i co was w nim zdziwiło. W następnej wyprawie młodszy kustosz wybiera, czy szukacie w wodzie, czy na lądzie.",
+    "question": "Który eksponat umieścicie zaraz przy wejściu?",
+    "activity": "Zróbcie domowe muzeum z trzech rodzinnych pamiątek. Do każdej wymyślcie tabliczkę z nazwą i historią odkrycia."
+  },
+  {
+    "slug": "edek-kurier",
+    "title": "Edek Kurier",
+    "image": "/gry/edek-kurier/cover.webp",
+    "video": "/klipy/game-cards/edek-kurier-52a33b625e.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Paczka dla pana spod deszczowej witryny",
+    "lead": "Prowadź furgonetkę Edka po deszczu. Zaparkuj przy witrynie i zanieś paczkę do drzwi. Ścigaj się z przyjaciółmi na trzech trasach.",
+    "scene": "Wymyślcie, co może zawierać przesyłka, i podajcie trzy wskazówki bez wypowiadania nazwy przedmiotu. Zanim kurier dotrze do drzwi, druga osoba próbuje odgadnąć zawartość. W rewanżu pilot wybiera miejsce do zaparkowania, a kurier ocenia długość spaceru.",
+    "question": "Czy warto było podjechać jeszcze kawałek, czy szybciej było dojść pieszo?",
+    "activity": "Narysujcie plan dzielnicy i kopertę z adresem zapisanym w obrazkach. Czy kurier rozpozna właściwy dom?"
+  },
+  {
+    "slug": "edek-lampiony",
+    "title": "Szlak lampionów",
+    "image": "/gry/edek-lampiony/cover.webp",
+    "video": "/klipy/game-cards/edek-lampiony-1e4f3a8743.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "muzyka"
+    ],
+    "focus": "razem",
+    "heading": "Koncert świetlików w porcie w chmurach",
+    "lead": "Popłyń z Edkiem przez mokradła. Zapal lampiony w rytm melodii i dotrzyj do portu w chmurach.",
+    "scene": "Dorosły powtarza melodię głosem, a dziecko rysuje w powietrzu miejsca świateł. Przy następnym fragmencie zamieńcie słuchanie na wystukiwanie rytmu jednym palcem. Na koniec niech każda osoba pilnuje swojego lampionu. Zanim go zapalicie, dajcie sobie znak skinieniem głowy.",
+    "question": "Który fragment melodii rozpoznacie po samych przerwach?",
+    "activity": "Ułóżcie na kartce lampiony w trzech kolorach. Każdy kolor dostaje własny dźwięk. Zagrajcie podpisane w ten sposób imię."
+  },
+  {
+    "slug": "ubieramy-edka",
+    "title": "Ubieramy Edka",
+    "image": "/img/game-cards/ubieramy-edka-7413354970.webp",
+    "video": "/klipy/game-cards/ubieramy-edka-410422aa44.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 2,
+    "tags": [
+      "kreatywne",
+      "dla-najmlodszych"
+    ],
+    "focus": "razem",
+    "heading": "Pirat dostał zaproszenie na bal dinozaurów",
+    "lead": "Połącz w pary ubrania, wymyśl własny strój i zatańcz z Edkiem na wybiegu. W pokoju zbierajcie gwiazdki razem!",
+    "scene": "Dziecko losuje okazję do przebrania, dorosły wybiera jeden obowiązkowy dodatek. Na przygotowanie stroju pozwólcie każdej osobie wykorzystać własną kolej. Gdy Edek zatańczy, komentator ma za zadanie wyjaśnić publiczności, dlaczego właśnie ten strój pasuje na bal.",
+    "question": "Co założyłby dinozaur na swój pierwszy rejs?",
+    "activity": "Z papieru wytnijcie jeden kapelusz i zaprojektujcie dla niego dwa stroje na zupełnie różne okazje."
+  },
+  {
+    "slug": "edek-parkour",
+    "title": "EDEK Parkour",
+    "image": "/img/game-cards/edek-parkour-1c71e02b9c.webp",
+    "video": "/klipy/game-cards/edek-parkour-a7647c1953.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Listonosz z dachu niesie złoty klucz",
+    "lead": "Ścigaj się po dachach miasta olbrzymów. Zdobądź klucz i nakręć pozytywkę!",
+    "scene": "Wymyślcie, dla kogo ma zagrać pozytywka. Jedna osoba prowadzi, a druga zapamiętuje drogę przez dachy, używając nazw wymyślonych dla budynków. Po zmianie ról poproście o podpowiedź dopiero przy drugim nieudanym skoku. Sprawdźcie, czy nazwy ułatwiły powrót.",
+    "question": "Jak nazwiecie dach, na którym najlepiej wychodzi salto?",
+    "activity": "Zaprojektujcie na kartce trasę po dachach. Dorysujcie wyraźne znaki, które powiedzą zawodnikowi, gdzie trzeba się zatrzymać."
+  },
+  {
+    "slug": "kto-tak-robi",
+    "title": "Kto tak robi?",
+    "image": "/img/game-cards/kto-tak-robi-6e2b5ff09f.webp",
+    "video": "/klipy/game-cards/kto-tak-robi-d36473c870.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 2,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Dzisiaj rodzic udaje silnik",
+    "lead": "Posłuchaj i wskaż, co słyszysz. Razem z Edkiem ożywiaj zwierzęta, pojazdy i przedmioty.",
+    "scene": "Najpierw dziecko odpowiada na zagadkę Edka. Gdy zabawka ożyje, dorosły próbuje powtórzyć jej odgłos. W kolejnej turze naśladuje go dziecko, a dorosły wybiera obrazek. Na koniec poszukajcie w domu dwóch przedmiotów, które brzmią prawie tak samo.",
+    "question": "Czy potrafisz pokazać ten dźwięk samymi dłońmi?",
+    "activity": "Schowajcie za plecami klucze albo kartkę papieru. Spróbujcie odgadnąć dźwięk najpierw po jednej sekundzie, potem po trzech."
+  },
+  {
+    "slug": "turbo-snieg",
+    "title": "Turbo Śnieg",
+    "image": "/img/game-cards/turbo-snieg-3afb15083e.webp",
+    "video": "/klipy/game-cards/turbo-snieg-5e56cf9c1c.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Zimowy pokaz z dwiema notami",
+    "lead": "Śmigaj na desce z Edkiem! Skacz nad lodem, kręć salta i zbieraj gwiazdy.",
+    "scene": "Na podzielonym ekranie jedna osoba próbuje zebrać możliwie dużo gwiazdek, druga szuka miejsca na najładniejsze salto. Po zjeździe zamieńcie się celami. Ustalcie własne dwie noty za styl lądowania i za znalezienie dobrej drogi między przeszkodami.",
+    "question": "Gdzie na stoku ustawilibyście trybunę dla widzów?",
+    "activity": "Wytnijcie z papieru dwa stoki o różnym nachyleniu. Dorysujcie ślad deski w powietrzu i miejsce lądowania."
+  },
+  {
+    "slug": "edek-kart",
+    "title": "EDEK Kart",
+    "image": "/img/game-cards/edek-kart-6ab7601f43.webp",
+    "video": "/klipy/game-cards/edek-kart-58cfe2bb5d.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Domowy wyścig o najczystszy zakręt",
+    "lead": "Wybierz pojazd, rozpędź się na zakręcie i przeskocz nad kanałem. Ścigaj się solo, we dwoje na jednym ekranie lub w pokoju dla czterech osób.",
+    "scene": "Dajcie każdemu pojazdowi nazwę. Przed startem wybierzcie jeden zakręt, na którym będziecie przyglądać się sobie nawzajem. Po mecie każdy opowiada, jak drugiej osobie udało się wyjechać na prostą. Później spróbujcie odtworzyć podpatrzony manewr.",
+    "question": "Czyj pojazd najrówniej wylądował po drugiej stronie kanału?",
+    "activity": "Narysujcie tor w kształcie jednej litery imienia. Gdzie stanie trybuna, z której widać najciekawszy zakręt?"
+  },
+  {
+    "slug": "edek-band",
+    "title": "EDEK Band",
+    "image": "/img/game-cards/edek-band-28e470898a.webp",
+    "video": "/klipy/game-cards/edek-band-7e234dcac1.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "muzyka",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Próba zespołu w domowym studiu",
+    "lead": "Zagraj z Edkiem w studiu nagrań. Wybierz instrument i złap rytm w trzech utworach!",
+    "scene": "Wymyślcie nazwę zespołu i wybierzcie instrumenty. Przed pierwszym utworem perkusista wystukuje na kolanach cztery równe uderzenia. Druga osoba dołącza na ostatnim. Po piosence spróbujcie wystukać ulubiony fragment na zmianę, jak muzyczną rozmowę z Edkiem.",
+    "question": "Po ilu dźwiękach da się rozpoznać waszą ulubioną piosenkę?",
+    "activity": "Utwórzcie duet perkusyjny. Jedna osoba wystukuje stały puls, druga dodaje klaśnięcie co cztery uderzenia. Zamieńcie się."
+  },
+  {
+    "slug": "galaretkowe-edki",
+    "title": "Galaretkowe Edki",
+    "image": "/img/game-cards/galaretkowe-edki-20106f214e.webp",
+    "video": "/klipy/game-cards/galaretkowe-edki-0e2b3b07d4.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Kelnerzy niosą deser na gwiazdę",
+    "lead": "Chwyć tacę, zbudujcie most i zanieście chwiejną galaretkę na gwiazdę!",
+    "scene": "Wybierzcie słowo, po którym obie osoby zwalniają. Przed każdym zakrętem kelner z przodu zapowiada zmianę kierunku, a drugi sprawdza, czy deser przestał falować. Po dostawie zamieńcie się prowadzeniem. Spróbujcie opisać tę podróż głosem bardzo przejętej galaretki.",
+    "question": "W którym miejscu deser najbardziej chciał uciec z tacy?",
+    "activity": "Narysujcie komiks o galaretce w autobusie. Co dzieje się z jej kształtem podczas ruszania, skręcania i zatrzymania?"
+  },
+  {
+    "slug": "magiczne-ksztalty",
+    "title": "Magiczne kształty",
+    "image": "/img/game-cards/magiczne-ksztalty-89c33685a2.webp",
+    "video": "/klipy/game-cards/magiczne-ksztalty-4fa5a80c61.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Detektywi szukają klocka bez nazwy",
+    "lead": "Dopasuj wesołe klocki i rozświetl tęczowy ogród Edka. Zobacz, jak ożyją trzy zabawki!",
+    "scene": "Opisz figurę, nie podając jej nazwy. Możesz mówić o rogach, prostych brzegach i tym, czy potoczyłaby się po stole. Druga osoba znajduje klocek i jego miejsce. Gdy zabawka ożyje, zamieńcie się rolami i poszukajcie podobnego kształtu w pokoju.",
+    "question": "Co w waszym domu ma taki sam obrys jak wybrany klocek?",
+    "activity": "Poszukajcie w pokoju trzech różnych kół. Które można zobaczyć tylko wtedy, gdy patrzy się na przedmiot z góry?"
+  },
+  {
+    "slug": "skarby-edka",
+    "title": "Skarby Edka",
+    "image": "/img/game-cards/skarby-edka-3feaf8fb28.webp",
+    "video": "/klipy/game-cards/skarby-edka-43a3d702bf.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Muzeum przedmiotów o niewiadomym przeznaczeniu",
+    "lead": "Odkop z Edkiem 15 skarbów w podziemnej komorze. Przesuwaj i obracaj znaleziska samodzielnie lub z przyjaciółmi.",
+    "scene": "Przy każdym odkryciu jedna osoba zgaduje, do czego mógł służyć przedmiot. Druga opowiada zupełnie inną historię na podstawie jego kształtu. Dopiero wtedy obejrzyjcie go z drugiej strony. Pod koniec wyprawy wybierzcie najbardziej tajemnicze znalezisko do gabloty.",
+    "question": "Jaki ślad przekonał was do zmiany pierwszej hipotezy?",
+    "activity": "Zakryjcie część rysunku czystą kartką. Odsłaniajcie po wąskim pasku, aż druga osoba rozpozna ukryty skarb."
+  },
+  {
+    "slug": "edek-szczyt",
+    "title": "EDEK Szczyt",
+    "image": "/img/game-cards/edek-szczyt-b5d92ca532.webp",
+    "video": "/klipy/game-cards/edek-szczyt-dad9e30f41.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Wyprawa, na której czekamy na ostatnią osobę",
+    "lead": "Wejdź z Edkiem na szczyt. Chwytaj krawędzie, zbieraj gwiazdy i pomóż drużynie wrócić na skałę.",
+    "scene": "Na każdej fladze zróbcie krótką odprawę. Niech osoba, która dotarła tam pierwsza, wskaże pozostałym najwygodniejszy chwyt. Następny odcinek prowadzi ktoś inny. Ustalcie własny sukces wyprawy, na przykład wspólny powrót na skałę po trudnym skoku.",
+    "question": "Kto wskazał krawędź, której wcześniej nikt nie zauważył?",
+    "activity": "Narysujcie na ścianie z papieru kolorowe chwyty. Poprowadźcie do flagi dwie trasy, które spotykają się tylko raz."
+  },
+  {
+    "slug": "domki-edka",
+    "title": "Domki Edka",
+    "image": "/img/game-cards/domki-edka-016ab3053e.webp",
+    "video": "/klipy/game-cards/domki-edka-dd8cf7bdc7.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie"
+    ],
+    "focus": "inne",
+    "heading": "Trzy pluszaki i jeden zagubiony skarb",
+    "lead": "Urządź leśny domek, odkryj skarby i wymyśl własną historię z Edkiem i trzema pluszakami.",
+    "scene": "Każdy wybiera bohatera z leśnego domku. Pierwsza osoba ustawia przedmiot na dole i zaczyna opowieść. Druga przenosi akcję na piętro i dodaje niespodziankę. Wróćcie na dół dopiero wtedy, kiedy pluszaki ustalą, komu oddać znaleziony skarb.",
+    "question": "Który pokój urządzilibyście dla gościa, który boi się ciemności?",
+    "activity": "Narysujcie dwa piętra na osobnych kartkach. Nałóżcie je na siebie pod światło i sprawdźcie, czy schody się spotykają."
+  },
+  {
+    "slug": "pociag-kolorow",
+    "title": "Pociąg kolorów",
+    "image": "/img/game-cards/pociag-kolorow-64eb7b1fc6.webp",
+    "video": "/klipy/game-cards/pociag-kolorow-980cd32ea2.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Na stacji czeka bardzo kolorowa kolejka",
+    "lead": "Załadujcie zabawki do wagonów w tych samych kolorach i wybierzcie trasę przez pięć krain.",
+    "scene": "Dziecko jako zawiadowca wywołuje kolor wagonu, a rodzic proponuje zabawkę do przewiezienia. Raz umyślnie zaproponuj zabawkę innej barwy i pozwól zawiadowcy wyjaśnić pomyłkę. Przed odjazdem zamieńcie się obowiązkami i wymyślcie nazwę krainy docelowej.",
+    "question": "Co jeszcze można by załadować do wagonu w wybranym kolorze?",
+    "activity": "Z kolorowych pasków ułóżcie pociąg według własnej reguły. Jaki wagon powinien pojechać na końcu i dlaczego?"
+  },
+  {
+    "slug": "tajny-rysunek",
+    "title": "Tajny Rysunek",
+    "image": "/img/game-cards/tajny-rysunek-739c44c2f8.webp",
+    "video": "/klipy/game-cards/tajny-rysunek-bf37410438.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "kreatywne"
+    ],
+    "focus": "inne",
+    "heading": "Czy to ogon, czy uchwyt od kubka?",
+    "lead": "Co rysuje Edek? Zgaduj obrazkami lub ułóż tajny rysunek dla drugiej osoby w prywatnym pokoju.",
+    "scene": "Zatrzymajcie pierwsze skojarzenie dla siebie, dopóki na ekranie nie pojawi się kolejna kreska. Wtedy każdy podaje jedną możliwość. Po ujawnieniu odpowiedzi weźcie kartkę. Zacznijcie od tego samego łuku i dorysujcie do niego dwie różne rzeczy.",
+    "question": "Która kreska przekonała was do zmiany odpowiedzi?",
+    "activity": "Narysujcie wspólnie przedmiot po jednej kresce na zmianę. Czy po piątej kresce oboje nadal rysujecie tę samą rzecz?"
+  },
+  {
+    "slug": "edek-mowi",
+    "title": "Edek mówi",
+    "image": "/img/game-cards/edek-mowi-9114db2dd6.webp",
+    "video": "/klipy/game-cards/edek-mowi-262478514f.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 2,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Dzisiaj to dziecko wydaje polecenia",
+    "lead": "Posłuchaj Edka i znajdź zabawki. Poznawaj kolory, liczby i rozmiary. Graj samodzielnie lub w parze.",
+    "scene": "Po zagadce Edka daj dziecku szansę ułożyć własną. Na stole rozłóżcie kilka dobrze znanych przedmiotów. Młodsza osoba prosi o rzecz w konkretnym kolorze, dorosły pyta o rozmiar. Potem sprawdźcie, czy wystarczyło informacji do wyboru jednej rzeczy.",
+    "question": "Jak opisać przedmiot, kiedy dwa wyglądają prawie tak samo?",
+    "activity": "Wybierzcie trzy przedmioty o podobnej barwie. Opiszcie jeden z nich, używając tylko kształtu i wielkości."
+  },
+  {
+    "slug": "zwierzakowo",
+    "title": "Zwierzakowo",
+    "image": "/img/game-cards/zwierzakowo-1bc059bda4.webp",
+    "video": "/klipy/game-cards/zwierzakowo-9cfcf1d868.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Dziennik jednego dnia pandy",
+    "lead": "Zaopiekuj się małą pandą rudą. Podaj jej jabłko, pobaw się piłką, wyczesz futerko i utul ją do snu.",
+    "scene": "Podsuwaj dziecku dwie możliwości naraz, na przykład piłkę albo szczotkę. Pozwól mu zauważyć reakcję zwierzaka i zdecydować o kolejnym zajęciu. Po ostatnim zadaniu dorosły zaczyna pamiętnik od zdania „Dziś rano dostałam jabłko”. Dziecko dopowiada resztę.",
+    "question": "Po czym poznaliście, że pora zakończyć zabawę pandy?",
+    "activity": "Narysujcie obrazkowy pamiętnik pandy. Pokażcie po jednym zdarzeniu z poranka, południa i wieczoru."
+  },
+  {
+    "slug": "moje-zoo",
+    "title": "Moje Zoo",
+    "image": "/img/game-cards/moje-zoo-6d5b8a3b7e.webp",
+    "video": "/klipy/game-cards/moje-zoo-0e8882ea6f.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "dla-najmlodszych"
+    ],
+    "focus": "razem",
+    "heading": "Żyrafa, panda i słoniątko czekają na gości",
+    "lead": "Zbuduj trzy wybiegi z Edkiem. Nakarm żyrafę, pandę i słoniątko razem ze znajomymi!",
+    "scene": "Niech każdy opiekun oprowadzi resztę po jednym wybiegu i opowie, co zrobił dla mieszkańca. Jeśli gracie we dwoje, trzeci wybieg zaprojektujcie wspólnie. Na koniec jedna osoba udaje gościa, który nic jeszcze nie wie o waszym zoo.",
+    "question": "Co pokażecie najpierw komuś, kto najbardziej lubi słonie?",
+    "activity": "Ułóżcie plan zoo z trzech wysp i ścieżki dla opiekuna. Zaprojektujcie dla każdego zwierzaka inne miejsce odpoczynku."
+  },
+  {
+    "slug": "ogrodek-edka",
+    "title": "Ogródek Edka",
+    "image": "/img/game-cards/ogrodek-edka-ecd0eb4cb9.webp",
+    "video": "/klipy/game-cards/ogrodek-edka-fd1f17939d.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne"
+    ],
+    "focus": "inne",
+    "heading": "Kwiaciarnia szykuje bukiet niespodziankę",
+    "lead": "Posadź kwiaty, podlej je w odpowiedniej chwili i zbierz bukiet. Zaproś znajomych do ogrodu i odkryjcie razem złote, tęczowe i świecące odmiany.",
+    "scene": "Umówcie się, że bukiet ma przypominać komuś ulubioną porę roku. Jedna osoba wybiera nasiona, druga pilnuje podlewania. Gdy kwiaty wyrosną, wspólnie wybierzcie adresata. Każdy układa jedno zdanie, które można by dołączyć na małym bileciku.",
+    "question": "Jak pokazać w bukiecie deszczowy poranek?",
+    "activity": "Na trzech kartkach pokażcie kolejne etapy wzrostu wymyślonej rośliny. Pomieszajcie obrazki i poproście kogoś o ułożenie ich po kolei."
+  },
+  {
+    "slug": "wesole-cyferki",
+    "title": "Wesołe cyferki",
+    "image": "/img/game-cards/wesole-cyferki-74688e1ce2.webp",
+    "video": "/klipy/game-cards/wesole-cyferki-2ac0d87ca5.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Sklep, w którym za jabłka płaci się koralikami",
+    "lead": "Policz z Edkiem owoce, autka i zwierzątka w pracowni nad chmurami. Obróć pokrętło z tańczącą cyfrą i zbierz gwiazdki!",
+    "scene": "Dziecko liczy owoce na ekranie, a dorosły przy każdym owocu wystawia jeden palec. Porównajcie palce z koralikami. Po zmianie ról poproś o tyle samo klaśnięć, ile widzicie samochodów. Sprawdźcie, czy tę samą liczbę rozpoznacie także po dźwięku.",
+    "question": "Czy wynik się zmieni, gdy policzymy autka od prawej strony?",
+    "activity": "Ułóżcie pięć kredek najpierw w rzędzie, potem w gwiazdę. Ile kredek widzicie po zmianie układu?"
+  },
+  {
+    "slug": "klocki-3d-edka",
+    "title": "Klocki 3D Edka",
+    "image": "/img/game-cards/klocki-3d-edka-198fa0b604.webp",
+    "video": "/klipy/game-cards/klocki-3d-edka-44768d1434.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Konstruktor i pilot zamieniają się fotelami",
+    "lead": "Zbuduj maszynę z Edkiem i przeleć przez złote obręcze. Buduj samodzielnie lub razem ze znajomymi.",
+    "scene": "Jedna osoba opisuje potrzebną część, druga szuka jej w szufladce. Przed ostatnim mocowaniem wymyślcie nazwę maszyny. Po starcie role się odwracają. Konstruktor wskazuje obręcze, a pilot decyduje, jak do nich dotrzeć. Po lądowaniu narysujcie odznakę załogi.",
+    "question": "Który klocek rozpoznacie, nawet jeśli ktoś obróci go do góry nogami?",
+    "activity": "Naszkicujcie wymarzony pojazd z pięciu figur geometrycznych. Obok każdego elementu dopiszcie jego zadanie w locie."
+  },
+  {
+    "slug": "wielka-zjezdzalnia",
+    "title": "Wielka Zjeżdżalnia",
+    "image": "/img/game-cards/wielka-zjezdzalnia-67edabfb2f.webp",
+    "video": "/klipy/game-cards/wielka-zjezdzalnia-4b93b394c9.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Dwie odnogi i jeden wielki plusk",
+    "lead": "Wskakuj z Edkiem na koło! Łap gwiazdki, przeskakuj piłki i wybierz odnogę na pięciu wodnych trasach.",
+    "scene": "W duecie rozdzielcie się przy pierwszym rozwidleniu. Każdy zapamiętuje jeden szczegół, którego druga osoba mogła nie widzieć. Po plusku na mecie opowiedzcie o obu trasach i w rewanżu sprawdźcie opis kolegi, jadąc jego odnogą.",
+    "question": "Którą z pięciu tras polecilibyście komuś, kto pierwszy raz wsiada na koło?",
+    "activity": "Narysujcie zjeżdżalnię dwoma kolorami od rozwidlenia aż do basenu. Dodajcie po drodze miejsca, z których widać drugą trasę."
+  },
+  {
+    "slug": "magiczna-kolorowanka",
+    "title": "Magiczna kolorowanka",
+    "image": "/img/game-cards/magiczna-kolorowanka-927619528c.webp",
+    "video": "/klipy/game-cards/magiczna-kolorowanka-ad26d4922c.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne"
+    ],
+    "focus": "razem",
+    "heading": "Smok i kaczuszka zakładają wspólną drużynę",
+    "lead": "Maluj z Edkiem! Rozłóż książkę i ożyw trzy zwierzaki. Samodzielnie lub razem ze znajomymi.",
+    "scene": "Wybierzcie dwa kolory klubowe. Dziecko rozdziela je na smoku, dorosły szuka dla nich miejsca na kaczuszce. Przy króliczku każdy wybiera po jednym polu. Gdy postacie ożyją, nadajcie drużynie imię i wymyślcie, dokąd wyruszy po zamknięciu książki.",
+    "question": "Jaki mały detal pozwala rozpoznać, że wszystkie trzy zwierzaki grają razem?",
+    "activity": "Zaprojektujcie dla drużyny czwartą postać. W jakim miejscu nosi wspólny znak i jak porusza się po ożywieniu?"
+  },
+  {
+    "slug": "neon-drift",
+    "title": "NEON Drift",
+    "image": "/img/game-cards/neon-drift-929afce7ab.webp",
+    "video": "/klipy/game-cards/neon-drift-265a14bd6f.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Nocny rajd ze zmianą pilota",
+    "lead": "Ścigaj się z Edkiem na trzech nocnych trasach. Łap gwiazdki, omijaj opony i puść drift, żeby odpalić turbo!",
+    "scene": "Jedna osoba lubi ryzykowne skróty po gwiazdki, druga woli trzymać środek trasy. Wybierzcie jeden nocny tor i sprawdźcie oba podejścia. Po mecie każdy pokazuje przeciwnikowi jeden płynny skręt. W rewanżu spróbujcie naśladować styl drugiego kierowcy.",
+    "question": "Jakie światło na trasie pomaga zapamiętać najtrudniejszy zakręt?",
+    "activity": "Na ciemnym papierze narysujcie jasnymi kredkami tor widziany z góry. Który kolor pokaże kierunek jazdy po zmroku?"
+  },
+  {
+    "slug": "edek-na-linie",
+    "title": "Edek na linie",
+    "image": "/img/game-cards/edek-na-linie-a18c9cc5eb.webp",
+    "video": "/klipy/game-cards/edek-na-linie-a301a39778.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Rodzinne odliczanie do lotu",
+    "lead": "Przytrzymaj, żeby wystrzelić linę. Puść na zielonym, zanim lina pęknie!",
+    "scene": "Najpierw jedna osoba mówi „już”, kiedy pojawia się zieleń, a druga puszcza przycisk. Potem zastąpcie słowo pojedynczym klaśnięciem. W ostatniej próbie prowadzący decyduje sam. Zobaczcie, kiedy najrzadziej zdarzało się puścić za późno.",
+    "question": "Który sygnał dociera do ciebie najszybciej, kolor, głos czy klaśnięcie?",
+    "activity": "Jedna osoba przesuwa palec nad narysowaną osią, druga mówi „stop” przy zielonym odcinku. Skróćcie odcinek o połowę."
+  },
+  {
+    "slug": "warcaby-edka",
+    "title": "Warcaby Edka",
+    "image": "/img/game-cards/warcaby-edka-15216b0372.webp",
+    "video": "/klipy/game-cards/warcaby-edka-75ebfc479b.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 2,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "pojedynek",
+    "heading": "Bursztyn kontra jadeit w oranżerii",
+    "lead": "Rozłóż kasetkę w oranżerii. Zagraj bursztynem i jadeitem z Edkiem lub znajomym w warcaby 8 × 8.",
+    "scene": "W pierwszej partii każdy ma prawo raz poprosić drugą osobę o pokazanie groźnego skosu. Po pierwszej zdobytej damce zatrzymajcie się i wspólnie odtwórzcie dwa poprzednie posunięcia. W następnej partii zamieńcie się kolorami i spróbujcie przeprowadzić pionek innym brzegiem.",
+    "question": "Który pionek najbardziej pomógł damce, choć sam został z tyłu?",
+    "activity": "Narysujcie wycinek planszy i rozstawcie cztery papierowe pionki. Czy potraficie ułożyć zagadkę, która ma tylko jeden dobry ruch?"
+  },
+  {
+    "slug": "cymbergaj-edka",
+    "title": "Cymbergaj Edka",
+    "image": "/img/game-cards/cymbergaj-edka-5ad1281a1d.webp",
+    "video": "/klipy/game-cards/cymbergaj-edka-6d9938a2fd.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Mecz do pięciu z komentatorem od band",
+    "lead": "Wyceluj, odbij krążek od bandy i strzel pięć goli. Zagraj z Edkiem lub ze znajomym na jednym ekranie albo online.",
+    "scene": "Na początku wybierzcie ulubioną stronę stołu. Przy każdej bramce policzcie, ile razy krążek odbił się od bandy. Mecz rozstrzyga wynik na ekranie, a poza nim przyznajcie wyróżnienie za najbardziej zaskakującą drogę do bramki. Zwycięzca opisuje ją palcem na stole.",
+    "question": "Które odbicie najbardziej zmyliło obrońcę?",
+    "activity": "Na rysunku stołu zaznaczcie krążek i bramkę. Dorysujcie dwie drogi do celu, z których jedna prowadzi przez boczną ścianę."
+  },
+  {
+    "slug": "mistrz-wiezy",
+    "title": "Mistrz Wieży",
+    "image": "/img/game-cards/mistrz-wiezy-0bfb79f396.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 4,
+    "tags": [
+      "budowanie",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Architekci budują hotel ponad chmurami",
+    "lead": "Zbuduj najwyższą wieżę w pracowni Edka! Sprawdź wagę piętra, uwzględnij wiatr i wyceluj.",
+    "scene": "Każde piętro dostaje od budowniczego nową funkcję. Może być basenem, biblioteką albo lądowiskiem dla smoków. Przy zmianie osoby układającej kolejny element przekażcie sobie jedną wskazówkę o wietrze. Po zakończeniu spróbujcie wymienić piętra od dachu do parteru.",
+    "question": "Co otworzylibyście na najwyższym piętrze?",
+    "activity": "Ułóżcie na stole niską wieżę z papierowych pudełek. Jak zmieni się jej kształt, gdy na dole znajdzie się najmniejsze?"
+  },
+  {
+    "slug": "turbo-basket",
+    "title": "Turbo Basket",
+    "image": "/img/game-cards/turbo-basket-75d7a312b2.webp",
+    "video": "/klipy/game-cards/turbo-basket-9086d3b9b5.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Siedem punktów i jeden ulubiony zwód",
+    "lead": "Ograj rywala zwodem, traf za trzy albo zakończ akcję wsadem. Pierwsze 7 punktów wygrywa!",
+    "scene": "Pierwszy mecz poświęćcie odkryciu, kto najlepiej udaje zmianę kierunku. W przerwie niech każdy pokaże palcem na stole, dokąd spodziewał się ruchu rywala. W następnym meczu wybierzcie jedną akcję do opisania tak, jakby komentowało ją radio.",
+    "question": "Po czym dało się poznać, że zaraz padnie rzut?",
+    "activity": "Zaprojektujcie koszulkę drużyny i wybierzcie numer. Opowiedzcie, jak wyglądałaby wymarzona akcja w ostatniej sekundzie meczu."
+  },
+  {
+    "slug": "ping-pong-edka",
+    "title": "Ping-pong Edka",
+    "image": "/img/game-cards/ping-pong-edka-79ffa4f2fb.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Najdłuższa wymiana na Edek Open",
+    "lead": "Zagraj podkręconą piłkę w hali Edek Open! Graj z Edkiem, we dwoje na jednym ekranie lub w pokoju online.",
+    "scene": "Zanim zaczniecie liczyć punkty dla siebie, zagrajcie o wspólny rekord kolejnych odbić. Kto nie odbija, głośno podaje liczbę. W drugim podejściu pozwólcie sobie na jedno podkręcenie w każdej wymianie. Sprawdźcie, czy mimo tego utrzymacie piłkę w grze.",
+    "question": "Które zagranie najłatwiej było odebrać drugiej osobie?",
+    "activity": "Każdy rysuje na kartce drogę piłeczki po trzech odbiciach. Nałóżcie kartki na siebie i znajdźcie punkt przecięcia."
+  },
+  {
+    "slug": "szachy-edka",
+    "title": "Szachy Edka",
+    "image": "/img/game-cards/szachy-edka-8badac4cd2.webp",
+    "video": "/klipy/game-cards/szachy-edka-639a0970ba.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 2,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "pojedynek",
+    "heading": "Partia z jednym pytaniem ratunkowym",
+    "lead": "Wybierz drużynę i daj mata! Zagraj z Edkiem, we dwoje przy jednej szachownicy albo online.",
+    "scene": "Dajcie każdej osobie jeden żeton z papieru. W trudnej sytuacji można go wykorzystać na wspólne szukanie zagrożonej figury. Właściciel żetonu sam wybiera posunięcie. Po partii ustawcie na kartce pozycję, w której najbardziej przydała się rozmowa.",
+    "question": "Co zobaczyliście, patrząc na szachownicę od strony przeciwnika?",
+    "activity": "Narysujcie na małej szachownicy wieżę i skoczka. Pokolorujcie pola w ich zasięgu. Gdzie przecinają się oba kolory?"
+  },
+  {
+    "slug": "noc-w-muzeum",
+    "title": "Noc w muzeum",
+    "image": "/img/game-cards/noc-w-muzeum-aee3daab6a.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Przewodnik opowiada o posągu, który się rusza",
+    "lead": "Edek zbiera gwiazdki w trzech salach muzeum. Gdy miś strażnik zaświeci latarką, Edek zamienia się w eksponat i czeka, aż strażnik się odwróci.",
+    "scene": "Kiedy Edek zamiera, dorosły improwizuje jedno zdanie o niezwykłym eksponacie. Po odejściu misia dziecko rusza po gwiazdki. W kolejnej sali zmieńcie narratora i spróbujcie zachować poważne miny aż do końca opowieści. Najlepszy posąg dostaje własną nazwę.",
+    "question": "Jak brzmiałby podpis pod Edkiem w muzealnej gablocie?",
+    "activity": "Zamieńcie pokój w muzeum nieruchomych póz. Kustosz wymyśla każdej figurze podpis i opowiada, skąd trafiła do kolekcji."
+  },
+  {
+    "slug": "quiz-edka",
+    "title": "Wielki quiz Edka",
+    "image": "/img/game-cards/quiz-edka-f47e9e554d.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne"
+    ],
+    "focus": "pojedynek",
+    "heading": "Teleturniej, w którym mikrofon wędruje",
+    "lead": "Edek zaprasza na scenę. Wybierasz przedział wieku i tryb, czytasz pytanie i wskazujesz odpowiedź. Za serię dobrych odpowiedzi są premie.",
+    "scene": "Zwińcie kartkę w mikrofon. Prowadzący czyta pytanie bez akcentowania poprawnej odpowiedzi. Zawodnik może poprosić o powtórzenie i dopiero potem wskazuje rozwiązanie. Po dobrej odpowiedzi przejmuje mikrofon. Na koniec ułóżcie pytanie o coś, co wydarzyło się dziś w domu.",
+    "question": "Którą odpowiedź potraficie wytłumaczyć bez używania słów z pytania?",
+    "activity": "Każdy układa pytanie o rodzinnej przygodzie i wymyśla dwie wiarygodne błędne odpowiedzi. Kto najdokładniej zapamiętał szczegóły?"
+  },
+  {
+    "slug": "lody-gigant",
+    "title": "Lody Gigant",
+    "image": "/img/game-cards/lody-gigant-1b9e76d168.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Lodziarnia sprzedaje deser wyższy od domu",
+    "lead": "Edek układa wieżę z gałek lodów wyższą niż dachy. Gałki trzeba łapać w rożek i uważać na wiatr, bo wieża się przechyla. Do odkrycia jest dziewięć smaków.",
+    "scene": "Po każdej złapanej gałce wymyślcie kolejny smak. Osoba przy sterowaniu odpowiada za równowagę, pomocnik powtarza całe zamówienie od spodu do czubka. Gdy deser się zachwieje, wszyscy przerywają recytację. Potem sprawdźcie, od którego smaku potraficie ją wznowić.",
+    "question": "Który smak ukrył się tuż pod najwyższą gałką?",
+    "activity": "Stwórzcie kartę lodziarni z trzema wymyślonymi smakami. Narysujcie rożek tak wysoki, że potrzebuje drugiej kartki."
+  },
+  {
+    "slug": "uratuj-edka",
+    "title": "Uratuj Edka!",
+    "image": "/img/game-cards/uratuj-edka-ae23cc8422.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "kreatywne"
+    ],
+    "focus": "inne",
+    "heading": "Biuro projektowe od nietypowych parasoli",
+    "lead": "Jedną kreską trzeba osłonić Edka przed dronami. Linia opiera się o krawędzie planszy, a krótsza oszczędza atrament. Po drodze czeka trzech szefów.",
+    "scene": "Dajcie sobie minutę na osobne szkice na kartce. Każdy może narysować tylko jedną linię. Następnie jedno z was odtwarza pierwszy pomysł w grze, drugie przygląda się zakończeniom kreski. Przy drugim projekcie zamieńcie się. Połączcie najlepsze szczegóły w trzecim podejściu.",
+    "question": "Czy krótsza kreska ochroniła Edka równie dobrze?",
+    "activity": "Narysujcie małego Edka i krople deszczu. Każdy projektuje własny daszek jedną kreską, a potem porównujecie oba rozwiązania."
+  },
+  {
+    "slug": "robot-rush",
+    "title": "Mayhem Dash",
+    "image": "/img/game-cards/robot-rush-54f58aadb2.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Sportowa relacja z biegu dwunastu robotów",
+    "lead": "Edek biegnie po torze pełnym wahadeł, belek i ruchomych platform, a obok niego jedenaście innych robotów. Trzeba skakać w ostatniej chwili, zbierać złote obręcze i rozłożyć skrzydła. Są trzy trasy: port, wodospady i lunapark.",
+    "scene": "Niech każdy wymyśli imię dla wybranego robota. Komentator ma za zadanie zauważyć jeden znakomity skok oraz jedną zabawną wywrotkę. Po biegu wybierzcie przeszkodę, którą chcielibyście przetestować jeszcze raz. W kolejnej rundzie każdy opisuje osiągnięcie rywala.",
+    "question": "Gdzie naprawdę przydał się dodatkowy skok w powietrzu?",
+    "activity": "Zaprojektujcie tor przeszkód dla robota wielkości spinacza. Zaznaczcie na nim miejsca, gdzie może odpocząć po skoku."
+  },
+  {
+    "slug": "kanapa",
+    "title": "Wnosimy razem!",
+    "image": "/img/game-cards/kanapa-44b392a0d5.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Pianino jedzie do nowego mieszkania",
+    "lead": "Edek trzyma jeden koniec wanny, lodówki albo pianina, a drugi trzymasz ty. Trzeba skręcić w ciasnych drzwiach, wjechać do windy i dowieźć ładunek na zielony dywan. Na każdej z 10 tras czeka szary kotek do zabrania.",
+    "scene": "Przed rundą umówcie się na trzy komendy, „moja strona”, „twoja strona” i „stop”. Tylko jedna osoba naraz proponuje obrót. Na następnym progu oddajcie kierowanie partnerowi. Po dostawie wybierzcie mebel, który zasłużył na tytuł najtrudniejszego pasażera.",
+    "question": "Czego potrzebowaliście więcej przy drzwiach, miejsca czy czasu na rozmowę?",
+    "activity": "Wytnijcie kanapę z kartki i przeprowadźcie ją przez narysowany korytarz. Gdzie najlepiej poszerzyć drzwi?"
+  },
+  {
+    "slug": "glebia",
+    "title": "Ocean Światła",
+    "image": "/img/game-cards/glebia-77dc1d5596.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "List do małej Lumi",
+    "lead": "Mała Lumi utknęła w bańce. Edek płynie w głąb oceanu, przepływa przez osiem bram między skałami i pomaga jej odnaleźć mamę. Po drodze przywraca światło podwodnemu miastu.",
+    "scene": "Jedna osoba prowadzi wyprawę, druga liczy mijane bramy i nadaje im nazwy. Po czwartej bramie spróbujcie wspólnie przypomnieć sobie wszystkie nazwy od początku. Kiedy dotrzecie do Lumi, podyktujcie jedno zdanie o najpiękniejszym świetle pod wodą.",
+    "question": "Jak narysowalibyście drogę powrotną dla Lumi?",
+    "activity": "Narysujcie widok przez okno łodzi podwodnej. Jaki sygnał świetlny pomoże następnej wyprawie odnaleźć drogę?"
+  },
+  {
+    "slug": "odlot",
+    "title": "ODLOT",
+    "image": "/img/game-cards/odlot-783d87120d.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Kontrola lotów nad oceanem",
+    "lead": "Wybierasz pilota, Edka, Rudą albo Falę, i lecisz hydroplanem nad oceanem. Trzeba zbierać gwiazdy i przelatywać przez obręcze, które włączają turbo. W hangarze można zaprojektować własny samolot.",
+    "scene": "Dziecko wybiera pilota spośród Edka, Rudej i Fali. Druga osoba jako wieża obserwuje horyzont i ostrzega tylko o najbliższej przeszkodzie. Po lądowaniu podajcie sobie urządzenie. Nowy pilot wybiera znak wywoławczy, a wieża próbuje rozpoznać go po głosie.",
+    "question": "Który odcinek lotu opiszecie jednym ruchem dłoni?",
+    "activity": "Zaprojektujcie pocztówkę z lotu hydroplanem. Jak z góry wygląda zatoka, w której Edek chciałby wylądować?"
+  },
+  {
+    "slug": "fryzjer-edek",
+    "title": "Edek fryzjer",
+    "image": "/img/game-cards/fryzjer-edek-22f5716f93.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne"
+    ],
+    "focus": "inne",
+    "heading": "Fryzjer prosi o zdjęcie z wakacji",
+    "lead": "W salonie Edka czekają cztery zwierzaki. Każdy ma trzy życzenia: grzywkę, loki, kolorowe pasemka. Do dyspozycji jest osiem narzędzi, od nożyczek po eliksir na odrastanie. Można też wymyślić własną fryzurę w trybie swobodnym.",
+    "scene": "Jedno z was odgrywa klienta, któremu marzy się wakacyjna fryzura. Fryzjer powtarza jego trzy życzenia, zanim wybierze narzędzie. Gdy pojawi się ostatnie pasemko, wymyślcie wspólnie nazwę uczesania i opowiedzcie, gdzie zwierzak wybiera się po wizycie.",
+    "question": "Który szczegół zmienia wygląd najbardziej, grzywka, loki czy kolor?",
+    "activity": "Na dwóch kartkach narysujcie fryzurę dla tego samego zwierzaka. Jak wygląda rano, a jak po wyjściu z salonu?"
+  },
+  {
+    "slug": "bar-mleczny",
+    "title": "Bar mleczny Edka",
+    "image": "/img/game-cards/bar-mleczny-faae42b11d.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Bar przyjmuje gościa z wielkim apetytem",
+    "lead": "Edek prowadzi bar mleczny. Trzeba lepić pierogi, podrzucać naleśniki i nalewać pomidorową, a potem podać danie do stołu. Są trzy zmiany: śniadanie, obiad i kolacja, 18 gości i 24 dania.",
+    "scene": "Ułóżcie krótką nazwę dla każdego dania. Kelner odczytuje zamówienie z dymku, kucharz powtarza ostatni dodatek. Przed podaniem wspólnie upewnijcie się, że obie osoby mają na myśli ten sam talerz. Następne naleśniki przygotowuje dotychczasowy kelner.",
+    "question": "Jakie hasło pomogło odróżnić dwa podobne zamówienia?",
+    "activity": "Ułóżcie menu z domowych przysmaków. Jedna osoba zamawia obiad, druga zapisuje go samymi obrazkami i przekazuje kucharzowi."
+  },
+  {
+    "slug": "wyspy-przyjazni",
+    "title": "Wyspy Przyjaźni",
+    "image": "/img/game-cards/wyspy-przyjazni-7ce197ea93.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Dwa Edki i obietnica przy moście",
+    "lead": "Dwa Edki skaczą po wyspach, zbierają gwiazdki i otwierają mosty przyciskami w swoich kolorach. Bez współpracy portal się nie zapali. Gra ma 12 etapów w czterech krainach: lagunie, kanionie, grocie i na lodowcu.",
+    "scene": "Umówcie się na słowo „jestem”, które wolno powiedzieć dopiero po wylądowaniu na drugim brzegu. Partner w tym czasie pilnuje przycisku. Następną wyspę spróbujcie pokonać, używając tylko tego jednego słowa. Po drodze wspólnie wybierzcie, kto pójdzie po gwiazdkę.",
+    "question": "Przy którym moście największą rolę odegrało czekanie?",
+    "activity": "Narysujcie wyspy i dwa przyciski uruchamiające mosty. Rozwiążcie własną łamigłówkę, przesuwając po mapie dwie figurki."
+  },
+  {
+    "slug": "turbo-gol",
+    "title": "Turbo Gol",
+    "image": "/img/game-cards/turbo-gol-339a7ee9e7.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Domowy stadion na 75 sekund",
+    "lead": "Edek biega po boisku, zbiera rozpęd i strzela gole. Mecz trwa 75 sekund albo do pięciu bramek. Zryw tuż przed piłką daje mocny strzał, a ten sam zryw przydaje się w obronie.",
+    "scene": "Każdy wybiera odgłos kibiców swojej drużyny. Po pierwszej bramce zdobywca pokazuje palcem, w który róg celował, a bramkarz wskazuje miejsce, którego pilnował. W następnym meczu przyznajcie wyróżnienie za najlepszą obronę. Mecz może skończyć się wcześniej po pięciu golach.",
+    "question": "Co było trudniejsze, wycelować w róg czy wrócić po stracie piłki?",
+    "activity": "Zaprojektujcie herb drużyny i narysujcie strzałkę pokazującą ulubiony sposób rozegrania akcji od środka boiska."
+  },
+  {
+    "slug": "kolorowy-szal",
+    "title": "Kolorowy Szał",
+    "image": "/img/game-cards/kolorowy-szal-bcec1ea400.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe",
+      "kreatywne"
+    ],
+    "focus": "pojedynek",
+    "heading": "Malarze ścigają się o kawałek kratki",
+    "lead": "Edek zostawia za sobą kolorowy ślad na kartce w kratkę. Kto zamknie pętlę, zalewa farbą cały środek i dostaje podwójne punkty. Runda trwa 55 sekund, a rywal może przeciąć niedomknięty ślad.",
+    "scene": "Najpierw każdy próbuje zamalować pole o kształcie wymyślonej litery. Potem zagrajcie zwykłą rundę i popatrzcie na gotową planszę jak na mapę miasta. Jedna osoba nazywa największy kolorowy obszar, druga szuka najwęższej uliczki między plamami farby.",
+    "question": "Jaką trasą można było domknąć pętlę o jeden ruch wcześniej?",
+    "activity": "Podzielcie kartkę w kratkę między dwa kolory. Każdy zamyka kolejny kształt o tym samym obwodzie. Kto objął więcej kratek?"
+  },
+  {
+    "slug": "mega-myjnia",
+    "title": "Mega Myjnia",
+    "image": "/img/game-cards/mega-myjnia-8096b78ac9.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Terenówka po rajdzie szuka właściciela",
+    "lead": "Terenówka, wóz i pojazd rajdowy są oblepione błotem. Edek zmywa je strumieniem wody, ładuje superpianę i szuka ukrytych naklejek. Za trzy naklejki odblokowuje nowe lakiery. Czasu jest tyle, ile trzeba.",
+    "scene": "Spróbujcie zgadnąć, co kryje się pod błotem, zanim woda odsłoni większą część pojazdu. Jedna osoba zajmuje się myciem, druga wyszukuje przeoczone plamki i opisuje je bez pokazywania. Przy kolejnym aucie wyznaczcie wspólną kolejność pracy od dachu do opon.",
+    "question": "Która plamka najdłużej udawała część karoserii?",
+    "activity": "Narysujcie samochód wyjeżdżający z błota. Na drugiej kartce zaprojektujcie szyld myjni z uśmiechniętym Edkiem."
+  },
+  {
+    "slug": "na-rybach",
+    "title": "Edek na rybach",
+    "image": "/img/game-cards/na-rybach-04d7748d8c.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Dziennik niezwykłego połowu",
+    "lead": "Edek wybiera łowisko, dobiera przynętę i zarzuca wędkę. Pod wodą zbiera perły, a gdy ryba weźmie, trzeba ją wyholować i nie zerwać żyłki. Na trzech łowiskach żyje 12 gatunków, a każda ryba trafia do atlasu i wraca do wody.",
+    "scene": "Po każdym zarzuceniu wędki jedna osoba opisuje to, co dzieje się pod wodą. Druga liczy zauważone perły i wypatruje obręczy. Gdy ryba weźmie, reporter cichnie, żeby dać wędkarzowi chwilę skupienia. Później wymyślcie wspólnie tytuł relacji z łowiska.",
+    "question": "Po czym rozpoznawaliście moment brania?",
+    "activity": "Wymyślcie podwodnemu stworzeniu nazwę i opiszcie, czym różni się od ryb, które widzieliście na ekranie."
+  },
+  {
+    "slug": "balonowe-sumo",
+    "title": "Balonowe sumo",
+    "image": "/img/game-cards/balonowe-sumo-44d7a55574.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Dmuchane kule grają w berka",
+    "lead": "Każdy gracz siedzi w dmuchanej kuli. Trzeba rozpędzić się, zrobić zryw tuż przed zderzeniem i wypchnąć rywala za burtę. W Pucharze Edka są trzy wyspy, trzy życia i 60 sekund na każdą rundę.",
+    "scene": "Na rozgrzewkę wybierzcie własne zadanie. Każda osoba próbuje choć raz wrócić znad krawędzi do środka. W kolejnej rundzie zagrajcie już o zwycięstwo. Po ostatnim zderzeniu wyobraźcie sobie, że komentatorowi wolno używać tylko słów „bum”, „hop” i „uff”.",
+    "question": "Która ucieczka znad burty zasługuje na powtórkę?",
+    "activity": "Narysujcie dwa balony na arenie. Strzałkami pokażcie, w którą stronę polecą po spotkaniu bliżej krawędzi."
+  },
+  {
+    "slug": "sciana-nadchodzi",
+    "title": "Ściana nadchodzi!",
+    "image": "/img/game-cards/sciana-nadchodzi-b0ea67d5a0.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Edek pozuje do rodzinnego portretu",
+    "lead": "Nadjeżdża ściana z otworem. Trzeba ustawić ręce, nogi i głowę Edka tak, żeby się zmieścił. 12 ścian solo lub w pojedynku.",
+    "scene": "Obserwator wybiera jeden szczegół pozy, choćby wysokość lewej dłoni. Kiedy ściana przejedzie, obie osoby próbują odtworzyć ułożenie samych rąk na siedząco. W kolejnej próbie niech druga osoba opisze pozę, nie używając słów „lewa” ani „prawa”.",
+    "question": "Po czym najłatwiej rozpoznać odbicie lustrzane pozy?",
+    "activity": "Wytnijcie w kartce otwór w kształcie litery. Które papierowe figury można przez niego przełożyć po obróceniu?"
+  },
+  {
+    "slug": "rozmontuj-edka",
+    "title": "Edek w rozsypce",
+    "image": "/img/game-cards/rozmontuj-edka-7026d20409.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "logiczne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Biuro zaginionych części Edka",
+    "lead": "Edek może odłączyć rękę, nogę albo głowę. Ręka dosięgnie przycisku, noga przytrzyma płytę, a głowa przetoczy się przez rurę. W każdym z siedmiu światów czekają trzy robociki do uratowania i złote nakrętki.",
+    "scene": "Dziecko zostaje dyspozytorem i przydziela każdej części osobne zadanie. Dorosły szkicuje drogę do portalu, zaznaczając miejsca postoju. Kiedy odnajdziecie małego robota, spróbujcie opisać drogę wstecz jako historię ręki, która wyruszyła na własną wyprawę.",
+    "question": "Która część miała na trasie najdziwniejsze zadanie?",
+    "activity": "Narysujcie schemat robota, którego ręka może samodzielnie pojechać na wycieczkę. Jak wyśle reszcie wiadomość o tym, co znalazła?"
+  },
+  {
+    "slug": "laboratorium",
+    "title": "Laboratorium Edka",
+    "image": "/img/game-cards/laboratorium-d215a0b8be.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Laboratorium bardzo puszystych odkryć",
+    "lead": "Łączysz dwa składniki, na przykład puszek i gwiazdę, i patrzysz, co powstanie. Potem lecisz z Edkiem przez chmury po gwiazdki. Trzy gwiazdki wykluwają stworka, sześć daje mu koronę. Każde odkrycie trafia do atlasu.",
+    "scene": "Przed połączeniem puszku z gwiazdą każdy rysuje, co według niego może się wykluć. Złóżcie kartki, polećcie po gwiazdki i dopiero przy wyniku otwórzcie rysunki. Następny składnik wybiera osoba, której pomysł najbardziej różnił się od tego na ekranie.",
+    "question": "Jak nazwiecie stworzenie z waszych dwóch rysunków?",
+    "activity": "Zaprojektujcie etykiety dla wymyślonych mikstur. Użyjcie symboli, po których inny badacz odczyta kolejność składników."
+  },
+  {
+    "slug": "edek-rush",
+    "title": "Edek Rush: Tower Defence",
+    "image": "/img/game-cards/edek-rush-3b67b34d2f.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "logiczne"
+    ],
+    "focus": "inne",
+    "heading": "Piknik pod opieką dwóch ogrodników",
+    "lead": "Armia mrówek idzie po truskawki z pikniku. Stawiasz zraszacze, wentylatory i bańki tam, gdzie ścieżka skręca, łączysz ich działanie i ulepszasz. Są trzy mapy i 21 fal, a co szóstą falę wraca królowa mrówek. Edek sam też wskakuje między mrówki po truskawki.",
+    "scene": "Wybierzcie truskawkę, którą szczególnie chcecie ocalić. Jedna osoba obserwuje początek ścieżki, druga sprawdza ostatni zakręt. Po przejściu mrówek wskażcie fragment, na którym najdłużej maszerowały bez przeszkód. Wspólnie zdecydujcie, czy to dobre miejsce na bańki.",
+    "question": "Jak wyglądałaby ścieżka wyjątkowo trudna do pokonania przez mrówki?",
+    "activity": "Narysujcie zakręconą ścieżkę w ogrodzie. Znajdźcie punkt, z którego obserwator widzi dwa odcinki trasy naraz."
+  },
+  {
+    "slug": "edek-stars",
+    "title": "Edek Stars",
+    "image": "/img/game-cards/edek-stars-c1d606194e.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Duet, który rozumie się bez słów",
+    "lead": "Dwie pary robotów walczą o kometę. Trzeba ją przejąć, podać partnerowi i trafić do swojej bazy. Gra ma 8 robotów z różnymi mocami, 6 aren i 3 tryby. W ostatnich 12 sekundach gole liczą się podwójnie.",
+    "scene": "Ustalcie gest dłonią oznaczający „jestem gotów na podanie”. Jeśli gracie z daleka, jako sygnał wybierzcie umówione miejsce na arenie. Po meczu zamiast wybierać najlepszy finisz, przypomnijcie sobie podanie, dzięki któremu w ogóle można było dotrzeć do bazy.",
+    "question": "Co zauważył gracz bez komety, czego nie widział jego partner?",
+    "activity": "Narysujcie układ gwiazd. Jedną linią zaznaczcie trasę komety podawanej przez wszystkie gwiazdy do bazy."
+  },
+  {
+    "slug": "wodna-arena",
+    "title": "Wodna arena",
+    "image": "/img/game-cards/wodna-arena-677a541a71.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Wakacyjny patrol dmuchanych kół",
+    "lead": "Patrzysz oczami Edka i chlapiesz drużynę rywali wodą. Trzeba chować się za dmuchanymi kołami, uzupełniać zbiornik w fontannie i schnąć w słońcu. Mecz trwa minutę, a złota perła na środku basenu daje premię.",
+    "scene": "Wymyślcie nazwy osłon wokół fontanny. Jedna osoba opisuje drogę do perły, druga przypomina o napełnieniu zbiornika. Po pierwszym starciu zamieńcie się zadaniami i przejdźcie inną trasą. Wybierzcie najbardziej słoneczny zakątek na krótką przerwę między rundami.",
+    "question": "Z którego miejsca najlepiej było widać fontannę?",
+    "activity": "Ułóżcie mapę wodnej areny z okrągłych wysp. Gdzie umieścić fontannę, żeby każdy miał do niej równie blisko?"
+  },
+  {
+    "slug": "pod-ziemia",
+    "title": "Edek pod ziemią",
+    "image": "/img/game-cards/pod-ziemia-ebc2ea5f29.webp",
+    "video": null,
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Ratownicy zapalają podziemne gwiazdy",
+    "lead": "Edek wierci tunele, zbiera kryształy i ratuje Lumiki, małe świecące stworki zamknięte w bańkach. Trzy uratowane Lumiki otwierają bramę zaginionego miasta. Pod ziemią czeka pięć miast, najgłębsze 330 metrów w dół. Między wyprawami ulepszasz sprzęt w warsztacie.",
+    "scene": "Narysujcie trzy puste kółka. Za każdego uwolnionego Lumika jedna osoba koloruje kółko, a druga wymyśla imię. Przed użyciem turbo poproście obserwatora o wskazanie miejsca, w którym skończą się kolce. Po otwarciu miasta opowiedzcie o najbardziej krętym tunelu.",
+    "question": "Który Lumik mieszkał najdalej od wejścia?",
+    "activity": "Ukryjcie na narysowanym przekroju ziemi trzy małe światła. Połączcie je jednym tunelem, omijając korzenie roślin."
+  },
+  {
+    "slug": "edek-geo",
+    "title": "EDEK Geo 2.0",
+    "image": "/img/game-cards/edek-geo-814e70b1aa.webp",
+    "video": "/klipy/game-cards/edek-geo-d4af62558b.mp4",
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "logiczne"
+    ],
+    "focus": "pojedynek",
+    "heading": "Podróż dookoła świata bez podawania nazw",
+    "lead": "Rozglądasz się w panoramie 360°, szukasz podpowiedzi w budynkach i napisach, a potem stawiasz pinezkę na mapie. Gra pokazuje, jak daleko był cel. Pięć rund solo lub w duecie.",
+    "scene": "Pierwsza osoba szuka wskazówki w budynkach, druga przygląda się napisom. Przez chwilę nikt nie może podać nazwy kraju. Po wymianie obserwacji każdy zgłasza swoją hipotezę. Po odsłonięciu wyniku wskażcie na mapie, w jakim kierunku trzeba było przesunąć pinezkę.",
+    "question": "Która niepozorna rzecz na ulicy okazała się najlepszą wskazówką?",
+    "activity": "Opiszcie widok z wymyślonej podróży trzema szczegółami. Druga osoba rysuje krajobraz, który wyobraża sobie z opisu."
+  },
+  {
+    "slug": "dino-wyprawa",
+    "title": "Dino Wyprawa",
+    "image": "/img/game-cards/dino-wyprawa-a08754eb0f.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody"
+    ],
+    "focus": "inne",
+    "heading": "Wyprawa fotografa i tropiciela",
+    "lead": "Edek idzie po tropach przez dżunglę z aparatem. Trzeba podejść po cichu, zrobić zdjęcie i wpisać dinozaura do atlasu. Do odkrycia jest 36 gatunków i 108 odznak.",
+    "scene": "Dziecko jako tropiciel odczytuje ślady, a dorosły pyta, w którą stronę skierować aparat. Po pierwszym zdjęciu narysujcie z pamięci sam ogon odkrytego zwierzęcia. Otwórzcie atlas i sprawdźcie rysunki. Przy kolejnym gatunku fotograf i tropiciel zamieniają się zadaniami.",
+    "question": "Czy rozpoznalibyście odkrytego dinozaura po cieniu?",
+    "activity": "Zaprojektujcie ślad własnego dinozaura. Zamieńcie się kartkami i dorysujcie stworzenie, które mogło go zostawić."
+  },
+  {
+    "slug": "turbo-wozek",
+    "title": "Turbo Wózek",
+    "image": "/img/game-cards/turbo-wozek-05ed98f0e6.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Wielki wyścig po ostatnią bułkę",
+    "lead": "Wyścig wózków między regałami. Rozpęd łapie się na rampach, a z zakrętu najlepiej wyjść poślizgiem, bo po puszczeniu driftu wózek przyspiesza. Do opanowania są trzy triki.",
+    "scene": "Na początku wymyślcie, po jaki produkt śpieszy się każdy kierowca. Jedna osoba proponuje trasę z rampą, druga obserwuje zakręty. Po pierwszym finiszu zamieńcie się pomysłami. Sprawdźcie, czy najszybszy wózek wylądował tam, gdzie kierowca zaplanował przed skokiem.",
+    "question": "W której alejce najchętniej urządzilibyście metę?",
+    "activity": "Narysujcie supermarket jako tor wyścigowy. Obok mety postawcie półkę z ostatnią rzeczą na liście zakupów."
+  },
+  {
+    "slug": "turbo-deska",
+    "title": "Turbo Deska",
+    "image": "/gry/turbo-deska/okladka.jpg",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Deskorolkowa sztafeta na dachach",
+    "lead": "Edek mknie na desce nad dachami. Trzeba zmieniać pas, przeskakiwać bariery i zbierać krople. Po zebraniu 14 kropli turbo potraja punkty. Trzy serca wystarczą na kilka pomyłek.",
+    "scene": "Jedna osoba liczy zebrane krople, druga pilnuje barierek. W połowie drogi do czternastu zamieńcie liczenie na wspólne odliczanie. Przy następnym przejeździe sprawdźcie, ile przeszkód uda się minąć bez skoku. Niech każdy wybierze swoją ulubioną drogę nad dachami.",
+    "question": "Kiedy zmiana pasa dawała więcej niż wysoki skok?",
+    "activity": "Narysujcie falę i rozmieśćcie na niej czternaście kropli. Ile różnych linii można poprowadzić przez wszystkie punkty?"
+  },
+  {
+    "slug": "dziki-do-lasu",
+    "title": "Dziki do lasu!",
+    "image": "/gry/dziki-do-lasu/okladka.jpg",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Na końcu ulicy czeka las",
+    "lead": "Rodzinka dzików zabłądziła w mieście. Edek biegnie ulicą, zmienia pasy, omija auta i zbiera dziki, żeby zaprowadzić je z powrotem do lasu. Cała rodzinka to 3 punkty, a na wszystko są trzy serca.",
+    "scene": "Wybierzcie jedną osobę do wypatrywania dzików, drugą do prowadzenia Edka. Obserwator używa trzech krótkich haseł, „lewo”, „środek” i „prawo”. Po powrocie rodzinki do lasu narysujcie bezpieczną leśną ścieżkę bez samochodów, którą mogłaby pójść dalej.",
+    "question": "Jak nazwiecie najmniejszego dzika z rodziny?",
+    "activity": "Dorysujcie na kartce leśną ścieżkę widzianą przez najmniejszego warchlaka. Co zasłania mu drogę, choć rodzic widzi ponad tym?"
+  },
+  {
+    "slug": "farma-edka",
+    "title": "Farma Edka",
+    "image": "/gry/farma-edka/okladka.jpg",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "budowanie"
+    ],
+    "focus": "inne",
+    "heading": "Owocowa zagadka na kartce w kratkę",
+    "lead": "Zamieniasz miejscami dwa owoce, żeby ułożyć trzy takie same w linii. Cztery w linii dają rakietę, kwadrat pszczółkę, a seria zbiorów rusza lawinę. Za gwiazdki rozbudowujesz wioskę. Na mapie czeka 20 plansz.",
+    "scene": "Narysujcie mały sad z kółek i trójkątów. Jedna osoba zaznacza ruch prowadzący do czterech owoców w rzędzie, druga szuka kwadratu. Wróćcie do gry i sprawdźcie, który układ uda się znaleźć pierwszy. Po lawinie policzcie, ile zmian zaszło bez waszej pomocy.",
+    "question": "Co wolelibyście mieć w sadzie, pszczółkę czy rakietę?",
+    "activity": "Ułóżcie na kartce obrazek z papierowych owoców. Ile z tych samych części przyda się potem do zupełnie innego zwierzaka?"
+  },
+  {
+    "slug": "gitara-edka",
+    "title": "Gitara Edka",
+    "image": "/img/game-cards/gitara-edka-3504b7cbb0.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "muzyka"
+    ],
+    "focus": "inne",
+    "heading": "Rodzinna próba przed koncertem",
+    "lead": "Na czterech torach płyną nuty. Gdy znaki się pokryją, trzeba dotknąć pola albo nacisnąć klawisz. Seria trafień daje premie, a w studiu można połączyć gitarę, bas i perkusję w swój utwór.",
+    "scene": "Dziecko wybiera fragment piosenki, dorosły delikatnie wystukuje puls. Gitarzysta próbuje utrzymać serię, a po zakończeniu utworu pokazuje najtrudniejszy układ palców. W rewanżu osoba wystukująca rytm przejmuje grę. Wymyślcie nazwę pierwszej płyty duetu.",
+    "question": "Którą część refrenu potraficie zagrać palcami na stole?",
+    "activity": "Narysujcie cztery struny i ustalcie dźwięk każdej z nich. Jeden z was komponuje krótki utwór z kolorowych kropek."
+  },
+  {
+    "slug": "mega-magnes",
+    "title": "Mega Magnes",
+    "image": "/img/game-cards/mega-magnes-bb6a3b968f.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe",
+      "przygody"
+    ],
+    "focus": "pojedynek",
+    "heading": "Miasto szuka najdziwniejszego metalowego znaleziska",
+    "lead": "Edek ma wielki magnes i przyciąga nim metal z ulic miasta. Kula złomu rośnie, aż jest większa od Edka. Cztery dostawy na zielone pole wystarczą, żeby zbudować rakietę i polecieć w kosmos.",
+    "scene": "Zanim kula przerośnie Edka, spróbujcie zapamiętać trzy rzeczy, które do niej dołączyły. Po dostawie jedna osoba wymienia znaleziska, druga odtwarza palcem trasę do zielonego pola. W następnej rundzie poszukajcie innej ulicy z dobrym miejscem na zawracanie.",
+    "question": "Kiedy najtrudniej było zapanować nad kierunkiem kuli?",
+    "activity": "Zaprojektujcie pojazd z wielkim magnesem. Co poza złomem mógłby zbierać w mieście robotów?"
+  },
+  {
+    "slug": "misja-kosmos",
+    "title": "Misja Kosmos",
+    "image": "/img/game-cards/misja-kosmos-e33049d152.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "przygody"
+    ],
+    "focus": "inne",
+    "heading": "Agencja kosmiczna szuka nowego znaku misji",
+    "lead": "Edek składa rakietę z 23 części w 12 kolorach i sprawdza, jak wysoko poleci. Po drodze zbiera gwiazdki i odwiedza dziewięć światów: od Księżyca i Marsa po galaktyki. Edek mówi, co widzi za oknem.",
+    "scene": "Podzielcie pracę pomiędzy konstruktora i pilota. Pierwsza osoba dobiera części i kolory, druga prowadzi odliczanie oraz lot. Po powrocie zaprojektujcie na kartce naszywkę z symbolem odwiedzonego świata. W kolejnej misji dotychczasowy pilot zostaje konstruktorem.",
+    "question": "Jaką nazwę dostanie rakieta na wyprawę za Marsa?",
+    "activity": "Narysujcie plan wyprawy na własną planetę. Zaprojektujcie znak misji i okno, przez które załoga zobaczy ją po raz pierwszy."
+  },
+  {
+    "slug": "kaucjomat",
+    "title": "Król Kaucjomatów",
+    "image": "/img/game-cards/kaucjomat-9dcb804d57.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "inne",
+    "heading": "Detektywi szukają drogi powrotnej",
+    "lead": "Masz trzy minuty i plecak. Biegasz po placu, zbierasz butelki i puszki i oddajesz je w automacie do zwrotu opakowań. Za oddane opakowania kupujesz ulepszenia. 36 sztuk w trzy minuty daje koronę.",
+    "scene": "Dziecko planuje trasę po puszki, a dorosły ogłasza, kiedy warto sprawdzić drogę do automatu. W drugiej próbie wybierzcie inny zakątek placu. Po grze narysujcie z pamięci trzy rzeczy z ekranu, które pomagały rozpoznać właściwy kierunek.",
+    "question": "Co zajęło więcej czasu, szukanie opakowań czy powrót z pełnym plecakiem?",
+    "activity": "Narysujcie trzy rodzaje opakowań i zaprojektujcie ikonę pomagającą znaleźć właściwe miejsce zwrotu każdego z nich."
+  },
+  {
+    "slug": "kontra-ges",
+    "title": "Edek kontra Gęś",
+    "image": "/img/game-cards/kontra-ges-b74358b30f.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Poszukiwania kapelusza w sześciu kałużach",
+    "lead": "Gęś porwała Edkowi kapelusz i ucieka do stawu. Trzeba wbiec w sześć kałuż, żeby ją ochlapać, i przeskakiwać płoty przy żółtych strzałkach. We dwoje ścigacie się, kto pierwszy dogoni gęś.",
+    "scene": "Zanim pościg się zacznie, niech każdy wymyśli powód, dla którego gęś potrzebuje kapelusza. Przy każdym udanym plusku dopowiedzcie jedno słowo do jej usprawiedliwienia. Po dotarciu do stawu spróbujcie ułożyć te słowa w najzabawniejsze możliwe zdanie.",
+    "question": "Co Edek powinien zaproponować gęsi w zamian za kapelusz?",
+    "activity": "Narysujcie komiks z perspektywy gęsi. W trzech kadrach pokażcie, dlaczego w ogóle ruszyła za Edkiem."
+  },
+  {
+    "slug": "podloga-to-lawa",
+    "title": "Podłoga to lawa",
+    "image": "/img/game-cards/podloga-to-lawa-331d21251d.webp",
+    "video": null,
+    "privateMax": 2,
+    "publicMax": 0,
+    "simultaneous": 2,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Wyspy z poduszek, ale tylko na rysunku",
+    "lead": "Pod wyspami bulgocze lawa i powoli się podnosi. Edek skacze z wyspy na wyspę, a drugi skok w powietrzu włącza plecak odrzutowy. Śnieżynka zamraża lawę na 5 sekund.",
+    "scene": "Na kartce narysujcie trzy wyspy oddzielone lawą. Dziecko zaznacza miejsce na drugi skok, a dorosły umieszcza śnieżynkę. Wróćcie do gry i poszukajcie podobnego układu. Po rundzie przesuńcie jedną wyspę na papierze i wymyślcie nowy sposób przejścia.",
+    "question": "W którym miejscu zamrożenie lawy dałoby najwięcej czasu?",
+    "activity": "Zaprojektujcie mapę pokoju z lawą i trzema wyspami. Poprowadźcie papierowego Edka od drzwi do okna, planując jeden dłuższy lot."
+  },
+  {
+    "slug": "odlotowy-garaz",
+    "title": "Odlotowy Garaż",
+    "image": "/img/game-cards/odlotowy-garaz-e4ed8135fe.webp",
+    "video": null,
+    "privateMax": 0,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "budowanie",
+      "wyscigi"
+    ],
+    "focus": "inne",
+    "heading": "Rodzinny salon latających wynalazków",
+    "lead": "W warsztacie budujesz własny wehikuł: koła, napęd, skrzydła. Potem rozpędzasz go na rampie, włączasz turbo i sprawdzasz, czy przeleci nad zatoką. Lot trzeba skończyć lądowaniem na kołach.",
+    "scene": "Dziecko projektuje pojazd do przelotu nad zatoką, dorosły zgaduje, gdzie maszyna wyląduje. Zaznaczcie przewidywanie na papierowym planie brzegu. Po pierwszej próbie każdy może zaproponować jedną poprawkę. Drugi lot prowadzi osoba, która wcześniej zgadywała wynik.",
+    "question": "Którą część zachowacie w następnym modelu, nawet jeśli zmienicie całą resztę?",
+    "activity": "Złóżcie dwa papierowe samoloty o różnych skrzydłach. Porównajcie długość lotu z tego samego miejsca na pustej przestrzeni."
+  },
+  {
+    "slug": "restauracja",
+    "title": "Restauracja Babci",
+    "image": "/gry/restauracja/cover.webp",
+    "video": "/gry/restauracja/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "zrecznosciowe",
+      "logiczne"
+    ],
+    "focus": "razem",
+    "heading": "Niedzielny obiad u Babci Zosi",
+    "lead": "Rodzinny symulator restauracji. Smaż racuchy, piecz gofry, dolewaj kompot i obsługuj gości u Babci Zosi. Trzy poziomy trudności.",
+    "scene": "Niech dziecko przyjmie pierwsze zamówienie, a dorosły powtórzy je głosem bardzo głodnego gościa. Kucharz zajmuje się patelnią, pomocnik sprawdza owoce i kompot. Przy przekazaniu przez tacę wymieńcie numer stolika. Po zmianie wspólnie wymyślcie danie specjalne na niedzielę.",
+    "question": "Co najszybciej znikałoby z waszej karty dań?",
+    "activity": "Zaprojektujcie kartę dań dla restauracji babci. Dwie różne potrawy powinny mieć jeden wspólny składnik do odgadnięcia przez gościa."
+  },
+  {
+    "slug": "sniezki",
+    "title": "Śnieżki",
+    "image": "/gry/sniezki/cover.webp",
+    "video": "/gry/sniezki/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "zrecznosciowe"
+    ],
+    "focus": "pojedynek",
+    "heading": "Śnieżny turniej trzech komentarzy",
+    "lead": "Rzucaj śnieżkami i rób uniki na zimowym rynku. Trzy rundy po 28 sekund, solo lub w pokoju do 4 osób.",
+    "scene": "Każde starcie trwa tylko 28 sekund. Po pierwszym opiszcie najlepszy unik, po drugim wybierzcie najbardziej nieoczekiwane trafienie, a po trzecim zaproponujcie żartobliwe imię dla zwycięzcy. Kto dopiero uczy się poruszać po rynku, może zacząć od samego unikania śnieżek.",
+    "question": "W której rundzie najbardziej poczuliście zmianę prędkości?",
+    "activity": "Zaprojektujcie zimowe miasteczko z trzema śnieżnymi fortami. Które okna wychodzą na cały rynek?"
+  },
+  {
+    "slug": "ekipa-od-sniegu",
+    "title": "Ekipa od śniegu",
+    "image": "/gry/ekipa-od-sniegu/cover.webp",
+    "video": "/gry/ekipa-od-sniegu/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Poranny dyżur w zasypanym mieście",
+    "lead": "Poprowadź pług i odśnież całe miasto. Oczyść 12 ulic i 9 skrzyżowań, solo albo w ekipie do 5 osób.",
+    "scene": "Nadajcie ulicom imiona domowników. Dyspozytor wybiera kolejność odśnieżania i szuka na mapie miejsc, gdzie drogi się spotykają. Kierowca melduje powrót z każdej ulicy. Po kilku przejazdach zamieńcie się i wspólnie odszukajcie ostatnią białą plamkę.",
+    "question": "Które z dziewięciu skrzyżowań zasługuje na nazwę Śnieżny Labirynt?",
+    "activity": "Narysujcie miasteczko po śnieżycy. Poprowadźcie dwa pługi różnymi kolorami, żeby każde skrzyżowanie miało dojazd."
+  },
+  {
+    "slug": "truck",
+    "title": "EDEK TRUCK",
+    "image": "/gry/truck/cover.webp",
+    "video": "/gry/truck/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "wyscigi",
+      "przygody"
+    ],
+    "focus": "inne",
+    "heading": "Polska trasa z domowym radiem",
+    "lead": "Symulator ciężarówki z Edkiem. 15 map Polski, trasy do 168 km, losowe wyzwania, 3 poziomy trudności i parkowanie przy rampie.",
+    "scene": "Wybierzcie mapę i wymyślcie nazwę przewożonego ładunku. Pilot przedstawia komunikat radiowy przed wagą oraz przypomina o pachołkach. Podczas parkowania przez chwilę mówi tylko kierowca. Po dostawie zamieńcie się i sprawdźcie, co zapamiętaliście z pierwszego kursu.",
+    "question": "Jaki znak namalujecie na ciężarówkach rodzinnej firmy?",
+    "activity": "Z papierowych prostokątów zróbcie ciągnik i naczepę. Poprowadźcie je palcami przez narysowany plac i zobaczcie, którędy jedzie tył."
+  },
+  {
+    "slug": "akwarium",
+    "title": "Akwarium",
+    "image": "/gry/akwarium/cover.webp",
+    "video": "/gry/akwarium/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "kreatywne",
+      "budowanie"
+    ],
+    "focus": "inne",
+    "heading": "Przewodnik po podwodnym lesie",
+    "lead": "Symulator podwodnego ogrodu. Posadź rośliny, wybierz ryby i zanurkuj z Edkiem wśród koralowców.",
+    "scene": "Dziecko wybiera rybę, którą chciałoby pokazać gościom. Druga osoba komponuje dla niej fragment ogrodu. Zanurkujcie i opowiedzcie o tym miejscu tak, jakbyście oprowadzali kogoś malutkiego, kto właśnie przepływa pod liściem. Potem wypatrzcie zwierzę wśród koralowców.",
+    "question": "Jak nazwać alejkę, która z góry wygląda zupełnie inaczej niż od dołu?",
+    "activity": "Stwórzcie akwarium z kilku warstw papieru. Narysujcie osobno tło, rośliny i ryby, a potem zmieńcie kolejność planów."
+  },
+  {
+    "slug": "misie-u-lekarza",
+    "title": "Misie u lekarza",
+    "image": "/gry/misie-u-lekarza/cover.webp",
+    "video": "/gry/misie-u-lekarza/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "dla-najmlodszych",
+      "przygody"
+    ],
+    "focus": "razem",
+    "heading": "Poczekalnia dla misia z naderwanym szwem",
+    "lead": "Symulator kliniki pluszaków. Posłuchaj serduszka, załataj szew i przytul misia. Zbierz sześć rysunków od wdzięcznych pacjentów.",
+    "scene": "Dziecko nadaje pacjentowi imię i opowiada, gdzie rozpruła mu się łapka. Dorosły mówi głosem misia i prosi o wyjaśnienie kolejnego kroku. Po zabawie przytulcie prawdziwą maskotkę i na kartce narysujcie wspólnie podziękowanie dla pluszowego zespołu.",
+    "question": "Jakie kolory wybierze miś na swoim rysunku?",
+    "activity": "Przygotujcie kartę wizyty dla ulubionej maskotki. Zaprojektujcie obrazkową odznakę za odwagę oraz miejsce na pieczątkę."
+  },
+  {
+    "slug": "straz-pozarna",
+    "title": "Straż pożarna",
+    "image": "/gry/straz-pozarna/cover.webp",
+    "video": "/gry/straz-pozarna/clip.mp4",
+    "privateMax": 5,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "przygody",
+      "zrecznosciowe"
+    ],
+    "focus": "razem",
+    "heading": "Cztery dzielnice i mapa uratowanych zwierząt",
+    "lead": "Rodzinny symulator straży pożarnej. Poprowadź wóz Edka, gaś pożary i ratuj zwierzątka. Zdobądź 12 medali w czterech dzielnicach solo lub w ekipie do 5 osób.",
+    "scene": "Na kartce zróbcie cztery pola dla dzielnic. Jedna osoba prowadzi wóz w grze, druga wypatruje obręczy i zapamiętuje zwierzątko. Po zakończeniu akcji narysujcie je w odpowiednim polu. W następnym wyjeździe niech pilot sam wybierze misję z mapy.",
+    "question": "Jaką odznakę zaprojektujecie dla Edka po dwunastej akcji?",
+    "activity": "Zaprojektujcie własny medal za współpracę załogi. Na odwrocie narysujcie moment, w którym pomoc drugiej osoby najbardziej się przydała."
+  }
+]
