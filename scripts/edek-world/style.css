@@ -100,3 +100,13 @@ footer p{margin:12px 0}
   .family .hub figure{transform:none}
 }
 @media(max-width:550px){.grid{grid-template-columns:100%}}
+html[lang=en] .guides:before{content:'Guides'}
+.language{font-size:.875rem;border:1px solid var(--rule);padding:6px 12px;border-radius:20px}
+@media(max-width:500px){
+  header nav{gap:7px 10px;justify-content:space-between}
+  .language{font-size:.8rem;padding:5px 8px}
+  .brand{font-size:1rem}
+  .brand:before{display:none}
+  .lookup{font-size:.825rem}
+}
+@media(max-width:390px){.brand{width:100%}.lookup{margin-left:0}}

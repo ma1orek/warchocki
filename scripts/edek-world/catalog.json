@@ -14,7 +14,7 @@
     ],
     "focus": "inne",
     "heading": "Przewodnik po porcie ma dzisiaj wolne",
-    "lead": "Otwarty port dla 32 graczy. Pięć gier, stroje i domki. Wejdź bez kodu i zagraj z innymi.",
+    "lead": "Spotkaj innych w otwartym porcie. Zagraj w pięć minigier, wybierz strój i urządź domek.",
     "scene": "Daj dziecku mapę, a sobie rolę turysty, który zgubił drogę do wybranej zabawy. Poproś o wskazówki bez pokazywania palcem. Razem sprawdźcie, co oznacza gest napotkanej postaci. Zaproszenie do gry można zostawić bez odpowiedzi.",
     "question": "Po czym poznamy, że dotarliśmy na właściwy plac?",
     "activity": "Narysujcie plan portu na kartce. Wymyślcie gest, którym można zaprosić gościa na konkretny plac bez mówienia."
@@ -2520,5 +2520,25 @@
     "scene": "Na kartce zróbcie cztery pola dla dzielnic. Jedna osoba prowadzi wóz w grze, druga wypatruje obręczy i zapamiętuje zwierzątko. Po zakończeniu akcji narysujcie je w odpowiednim polu. W następnym wyjeździe niech pilot sam wybierze misję z mapy.",
     "question": "Jaką odznakę zaprojektujecie dla Edka po dwunastej akcji?",
     "activity": "Zaprojektujcie własny medal za współpracę załogi. Na odwrocie narysujcie moment, w którym pomoc drugiej osoby najbardziej się przydała."
+  },
+  {
+    "slug": "slodka-wyprawa",
+    "title": "Słodka Wyprawa",
+    "image": "/gry/slodka-wyprawa/cover.webp",
+    "video": "/gry/slodka-wyprawa/clip.mp4",
+    "privateMax": 4,
+    "publicMax": 0,
+    "simultaneous": 0,
+    "turns": 0,
+    "tags": [
+      "logiczne",
+      "przygody"
+    ],
+    "focus": "inne",
+    "heading": "Pogoda dla łasuchów",
+    "lead": "Leć z Edkiem nad sześcioma krainami. Łącz słodycze, obracaj wiatr i odkrywaj nowe moce na 48 planszach. Zagraj w pojedynkę lub razem z przyjaciółmi.",
+    "scene": "Jedna osoba układa słodycze, druga zapowiada, skąd nadleci kolejna porcja. Zanim obrócicie wiatr, każde z was wskazuje miejsce, które najbardziej się zmieni. Po pierwszej krainie wybierzcie ulubioną moc i spróbujcie pokazać jej działanie samym gestem.",
+    "question": "Kiedy lepiej ułożyć kwadrat niż trzy słodycze w rzędzie?",
+    "activity": "Narysujcie planszę z czterech rzędów kolorowych cukierków. Zakryjcie jeden rząd i obróćcie kartkę. Dokąd przesunęłyby się pozostałe słodycze?"
   }
 ]

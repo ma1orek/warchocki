@@ -53,3 +53,4 @@ User-agent: MistralAI-User
 Allow: /
 
 Sitemap: https://warchocki.pl/sitemap.xml
+Sitemap: https://warchocki.pl/edek-world/sitemap.xml

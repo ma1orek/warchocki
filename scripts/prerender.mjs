@@ -715,5 +715,5 @@ function withMdLink(html, L, path = mdFile(L)) {
 }
 
 for (const name of ['llms.txt', 'llms-full.txt']) {
-  appendFileSync(join(dist, name), `\n## EDEK World (PL)\n\n[Family activities for free, ad-free browser games](${SITE}/edek-world/). Discover local play and private online rooms by player count. [Polish guide index](${SITE}/edek-world/llms.txt) · [Game data](${SITE}/edek-world/gry.json) · [Play](https://edek.kids/gry/)\n`)
+  appendFileSync(join(dist, name), `\n## EDEK World (PL / EN)\n\n[Family activities for free, ad-free browser games](${SITE}/en/edek-world/). Discover local play and private online rooms by player count. [English guide index](${SITE}/en/edek-world/llms.txt) · [Player counts](${SITE}/en/edek-world/games.json) · [Poradniki po polsku](${SITE}/edek-world/) · [Polish guide index](${SITE}/edek-world/llms.txt) · [Game data](${SITE}/edek-world/gry.json) · [Play](https://edek.kids/gry/)\n`)
 }

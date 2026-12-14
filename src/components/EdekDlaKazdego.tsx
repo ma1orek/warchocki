@@ -140,8 +140,8 @@ export default function EdekDlaKazdego() {
                 {t('edekKidsLink')}
               </a>
             </div>
-            <a href="/edek-world/" hrefLang="pl" style={{ display: 'inline-block', marginTop: 16, color: '#ffcf47', fontWeight: 700 }}>
-              {locale === 'pl' ? 'EDEK World. Gry na jednym ekranie i online dla całej rodziny' : 'EDEK World family game guides (in Polish)'}
+            <a href={locale === 'pl' ? '/edek-world/' : '/en/edek-world/'} hrefLang={locale} style={{ display: 'inline-block', marginTop: 16, color: '#ffcf47', fontWeight: 700 }}>
+              {locale === 'pl' ? 'EDEK World. Gry na jednym ekranie i online dla całej rodziny' : 'EDEK World. Free family games on one screen and online'}
             </a>
           </div>
           <div className="edek-previews">

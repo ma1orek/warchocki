@@ -1,0 +1,1178 @@
+{
+  "klub-edka": {
+    "title": "Edek Club",
+    "path": "edek-club",
+    "heading": "The tour guide has the day off",
+    "lead": "Meet other players in the open harbour. Try five mini-games, pick an outfit and decorate your house.",
+    "scene": "Hand the map to a child and play a visitor who has lost their way to a favourite game. Follow spoken directions without pointing. If someone waves, talk about whether you want to wave back.",
+    "activity": "Sketch a map of the harbour and invent a gesture for inviting a visitor to one square.",
+    "question": "How will we know we are in the right place?"
+  },
+  "ostatni-na-tratwie": {
+    "title": "Last on the Raft",
+    "path": "last-on-the-raft",
+    "heading": "A weather report from a sinking raft",
+    "lead": "Sharks tear away the planks. Leap over waves and stay on the raft.",
+    "scene": "One player moves while a spectator calls out just two words, “fin” and “foam”. Swap jobs and try warning someone who is ahead of you. See which warning saved a jump.",
+    "activity": "Make a raft from paper strips. Remove one strip at every warning and trace a route for a paper robot.",
+    "question": "Which plank would you choose for the final jump?"
+  },
+  "krol-kanapy": {
+    "title": "Sofa King",
+    "path": "sofa-king",
+    "heading": "The sofa gets a commentator",
+    "lead": "Claim the golden circle on a rocking sofa. Bounce off cushions and survive the final. Play solo, share a keyboard or play online with 2-10 players.",
+    "scene": "Ask the commentator to describe one good move by each player. Go quiet for the last eight seconds. Once the crown is settled, use two fingers on the table to replay the deciding bounce.",
+    "activity": "Fold a paper crown for the best replay. Tell the story again from the point of view of the mattress.",
+    "question": "Could a smaller jump have kept the crown?"
+  },
+  "krol-gory": {
+    "title": "King of the Hill",
+    "path": "king-of-the-hill",
+    "heading": "The mountain rescue desk",
+    "lead": "Climb the glacier from any side. Dodge snowballs and spend the most time by the flag.",
+    "scene": "Let one person be the guide who knows a way back after a slide. Give directions using only things visible on the mountain. On the next climb let the youngest explorer choose the route.",
+    "activity": "Draw a mountain with three trails to a flag. Cover one trail with a snow cloud and plan a detour.",
+    "question": "Which landmark helped most after a fall?"
+  },
+  "zlomowisko": {
+    "title": "Scrapyard",
+    "path": "scrapyard",
+    "image": "/gry/zlomowisko/cover-en.webp",
+    "heading": "What deserves a second life?",
+    "lead": "Scrapyard simulator. Sort parts, lift a wreck with the magnet and crush it.",
+    "scene": "Before the car reaches the press, let each person nominate a part that might work on a robot. Have the driver explain the journey from pickup to the crusher in the voice of that part.",
+    "activity": "Draw an old car, divide it into parts and design a new contraption using three of them.",
+    "question": "What would your robot do with a spare wheel?"
+  },
+  "kosiarka": {
+    "title": "Mower",
+    "path": "mower",
+    "heading": "A message in the stadium grass",
+    "lead": "A mowing simulator with Edek. Cut the letter E, draw on the lawn and mow stripes across a stadium.",
+    "scene": "Pick a letter and ask a spectator to guess it as early as possible. Let the next driver plan a path aloud before moving. In a room, each gardener can take a separate strip.",
+    "activity": "Shade a lawn on squared paper and trace your initials with a pencil in a single stroke.",
+    "question": "Which part of your letter gave the answer away?"
+  },
+  "kolorowe-kulki": {
+    "title": "Marble Falls",
+    "path": "marble-falls",
+    "image": "/gry/kolorowe-kulki/cover-en.webp",
+    "heading": "Where will the blue one go?",
+    "lead": "Build a glass marble run with Edek. Dig tunnels, open gates and sort marbles into jars in this simulator for one to five players.",
+    "scene": "Give each observer a colour to follow. Before opening a passage, ask everyone to point to a jar. Pause after the first surprise and let the person following that colour propose a repair.",
+    "activity": "Draw a maze for three colours and trade maps. Test every route with a fingertip.",
+    "question": "Which small change sent the most marbles in a new direction?"
+  },
+  "moja-wyspa": {
+    "title": "Castaways",
+    "path": "castaways",
+    "image": "/gry/moja-wyspa/cover-en.webp",
+    "heading": "A postcard from the first night",
+    "lead": "An island survival simulator. Fell palms, fish, build houses and sail together.",
+    "scene": "Ask each castaway to choose one job on land. Someone can narrate the first fishing trip while a builder explains the shelter. At dusk, gather around the fire and agree on tomorrow’s expedition.",
+    "activity": "Design an island postcard. Put just one request for supplies on the back.",
+    "question": "What would you pack if the boat had room for one more item?"
+  },
+  "kopalnia": {
+    "title": "Mine",
+    "path": "mine",
+    "image": "/gry/kopalnia/cover-en.webp",
+    "heading": "The underground news crew",
+    "lead": "A 3D mining simulator. Find three cores, shatter rock with a pulse and upgrade your gear.",
+    "scene": "A reporter watches for a flash while the miner chooses the next tunnel. Give a short news bulletin when you find a core. Trade jobs before the next trip underground.",
+    "activity": "Hide treasures inside a drawing of a mountain. Have a partner draw one continuous tunnel through it.",
+    "question": "What was the best clue that a strike was worth waiting for?"
+  },
+  "chowany": {
+    "title": "Prop Hideout",
+    "path": "prop-hideout",
+    "image": "/gry/chowany/cover-en.webp",
+    "heading": "Something moved in the room",
+    "lead": "Turn into furniture and leave a decoy. Hide in a giant’s house or a furniture store. Play with Edek or with up to 5 players.",
+    "scene": "Pick a piece of furniture you would become and explain where it belongs. When the seeker enters, have the audience silently choose the odd object. Compare guesses after the reveal.",
+    "activity": "Ask someone to close their eyes while you move one object on a table. Swap roles after each discovery.",
+    "question": "Which change was easiest to spot from far away?"
+  },
+  "wielka-ucieczka": {
+    "title": "The Great Escape",
+    "path": "the-great-escape",
+    "image": "/gry/wielka-ucieczka/cover-en.webp",
+    "heading": "The quietest escape in the house",
+    "lead": "Get five tiny robots across the bedroom before dawn. Jump over the vacuum and distract the cat with yarn.",
+    "scene": "Let one player watch the cat while another listens for the vacuum. Agree on a whisper for “wait”. At the last gate, give each person a note to remember and play the tune back together.",
+    "activity": "Build three gates with blocks. Draw a crayon route around a sleeping cat and mark a meeting spot for the slowest robot.",
+    "question": "Where would you wait for a friend before the last gate?"
+  },
+  "korki": {
+    "title": "Cat Jam",
+    "path": "cat-jam",
+    "image": "/gry/korki/cover-en.webp",
+    "heading": "A very polite traffic jam",
+    "lead": "Use one cat to stop another and guide them all into their baskets. Solve 15 puzzles solo or in a team of up to 4.",
+    "scene": "Give each cat a name and a reason for being in a hurry. One person argues for letting a cat go first while the other looks for a useful place for it to wait.",
+    "activity": "Line paper cats up in a narrow lane. Mark their baskets with colours and agree on a departure order.",
+    "question": "Who helped the most by staying still?"
+  },
+  "tor-dla-chomika": {
+    "title": "Hamster Run",
+    "path": "hamster-run",
+    "image": "/gry/tor-dla-chomika/cover-en.webp",
+    "heading": "A tiny customer with a big order",
+    "lead": "Track building simulator. Build 10 courses with tunnels and bridges, smooth out the turns after Peanut’s test run and design your own track. Solo or with 2-4 players.",
+    "scene": "A parent plays a customer asking for a tunnel and a spectacular finish. A younger designer builds the track. When Peanut gets stuck, the customer gets one question and the designer gets another try.",
+    "activity": "Draw a fast route and a gentle one. Add a soft landing to both designs.",
+    "question": "What would Peanut put in a review of your ride?"
+  },
+  "owocki": {
+    "title": "Fruit Splash",
+    "path": "fruit-splash",
+    "image": "/gry/owocki/cover-en.webp",
+    "heading": "A new drink for the greenhouse",
+    "lead": "Slice three fruits in one swipe, start a swirl and squeeze juice with Edek. Try 12 recipes in the greenhouse, solo or together with up to 4 players.",
+    "scene": "One person reads out an order while another makes the cut. For the next drink swap jobs and give the recipe a name that sounds like a weather forecast.",
+    "activity": "Draw a drink made from three colours. Change one fruit and design a new label for the glass.",
+    "question": "Which ingredient did you notice first in a crowd of fruit?"
+  },
+  "gdzie-jest-edek": {
+    "title": "Where is Edek?",
+    "path": "where-is-edek",
+    "image": "/gry/gdzie-jest-edek/cover-en.webp",
+    "heading": "The missing guest at the fair",
+    "lead": "Spot Edek at the market, the festival and the harbour. Zoom in and search on your own, as a team or in a race.",
+    "scene": "Give each detective a different corner to watch. Describe a silly detail in your corner before revealing any clues about Edek. Trade corners and see what the first detective missed.",
+    "activity": "Draw three stalls each on a shared sheet. Hide a tiny Edek logo and give the family a minute to find it.",
+    "question": "What made a familiar object hard to recognise?"
+  },
+  "supermarket": {
+    "title": "Supermarket",
+    "path": "supermarket",
+    "image": "/gry/supermarket/cover-en.webp",
+    "heading": "The shopper who lost the list",
+    "lead": "Run a family supermarket simulator. Stock 12 products on shelves and in fridges, mix drinks at the juice bar and work both tills.",
+    "scene": "One person describes a picnic while the other works out what to put on the shelf. Ring up the order and tell the shopper which item sold out first. Swap jobs at the next delivery.",
+    "activity": "Set up a shop with sketches of groceries and make a shopping list for an imaginary picnic.",
+    "question": "Which product would you keep closest to the till?"
+  },
+  "fabryka-zabawek": {
+    "title": "Toy Factory",
+    "path": "toy-factory",
+    "image": "/gry/fabryka-zabawek/cover-en.webp",
+    "heading": "The toy inspectors are coming",
+    "lead": "Toy factory simulator. Stamp a shell, wind the spring and test the frog’s jump. Ship nine toys solo or with up to 4 players.",
+    "scene": "The youngest inspector invents a quality test for a toy frog. The factory manager explains how each step helps the frog pass. Swap roles when the next delivery comes back.",
+    "activity": "Design a toy with one moving part and draw an instruction for testing it when the box arrives.",
+    "question": "What would make a frog jump too far?"
+  },
+  "remont": {
+    "title": "Renovation",
+    "path": "renovation",
+    "image": "/gry/remont/cover-en.webp",
+    "heading": "Tickets for the shortest guest",
+    "lead": "Renovation simulator. Turn a depot into a cinema, a jazz club and an art gallery. Check the view from every row.",
+    "scene": "Pretend the family has booked front row tickets for a mouse and back row tickets for a giraffe. Let a child inspect the room and decide who needs a better seat.",
+    "activity": "Build a theatre for soft toys. Look towards the stage from the smallest toy’s height.",
+    "question": "Where could a giraffe sit without spoiling the show?"
+  },
+  "policjanci-i-zlodzieje": {
+    "title": "Cops and Robbers",
+    "path": "cops-and-robbers",
+    "image": "/gry/policjanci-i-zlodzieje/cover-en.webp",
+    "heading": "Two reporters on the same street",
+    "lead": "A city tag simulator. Run, drive and hide in alleys. Join the police when tagged.",
+    "scene": "Tell the story of one chase from the driver’s seat, then let a second player describe it from the patrol car. Compare the moment each of you realised where the turn would be.",
+    "activity": "Draw a street grid with two paper cars. Each player marks a move in secret before revealing the routes.",
+    "question": "What could you see that the other driver missed?"
+  },
+  "rozbiorka": {
+    "title": "Wrecking Crew",
+    "path": "wrecking-crew",
+    "image": "/gry/rozbiorka/cover-en.webp",
+    "heading": "The neighbours would like to keep their roof",
+    "lead": "A dockside demolition simulator. Swing the ball, break the supports and save the teal building.",
+    "scene": "Assign a building inspector to watch the turquoise house. The operator points to the intended landing area before each swing. Let the inspector decide when to wait for the pieces to settle.",
+    "activity": "Build two small towers from cards. Take one apart a little at a time while keeping its neighbour upright.",
+    "question": "Which piece mattered most to the tower next door?"
+  },
+  "magazynier": {
+    "title": "Warehouse",
+    "path": "warehouse",
+    "image": "/gry/magazynier/cover-en.webp",
+    "heading": "A robot takes directions literally",
+    "lead": "A warehouse simulator. Scan a parcel, line up the forks and take it to the right gate. Teach a bot your route.",
+    "scene": "One person describes a route using only left, right and forward. The driver follows each word exactly. If you end up in the wrong aisle, change the directions together and try again.",
+    "activity": "Draw a warehouse on graph paper. Write a route in arrows and ask a partner to follow it with a finger.",
+    "question": "Which turn needed an extra instruction?"
+  },
+  "kamper-na-spolke": {
+    "title": "Camper Crew",
+    "path": "camper-crew",
+    "image": "/gry/kamper-na-spolke/cover-en.webp",
+    "heading": "The family road trip log",
+    "lead": "A family road trip simulator in the Carpathians. Load the van, weave through gates and deliver supplies. Six routes solo or online for 2 to 5 players.",
+    "scene": "The passenger describes a mountain view while the driver concentrates on the flags. At each stop, name one thing you want to remember. Trade storytellers after the next bend.",
+    "activity": "Draw the inside of a packed camper. Mark the things you would want within reach when a perfect photo appears.",
+    "question": "Which stop would you put on a postcard?"
+  },
+  "fabryka-robotow": {
+    "title": "Robot Factory",
+    "path": "robot-factory",
+    "image": "/gry/fabryka-robotow/cover-en.webp",
+    "heading": "Robot dance auditions",
+    "lead": "A 3D robot assembly simulator with Edek. Tune the motor, teach moves and hit the beat.",
+    "scene": "Give every contestant the same three gestures. Each builder introduces their robot and predicts the trickiest move. Let a spectator clap the beat and pick the smoothest transition.",
+    "activity": "Repeat the dance as a tiny desk robot and again as a giant factory machine.",
+    "question": "Which move made the robot look most like a dancer?"
+  },
+  "port": {
+    "title": "Harbour",
+    "path": "harbour",
+    "heading": "The harbour pilot comes aboard",
+    "lead": "A harbour simulator with Edek. Back into the fjord, raise a drawbridge and steer around the reef. Eight maps, two tugs and two cranes.",
+    "scene": "Let one person be the captain and another the pilot who knows the fjord. Give the pilot a single word to call when the stern comes too close to the shore.",
+    "activity": "Slide a paper boat across a hand-drawn chart and mark the point where a longer vessel must start turning.",
+    "question": "What part of the boat was hardest to watch?"
+  },
+  "tsunami": {
+    "title": "Tsunami",
+    "path": "tsunami",
+    "heading": "A forecast for the little hut",
+    "lead": "Island seawall simulator. Reinforce the wall, time your pump and save Edek’s hut.",
+    "scene": "Ask each builder to point to a place that might let water through. Run the test and describe what happened as a weather report. Give the next repair to the closest forecaster.",
+    "activity": "Bridge two books with paper. Fold the sheet into a fan and compare how the span holds its shape.",
+    "question": "Which part needed support on the inside?"
+  },
+  "budowa": {
+    "title": "Construction",
+    "path": "construction",
+    "heading": "The neighbourhood planning meeting",
+    "lead": "A construction simulator with Edek. Switch between machines on three lots, from excavation to roof fitting.",
+    "scene": "Give every builder a plot and let them introduce the family who will live there. Agree on a shared entrance. Check how a construction vehicle can reach the last house.",
+    "activity": "Design three plots on one sheet and draw routes back to the gate for every machine.",
+    "question": "Who needs the widest turning space?"
+  },
+  "lotnisko": {
+    "title": "Airport",
+    "path": "airport",
+    "heading": "A flight for the whole family",
+    "lead": "A 3D airport simulator with Edek. Direct planes from the tower, manage check-in and baggage loading, and expand your terminal.",
+    "scene": "One person announces the destination and everyone else takes an airport job. Before the plane reaches the terminal, say which part of the arrival you can already prepare.",
+    "activity": "Write airport jobs on scraps of paper and arrange them in order. Stack the jobs that can happen at the same time.",
+    "question": "Which job would you start before the next plane lands?"
+  },
+  "schronisko": {
+    "title": "Pet Shelter",
+    "path": "pet-shelter",
+    "image": "/gry/schronisko/cover-en.webp",
+    "heading": "A letter from a shelter pet",
+    "lead": "A 3D pet shelter simulator with Edek. Meet 12 cats and dogs, groom them, play together and find them homes.",
+    "scene": "Speak as a cat or dog looking for a family. Let someone else show you a possible home and explain which part of the day the pet might enjoy most.",
+    "activity": "Draw a wanted poster for the ideal home. Describe a perfect morning in the pet’s own words.",
+    "question": "What would a shy pet want its new family to know?"
+  },
+  "jedno-cialo": {
+    "title": "One Body",
+    "path": "one-body",
+    "heading": "Who is in charge of the left foot?",
+    "lead": "A family balance simulator. Guide Edek’s hands and feet from the toaster up the stairs and across the finish line.",
+    "scene": "Pick a conductor to count each step aloud. Everyone else describes what their limb needs to do on the next beat. When the robot wobbles, freeze and invite the quietest player to lead.",
+    "activity": "Draw the two halves of a robot separately. Agree on shoulder and knee height before joining the pictures.",
+    "question": "Which movement was easiest to coordinate without speaking?"
+  },
+  "laweta": {
+    "title": "Recovery Truck",
+    "path": "recovery-truck",
+    "image": "/gry/laweta/cover-en.webp",
+    "heading": "Dispatch has a new call",
+    "lead": "Roadside assistance simulator. Winch a pickup out of the mud, fit a skate under a flat tyre and recover an SUV in the snow. Take six calls solo or with up to 5 players.",
+    "scene": "The caller describes a stranded vehicle and the driver repeats the important details. Let the dispatcher choose a name for the rescue truck. Switch roles when the weather changes.",
+    "activity": "Design a roadside sign to warn a long truck about an unusually tight bend. Try it without any words.",
+    "question": "Which detail in the call helped you choose the right equipment?"
+  },
+  "pociag-bez-hamulcow": {
+    "title": "Runaway Train",
+    "path": "runaway-train",
+    "image": "/gry/pociag-bez-hamulcow/cover-en.webp",
+    "heading": "The passenger who remembers every symbol",
+    "lead": "Match symbols and pass cores on the run. Stop the express on six routes, solo or with up to 5 players.",
+    "scene": "One person plays a passenger looking for a seat, another the conductor. Describe the next carriage by its symbol and say which way to go. Let the passenger lead on the return trip.",
+    "activity": "Make a train of paper rectangles. Give each a symbol, swap two carriages and restore the original order.",
+    "question": "Which symbol would you put on a ticket for someone who cannot read yet?"
+  },
+  "wielki-karton": {
+    "title": "Big Box",
+    "path": "big-box",
+    "heading": "A mystery behind the cardboard",
+    "lead": "Boxes shuffle every 10 seconds. Only yours has an arrow. Watch the flaps and trick your rivals with a rustling empty box.",
+    "scene": "One detective describes the sounds, another watches for movement. Agree on the most suspicious box before revealing your choice. Swap jobs and try to catch a convincing bluff.",
+    "activity": "Rustle paper or fabric behind a sheet of cardboard. Ask a partner to identify the material by sound alone.",
+    "question": "What made an ordinary box seem suspicious?"
+  },
+  "czerwone-zielone": {
+    "title": "Red Light Green Light",
+    "path": "red-light-green-light",
+    "heading": "The referee has a new signal",
+    "lead": "Race down the park avenue and freeze when Edek turns around. Run solo or invite up to 19 friends.",
+    "scene": "Let one observer call the colour changes. On the next run replace the word for stop with a clap. See which cue helps the runner finish with two good stops.",
+    "activity": "Make red and green circles from paper. Flash them at different speeds while a partner follows a path with one finger.",
+    "question": "When was it hardest to keep still?"
+  },
+  "wielki-plac-budowy": {
+    "title": "The Big Build",
+    "path": "the-big-build",
+    "heading": "A bridge opening ceremony",
+    "lead": "Bridge construction simulator. Pass cargo, drive rivets and lower spans on two cables together.",
+    "scene": "Put one engineer in charge of each end. Choose a signal for holding still. When the test truck crosses, let a commentator describe the smallest adjustment that made the crossing possible.",
+    "activity": "Lay a paper bridge between two books. Each person moves only their end until both edges line up.",
+    "question": "What did your partner notice that you could not see?"
+  },
+  "gromada": {
+    "title": "The Crowd",
+    "path": "the-crowd",
+    "image": "/gry/gromada/cover-en.webp",
+    "heading": "Live at the popcorn parade",
+    "lead": "Jump over foam arms and dodge falling popcorn. Who can stay on the tilting platform the longest? Play solo, share a screen or go online with up to 20 players.",
+    "scene": "One person watches the floor while another calls the approaching sweep. Trade warnings next round. Give a parade name to the most surprising escape you see.",
+    "activity": "Scatter paper circles on a drawing of the arena. Find three places where the whole crowd could stand.",
+    "question": "Where would you watch the parade from?"
+  },
+  "wyspa-znika": {
+    "title": "Sinking Island",
+    "path": "sinking-island",
+    "heading": "A treasure map that keeps changing",
+    "lead": "Escape crumbling cliffs, dodge diving gulls and collect amber for longer jumps.",
+    "scene": "Ask a navigator to name the next safe patch while the player decides whether to collect the amber. After a close call, let the navigator explain the route they had in mind.",
+    "activity": "Draw an archipelago. Cross out an island after each move and count which treasures are still reachable.",
+    "question": "Which treasure was worth leaving behind?"
+  },
+  "drwal": {
+    "title": "Lumberjack",
+    "path": "lumberjack",
+    "heading": "The lumberjack orchestra",
+    "lead": "Blue points left, yellow points right. Chop to the beat, dodge branches and grow a forest with Edek.",
+    "scene": "One person sets the tempo with taps on a table. The other follows the markers and calls out a change of side. Swap roles and see how quietly you can keep the beat.",
+    "activity": "Sit opposite each other. Alternate taps with your left and right hands while a partner mirrors the pattern.",
+    "question": "What happened when the rhythm sped up?"
+  },
+  "edek-miasto": {
+    "title": "Edek City",
+    "path": "edek-city",
+    "heading": "One ticket to a mystery stop",
+    "lead": "Meet friends in the square, pick an outfit, race a kart and head to the next game together.",
+    "scene": "The guide names a stop and gives two clues about a nearby attraction. Let a visitor choose an outfit and explore until they spot it. Trade jobs on the way back.",
+    "activity": "Design a tram ticket with three stops and a tiny picture of each attraction.",
+    "question": "Which stop would you show a new neighbour first?"
+  },
+  "kolor": {
+    "title": "COLOUR!",
+    "path": "colour",
+    "heading": "The human memory crew",
+    "lead": "Find the matching panel before the floor drops. Follow the symbols and retrace the path from memory.",
+    "scene": "Assign one player the colours and another the turns. Try rebuilding the whole path aloud before the floor changes. Next round swap jobs and shorten the instructions to three words.",
+    "activity": "Make a mosaic of coloured paper squares. Cover a row and ask a partner to rebuild it from memory.",
+    "question": "Did you remember the colours or the turns first?"
+  },
+  "satysfakcja": {
+    "title": "Satisfaction ASMR",
+    "path": "satisfaction-asmr",
+    "heading": "A collection of satisfying sounds",
+    "lead": "A relaxing 3D simulator with Edek. Peel foil, thread pearls and play a harp. Explore 30 activities and 12 designs solo or in a room for 2 to 4 players.",
+    "scene": "Everyone gets to nominate a favourite sound or movement. Let someone else try to describe the sensation of peeling film or playing the harp before seeing the screen. Compare descriptions.",
+    "activity": "Choose an object with an interesting texture. Describe it in three words without naming it.",
+    "question": "Which little sound would you keep for a song?"
+  },
+  "winda-do-chmur": {
+    "title": "Elevator to the Clouds",
+    "path": "elevator-to-the-clouds",
+    "heading": "The lift operator knows everyone",
+    "lead": "A family elevator simulator. Place the riders and their luggage, balance the car and plan your stops above the clouds.",
+    "scene": "Give each traveller a destination in the clouds and a strange object in their suitcase. The operator chooses a boarding order. Passengers get to explain why they need that much room.",
+    "activity": "Draw a lift cabin and cut out paper suitcases of different sizes. Find two ways to arrange them on the floor.",
+    "question": "Whose bag was the trickiest to fit?"
+  },
+  "gaski": {
+    "title": "Goslings",
+    "path": "goslings",
+    "heading": "The smallest gosling tells the story",
+    "lead": "Lead the flock through a town in bloom. Collect feathers, jump over balls and call the goslings. Choose an adventure or roam freely, solo or with 2 to 5 players.",
+    "scene": "Follow the bird at the back. A spectator tells the journey in its voice, including the moment the leader disappears around a corner. Switch narrators when the flock finds another feather.",
+    "activity": "Make a trail of paper footprints. Each paper gosling steps into the tracks of the one ahead.",
+    "question": "What would the last gosling ask the leader to change?"
+  },
+  "fabryka-czekolady": {
+    "title": "Chocolate Factory",
+    "path": "chocolate-factory",
+    "heading": "The chocolate tasting panel",
+    "lead": "A chocolatier simulator with Edek. Pour into spinning moulds, add a filling and wrap your treats in foil. Make your own recipes solo or with up to 5 players.",
+    "scene": "One chocolatier pours while the other invents a filling for the next order. Swap jobs when you unlock a mould. Each person describes the most unusual shape they would put in the box.",
+    "activity": "Design a robot chocolate with a soft centre and a crunchy part. Draw a cutaway to show the filling.",
+    "question": "Which mould would you choose for a birthday present?"
+  },
+  "squishy": {
+    "title": "Squishy",
+    "path": "squishy",
+    "heading": "Three faces of a squishy",
+    "lead": "A 3D squishy simulator. Pick from 20 shapes. Add a print, a face and accessories. Adjust the softness, squish freely and play with your friends’ designs.",
+    "scene": "Choose a toy and give it a voice. One person squeezes, another supplies the sound effect. Swap roles for a softer toy and see whether the sound changes too.",
+    "activity": "Draw a three-panel comic showing the toy before, during and after a squeeze.",
+    "question": "Which face belongs on the cover of the comic?"
+  },
+  "glina": {
+    "title": "Clay",
+    "path": "clay",
+    "heading": "A pottery order from a giant",
+    "lead": "Pottery simulator. Throw a pot with Edek, glaze it and test how much water it holds. Build a collection with friends.",
+    "scene": "The customer asks for a vessel to hold a particular drink. A potter designs a shape and explains the choice of rim. Compare the finished pot to the customer’s first sketch.",
+    "activity": "Draw outlines of three vases and mark a water line in each one.",
+    "question": "Which vase would you choose for the longest flower?"
+  },
+  "traktor-edka": {
+    "title": "Edek’s Tractor",
+    "path": "edeks-tractor",
+    "heading": "The morning farm report",
+    "lead": "Help Edek harvest wheat, plant and water carrots, feed the animals and collect eggs.",
+    "scene": "One person makes a list of jobs for the tractor, another chooses where to begin. After the wheat, ask the driver to describe the next job in the voice of a hungry farm animal.",
+    "activity": "Draw fields, vegetable beds and pens. Trace a tractor route from the barn to the last carrot.",
+    "question": "Which farm job would you do before breakfast?"
+  },
+  "przeprowadzka-gigantow": {
+    "title": "Giant Movers",
+    "path": "giant-movers",
+    "heading": "Tiny movers in a giant room",
+    "lead": "A family moving simulator. Make a bridge out of a book and deliver a giant vase in one piece.",
+    "scene": "Let the person at the back call the turns. The front carrier can describe the next obstacle. Give the vase an imaginary price and decide which moment deserved an extra careful pause.",
+    "activity": "Design a giant bedroom with a route from the desk to a shelf that never touches the floor.",
+    "question": "Which household object would make the best bridge?"
+  },
+  "minigolf": {
+    "title": "Minigolf",
+    "path": "minigolf",
+    "heading": "The family designs a golf course",
+    "lead": "Nine workshop holes. Bank shots off the rails, dodge the spinners and win Edek’s cup.",
+    "scene": "Before each shot a spectator points to the spot where the ball might stop. The golfer chooses the power. Give the next spectator a chance to predict a bounce on a brand new hole.",
+    "activity": "Draw a hole with a moving obstacle. Mark a direct shot and a second route for when the way is blocked.",
+    "question": "Which bounce would you want to see in slow motion?"
+  },
+  "pociag-donikad": {
+    "title": "Runaway Railway",
+    "path": "runaway-railway",
+    "heading": "All aboard the paper railway",
+    "lead": "Build bridges, dig tunnels and lay rails before the steam train catches up. Play solo or with a crew!",
+    "scene": "The engineer calls out the next hazard while the builder prepares the track. Swap jobs after the first bridge. Ask the passengers to name an imaginary station at the far end of the tunnel.",
+    "activity": "Lay tracks from strips of paper. Have someone draw a mountain and a river across the route.",
+    "question": "Where should the tunnel begin?"
+  },
+  "edek-party": {
+    "title": "EDEK Party",
+    "path": "edek-party",
+    "heading": "A family festival in four acts",
+    "lead": "Four random rounds, five arenas and one podium. Play with Edek on the couch or online!",
+    "scene": "Let a different announcer introduce each event with one short sentence. At the end, give everyone a prize for something a scoreboard would miss, such as the funniest recovery or clearest explanation.",
+    "activity": "Invent a fifth event for your tournament. Explain its rules in a single sentence.",
+    "question": "Which event would make the best opening ceremony?"
+  },
+  "piaskownica": {
+    "title": "Sandcastle Bay",
+    "path": "sandcastle-bay",
+    "heading": "The duck wants to visit the castle",
+    "lead": "Dig a stream for the duckling, make sand cakes and build castles with Edek.",
+    "scene": "Give the duck a reason for crossing the beach. One builder protects the castle walls while the other plans a water route. Pause at the first puddle and let the duck suggest a new direction.",
+    "activity": "Draw a castle, a moat and a lost duck. Connect them with a single winding line that leaves the walls intact.",
+    "question": "What would the duck see on the way in?"
+  },
+  "dobranoc-edku": {
+    "title": "Goodnight Edek",
+    "path": "goodnight-edek",
+    "heading": "A bedtime story in four pictures",
+    "lead": "Brush Bunny’s and Kitten’s teeth, pick Edek’s pajamas and tuck everyone in. Turn off the lamp and listen to a lullaby.",
+    "scene": "Let the youngest storyteller choose pyjamas. A second person gives the rabbit and kitten a goodnight message. As the room grows quiet, invent one thing the three friends might dream about.",
+    "activity": "Fold paper into four panels. Draw your own bedtime routine with a dream in the last square.",
+    "question": "What would Edek tell the kitten before the light goes out?"
+  },
+  "wyspa-edka": {
+    "title": "Edek Island",
+    "path": "edek-island",
+    "heading": "The museum needs a curator",
+    "lead": "Meet Pola, go fishing, catch bugs and decorate a cottage. Fill the island museum with your friends.",
+    "scene": "A curator chooses the exhibit of the day. An explorer tells how it was found, leaving one detail for the audience to guess. Switch jobs when you return to the collection.",
+    "activity": "Open a tiny museum of three family keepsakes. Give each a label and a story about its discovery.",
+    "question": "Which object would deserve a whole room?"
+  },
+  "edek-kurier": {
+    "title": "Edek Express",
+    "path": "edek-express",
+    "heading": "A parcel with a secret address",
+    "lead": "Drive Edek’s van through rain-soaked streets, park by the shop and carry the parcel to the door. Race your friends on three routes.",
+    "scene": "The sender gives two clues about the destination. A courier repeats the clues and chooses a route. After the delivery, let the recipient guess what might be inside the box.",
+    "activity": "Draw a neighbourhood map and put a picture address on an envelope. Ask a helper to find the house.",
+    "question": "Which landmark made the address easy to explain?"
+  },
+  "edek-lampiony": {
+    "title": "Lantern Trail",
+    "path": "lantern-trail",
+    "heading": "An evening concert on the water",
+    "lead": "Sail through the marsh with Edek. Play the lantern melodies to find the harbour in the clouds.",
+    "scene": "Give everyone a lantern to watch. Say its colour quietly when it lights up. On the next tune, turn the calls into a melody and let one person conduct the group.",
+    "activity": "Draw lanterns in three colours and give each a sound. Play a name written in this musical code.",
+    "question": "Which note sounded most like a light coming on?"
+  },
+  "ubieramy-edka": {
+    "title": "Dress Up Edek",
+    "path": "dress-up-edek",
+    "heading": "The hat that goes everywhere",
+    "lead": "Match the pieces, create a costume and dance on stage. Play online to earn stars together!",
+    "scene": "One stylist chooses a hat. The next gets to dress Edek for an unexpected event, perhaps a moon picnic or a rainy parade. Present both looks on the runway with a short introduction.",
+    "activity": "Cut a hat from paper and design two outfits for completely different occasions.",
+    "question": "Where would Edek wear the second outfit?"
+  },
+  "edek-parkour": {
+    "title": "Edek Parkour",
+    "path": "edek-parkour",
+    "heading": "Can you teach me that jump?",
+    "lead": "Race across the rooftops of the city of giants. Find the key and wind up the music box!",
+    "scene": "Ask a teenager to demonstrate one favourite take-off. A parent has three attempts to copy it. Switch roles and give a prize for the clearest explanation of a difficult movement.",
+    "activity": "Draw a skyline course with signs showing a runner where to stop and look ahead.",
+    "question": "Which rooftop would you choose for a practice jump?"
+  },
+  "kto-tak-robi": {
+    "title": "What Makes That Sound?",
+    "path": "what-makes-that-sound",
+    "heading": "The mystery sound studio",
+    "lead": "Listen and tap what you hear. Bring animals, vehicles and toys to life with Edek.",
+    "scene": "The listener closes their eyes for a moment while someone else watches the toys. Offer a clue about the sound without naming the creature. Open your eyes to see who comes to life.",
+    "activity": "Rattle keys or crinkle paper out of sight. Try guessing after one second and then after three.",
+    "question": "Which sound was hardest to imitate?"
+  },
+  "turbo-snieg": {
+    "title": "Turbo Snow",
+    "path": "turbo-snow",
+    "heading": "Two voices at the winter finals",
+    "lead": "Snowboard with Edek! Jump over ice, flip and collect stars. Play solo, in two-player split screen or online with 2-4 riders.",
+    "scene": "A rider chooses the jump and a commentator predicts the landing. Take turns describing the flight with one sound effect. Give a style award for a smooth return to the snow.",
+    "activity": "Draw two slopes at different angles. Sketch the path of a board through the air above each one.",
+    "question": "What made a short hop look spectacular?"
+  },
+  "edek-kart": {
+    "title": "EDEK Kart",
+    "path": "edek-kart",
+    "heading": "A racing lesson for a rival",
+    "lead": "Pick a kart, drift through bends and jump the canal. Race solo, share a split screen or play online with up to four drivers.",
+    "scene": "Each driver demonstrates a favourite corner. On the next lap try copying the other driver’s line. Talk about the moment you first saw the canal and knew it was time to straighten.",
+    "activity": "Draw a racetrack shaped like a letter in your name. Put a grandstand near the most exciting turn.",
+    "question": "Which corner would you teach a first-time driver?"
+  },
+  "edek-band": {
+    "title": "EDEK Band",
+    "path": "edek-band",
+    "heading": "A duet at the kitchen table",
+    "lead": "Jam with Edek in the recording studio. Pick an instrument and find the beat in three songs!",
+    "scene": "One musician keeps a simple beat while the other plays a melody. Choose a quiet signal for coming back in together. After the song, invent a band name and an album cover.",
+    "activity": "Tap a steady pulse on the table while a partner claps every fourth beat. Exchange parts.",
+    "question": "When could you hear the two instruments working together?"
+  },
+  "galaretkowe-edki": {
+    "title": "Jelly Eds",
+    "path": "jelly-eds",
+    "heading": "Dessert service on a very wobbly bridge",
+    "lead": "Pick up the tray, raise the bridge and get the wobbly jelly to the star!",
+    "scene": "Let the left carrier call directions on the way to the bridge. The other player takes charge after the crossing. Agree on a word for stopping when the dessert starts to dance.",
+    "activity": "Draw a comic about a jelly on a bus as it accelerates, turns and stops.",
+    "question": "When did the jelly move after you had already stopped?"
+  },
+  "magiczne-ksztalty": {
+    "title": "Magic Shapes",
+    "path": "magic-shapes",
+    "heading": "The shape detectives",
+    "lead": "Match the smiling blocks and light up Edek’s rainbow garden. Bring three toys to life!",
+    "scene": "A child describes the piece without saying its name. Someone else points to the space that seems to fit. Swap jobs and try giving a clue about the little corners of a shape.",
+    "activity": "Find three circles around the room, including one you can only see from above.",
+    "question": "Which object looked different when you turned it round?"
+  },
+  "skarby-edka": {
+    "title": "Treasure Hunt",
+    "path": "treasure-hunt",
+    "heading": "A museum of tiny discoveries",
+    "lead": "Uncover 15 treasures with Edek in an underground chamber. Drag and turn the finds on your own or with friends.",
+    "scene": "Choose one player to describe the hint they see. Everyone guesses what is underneath before the object moves. Let the closest guesser name the treasure for your collection.",
+    "activity": "Cover a drawing with blank paper. Reveal one narrow strip at a time until a partner recognises the picture.",
+    "question": "How much of a treasure do you need to see to name it?"
+  },
+  "edek-szczyt": {
+    "title": "Edek Summit",
+    "path": "edek-summit",
+    "heading": "The climbing partners’ secret signal",
+    "lead": "Climb with Edek. Grab ledges, collect stars and haul your team to safety.",
+    "scene": "One climber points out a promising ledge and the other chooses whether to reach for it. At a flag, tell the story of the closest call in one sentence and swap leaders.",
+    "activity": "Draw colourful holds on a paper wall. Find two paths to the flag that meet only once.",
+    "question": "Which ledge would make a good rest stop for a friend?"
+  },
+  "domki-edka": {
+    "title": "Edek’s Playhouses",
+    "path": "edeks-playhouses",
+    "heading": "The upstairs neighbour has a surprise",
+    "lead": "Decorate a forest cabin, uncover treasures and make up stories with Edek and three plush friends.",
+    "scene": "Each person invents a resident and picks a room. Take a visitor through the front door and tell a story that begins downstairs and ends with a surprise on the upper floor.",
+    "activity": "Draw the two floors on separate sheets. Hold them up to a light to see if the stairs meet.",
+    "question": "What sound might the neighbour upstairs hear?"
+  },
+  "pociag-kolorow": {
+    "title": "Colour Train",
+    "path": "colour-train",
+    "heading": "The station announcer gets a new job",
+    "lead": "Match the toys to their wagons and choose a route through five lands.",
+    "scene": "The announcer calls the colour of the next carriage. The loader chooses a matching passenger and invents a destination for it. Change jobs before the last toy boards.",
+    "activity": "Build a train from coloured paper strips using a pattern of your own. Ask a friend to add the next carriage.",
+    "question": "How did you decide which colour should come next?"
+  },
+  "tajny-rysunek": {
+    "title": "Secret Sketch",
+    "path": "secret-sketch",
+    "heading": "Two artists and one mystery",
+    "lead": "What is Edek drawing? Pick a picture or build a secret sketch for a friend in a private room.",
+    "scene": "Take turns suggesting a possible answer after every new line. Keep the funniest guess alive by explaining how the next detail might still fit. Celebrate the stroke that finally solves it.",
+    "activity": "Make a drawing one line at a time, alternating between two artists. Stop after the fifth line and compare ideas.",
+    "question": "Did both artists think they were drawing the same thing?"
+  },
+  "edek-mowi": {
+    "title": "Edek Says",
+    "path": "edek-says",
+    "heading": "Edek has a new assistant",
+    "lead": "Listen to Edek and find the toys. Learn colours, numbers and sizes on your own or with a friend.",
+    "scene": "A child repeats Edek’s request in their own words. A parent points to a toy that almost fits and lets the assistant explain the difference. Trade jobs after a correct guess.",
+    "activity": "Choose three objects in similar colours. Describe one using only its shape and size.",
+    "question": "Which word in the request was easiest to miss?"
+  },
+  "zwierzakowo": {
+    "title": "Pet Town",
+    "path": "pet-town",
+    "heading": "A diary for a small red panda",
+    "lead": "Care for a little red panda. Feed her apples, play ball, brush her fur and help her fall asleep.",
+    "scene": "Speak for the panda as a keeper chooses an activity. Ask the keeper to explain what the panda might want next. Let the youngest observer decide when it is time for a quiet break.",
+    "activity": "Draw one diary picture for morning, midday and evening in the panda’s life.",
+    "question": "What would your panda ask for on a day off?"
+  },
+  "moje-zoo": {
+    "title": "My Zoo",
+    "path": "my-zoo",
+    "heading": "Welcome to the tiny zoo",
+    "lead": "Build three habitats with Edek. Feed the giraffe, panda and baby elephant with friends!",
+    "scene": "Give each keeper a favourite animal. Explain its ideal home to a visitor and include a quiet place to rest. On the next tour let the visitor make a suggestion for one enclosure.",
+    "activity": "Draw a zoo on three islands and add a route that lets the keeper visit every home.",
+    "question": "Where would the baby elephant like to take a nap?"
+  },
+  "ogrodek-edka": {
+    "title": "Edek’s Garden",
+    "path": "edeks-garden",
+    "heading": "A message from the garden",
+    "lead": "Plant flowers, time your watering and pick a bouquet. Invite friends to your garden and discover golden, rainbow and glowing blooms together.",
+    "scene": "Let the gardener pick a plant and a partner invent a voice for it. Each time the plant changes, ask what it might say. Swap voices when a new shoot appears.",
+    "activity": "Draw three stages in the growth of an imaginary plant. Shuffle the pictures and invite someone to put them in order.",
+    "question": "What would the smallest seed like to tell the gardener?"
+  },
+  "wesole-cyferki": {
+    "title": "Happy Numbers",
+    "path": "happy-numbers",
+    "heading": "A number that changes shape",
+    "lead": "Count fruit, cars and little animals with Edek in a workshop above the clouds. Turn the dial with a dancing number and earn stars!",
+    "scene": "One person counts the objects while the other taps once for every bead. Trade jobs and count the group from the other end. Let a child explain why the result stays the same.",
+    "activity": "Put five pencils in a row and then in a star. Count them again after moving just one pencil.",
+    "question": "What changed when the pencils moved?"
+  },
+  "klocki-3d-edka": {
+    "title": "Edek Bricks",
+    "path": "edek-bricks",
+    "heading": "The builder and pilot swap seats",
+    "lead": "Build a flying machine with Edek and soar through the golden hoops.",
+    "scene": "One person describes a missing piece while another looks for it in the tray. Name the machine before the last connection. After take-off the builder spots hoops and the pilot decides how to reach them.",
+    "activity": "Sketch a flying machine using five simple shapes. Give every part a job during flight.",
+    "question": "Which brick could you recognise even upside down?"
+  },
+  "wielka-zjezdzalnia": {
+    "title": "Mega Slide",
+    "path": "mega-slide",
+    "heading": "Two slides and one giant splash",
+    "lead": "Race with Edek on five water slides. Grab stars, hop over beach balls and pick your route to the pool.",
+    "scene": "Separate at the first fork and remember something your partner could have missed. Describe both routes at the finish. In the next race take each other’s route and check the description.",
+    "activity": "Draw two slide branches in different colours all the way to the pool. Add places where the riders can see each other.",
+    "question": "Which slide would you recommend to a first-time rider?"
+  },
+  "magiczna-kolorowanka": {
+    "title": "Magic Colours",
+    "path": "magic-colours",
+    "heading": "A dragon and a duckling start a team",
+    "lead": "Paint with Edek! Open the pop-up book and bring three little animals to life.",
+    "scene": "Pick two team colours. A child gives them to the dragon and an adult finds a place for them on the duckling. Each artist colours one part of the bunny before naming the team.",
+    "activity": "Design a fourth team member. Give it a badge and an unusual way of moving.",
+    "question": "Which tiny detail tells you that all the animals belong together?"
+  },
+  "neon-drift": {
+    "title": "NEON Drift",
+    "path": "neon-drift",
+    "heading": "Night rally with a change of drivers",
+    "lead": "Race with Edek on three night circuits. Collect stars, dodge tyres and release drift for a turbo boost!",
+    "scene": "Compare a risky route for stars with a steady line through the middle. At the finish, each driver demonstrates one smooth turn. On the next lap try the other driver’s style.",
+    "activity": "Draw a night circuit with bright pencils on dark paper. Pick a colour to show the direction of travel.",
+    "question": "Which light helped you remember the trickiest bend?"
+  },
+  "edek-na-linie": {
+    "title": "Edek on a Line",
+    "path": "edek-on-a-line",
+    "heading": "A countdown to take-off",
+    "lead": "Hold to fire the rope. Release on green before it snaps!",
+    "scene": "First a partner says “now” when the indicator reaches green. Then swap the word for a single clap. For the last attempt let the player choose the moment alone and compare the results.",
+    "activity": "Move a finger along a drawn scale. Ask a partner to call stop at a green stripe, then halve its width.",
+    "question": "Which signal reached you first, the colour, a voice or a clap?"
+  },
+  "warcaby-edka": {
+    "title": "Edek’s Checkers",
+    "path": "edeks-checkers",
+    "heading": "A crown for the travelling piece",
+    "lead": "Open the travel set in the sunroom. Play 8 × 8 checkers with Edek or a friend using amber and jade.",
+    "scene": "Give one piece a name and a mission to reach the far row. Let a spectator describe the obstacles in its path. Exchange sides in the next game and see whether the same route works.",
+    "activity": "Draw a small part of a board and place four paper pieces on it. Make a puzzle with only one good move.",
+    "question": "What made the route to the crown look risky?"
+  },
+  "cymbergaj-edka": {
+    "title": "Edek’s Air Hockey",
+    "path": "edeks-air-hockey",
+    "heading": "A trophy for the best rebound",
+    "lead": "Bank the puck off a rail and score five goals. Play against Edek or challenge a friend on one screen or online.",
+    "scene": "Play to five goals and add a family award for the cleverest bounce. Have a spectator describe the rebound before the next serve. The person who spotted it gets to demonstrate the shot.",
+    "activity": "Mark a puck and a goal on a drawing of the table. Draw two ways to score, one using the side rail.",
+    "question": "Which shot would you try with the score tied?"
+  },
+  "mistrz-wiezy": {
+    "title": "Tower Master",
+    "path": "tower-master",
+    "heading": "The skyline gets a new address",
+    "lead": "Build the tallest tower in Edek’s workshop! Check each floor’s weight, watch the wind and aim.",
+    "scene": "Name a tenant for every floor as the tower grows. Give the next builder a weather report before they release their piece. Let the family choose who gets the room with the best view.",
+    "activity": "Make a low tower of paper boxes. What happens when you put the smallest box at the bottom?",
+    "question": "Which floor would you choose on a windy day?"
+  },
+  "turbo-basket": {
+    "title": "Turbo Basket",
+    "path": "turbo-basket",
+    "heading": "The last second of the final",
+    "lead": "Cross over, hit a three or finish with a dunk. First to 7 wins!",
+    "scene": "Take turns calling the last play of an imaginary final. The player chooses a long shot or a drive while the commentator builds the suspense. Replay a favourite block with your hands.",
+    "activity": "Draw a team shirt and pick a number. Sketch a play for the final second of a game.",
+    "question": "Who would take the last shot on your family team?"
+  },
+  "ping-pong-edka": {
+    "title": "Edek’s Table Tennis",
+    "path": "edeks-table-tennis",
+    "heading": "A rally with a travelling storyteller",
+    "lead": "Put a spin on the ball at the Edek Open! Play against Edek, share a screen or meet in an online room.",
+    "scene": "One player gives the ball a voice and calls out where it wants to go. A second player tries to keep the rally alive. Switch narrators whenever a surprising bounce changes the point.",
+    "activity": "Draw the route of a ball after three bounces on separate sheets. Hold the sheets together and find where the paths meet.",
+    "question": "What would the ball say after its longest rally?"
+  },
+  "szachy-edka": {
+    "title": "Edek Chess",
+    "path": "edek-chess",
+    "heading": "The royal escape committee",
+    "lead": "Choose a side and checkmate the king! Play Edek, share a board or join a friend online.",
+    "scene": "Ask an adviser to find one way out for a threatened king. The other player checks that idea against the board. Swap advisory jobs after the next check and compare the two escape plans.",
+    "activity": "Draw a rook and a knight on a small board. Colour the squares each one can reach in one move.",
+    "question": "Where do the two colours meet?"
+  },
+  "noc-w-muzeum": {
+    "title": "Museum After Dark",
+    "path": "museum-after-dark",
+    "heading": "The museum of ridiculous poses",
+    "lead": "Edek collects stars in three museum halls. When the teddy-bear guard shines his torch, Edek disguises himself as an exhibit and waits for the guard to turn away.",
+    "scene": "A visitor names the exhibit every time Edek freezes. The guard tells the audience which tiny detail might give the robot away. Swap roles in the next hall and keep a list of the funniest names.",
+    "activity": "Turn the room into a museum of still poses. A curator invents a label and a history for each display.",
+    "question": "Which pose would be hardest to hold for a minute?"
+  },
+  "quiz-edka": {
+    "title": "Edek’s Big Quiz",
+    "path": "edeks-big-quiz",
+    "heading": "The experts have to explain",
+    "lead": "Edek invites you on stage. Choose an age group and a mode, read the question and pick an answer. A streak of correct answers earns bonuses.",
+    "scene": "Choose a family expert for one round. The expert gets to ask a younger player for a second opinion before answering. Change experts when a new subject comes up and celebrate a convincing explanation.",
+    "activity": "Write a question about a family adventure with two believable wrong answers. Test it on someone who was there.",
+    "question": "Which detail did everyone remember differently?"
+  },
+  "lody-gigant": {
+    "title": "Mega Scoops",
+    "path": "mega-scoops",
+    "heading": "An ice cream order for a giant",
+    "lead": "Edek stacks an ice-cream tower taller than the rooftops. Catch scoops in the cone and watch the wind, because the tower leans. There are nine flavours to discover.",
+    "scene": "Every player invents a flavour for the next scoop. The server repeats the whole order while the cone grows. Let a spectator choose a name for the tallest creation and take the next order.",
+    "activity": "Make a menu with three invented flavours. Draw a cone so tall it needs a second sheet of paper.",
+    "question": "Which flavour belongs right at the top?"
+  },
+  "uratuj-edka": {
+    "title": "Save Edek!",
+    "path": "save-edek",
+    "heading": "A roof designed in one stroke",
+    "lead": "Draw a single line to shield Edek from drones. The line rests on the edges of the level, and a shorter one saves ink. Three bosses wait along the way.",
+    "scene": "One person describes the danger while the artist chooses where to begin the line. Let the observer guess which end will move first. Switch jobs and change only one part of the drawing.",
+    "activity": "Draw a tiny robot in a rain shower. Everyone designs a shelter for it without lifting the pencil.",
+    "question": "Which end of the roof needed more support?"
+  },
+  "robot-rush": {
+    "title": "Mayhem Dash",
+    "path": "mayhem-dash",
+    "heading": "An obstacle race for tiny robots",
+    "lead": "Edek races along a course full of pendulums, spinning bars and moving platforms, with eleven other robots beside him. Jump at the last moment, collect golden rings and spread your wings. There are three courses: a harbour, waterfalls and a fun fair.",
+    "scene": "One person describes the course as if the robot were the size of a paper clip. Another calls the jumps. Switch jobs and see who can make an ordinary beam sound like a giant adventure.",
+    "activity": "Design a desk obstacle course on paper. Mark a resting place after the longest jump.",
+    "question": "What would a golden hoop look like to a very small robot?"
+  },
+  "kanapa": {
+    "title": "Carry Crew!",
+    "path": "carry-crew",
+    "heading": "The sofa has a very important appointment",
+    "lead": "Edek holds one end of a bathtub, a fridge or a piano, and you hold the other. Turn through narrow doors, ride the lift and get the load onto the green rug. A grey kitten waits to be picked up on each of the 10 routes.",
+    "scene": "Choose a front carrier and let the other call the turns. Pause at the doorway to agree on which end goes first. A spectator can keep an eye out for the little cat on the route.",
+    "activity": "Cut a sofa from paper and slide it through a drawn hallway. Redesign the tightest doorway together.",
+    "question": "Which carrier could see the corner that was about to catch?"
+  },
+  "glebia": {
+    "title": "Ocean of Light",
+    "path": "ocean-of-light",
+    "heading": "A message from the deep",
+    "lead": "Little Lumi is stuck in a bubble. Edek dives deep into the ocean, swims through eight gates between the rocks and helps her find her mum, bringing light back to an underwater city on the way.",
+    "scene": "Give one explorer the job of finding the next light. Another describes the sea creatures or shapes they imagine beyond the gate. Change narrators halfway through the eight gates.",
+    "activity": "Draw a view through a submarine window. Invent a light signal to guide the next expedition.",
+    "question": "What could Lumi see before the explorers arrived?"
+  },
+  "odlot": {
+    "title": "ODLOT",
+    "path": "odlot",
+    "heading": "Postcards from a seaplane",
+    "lead": "Pick a pilot, Edek, Ruby or Piper, and fly a seaplane over the ocean. Collect stars and fly through rings that fire up your turbo. In the hangar you can design your own plane.",
+    "scene": "The pilot concentrates on the gap while a passenger describes the view out of the side window. After the flight switch seats and ask the new pilot to choose a destination for a postcard.",
+    "activity": "Draw a bay as it might look from above. Mark a place where Edek could land on the water.",
+    "question": "What looked smallest from the sky?"
+  },
+  "fryzjer-edek": {
+    "title": "Edek’s Salon",
+    "path": "edeks-salon",
+    "heading": "A customer with very definite ideas",
+    "lead": "Four pets are waiting in Edek’s salon. Each has three wishes: a fringe, curls, coloured streaks. You have eight tools, from scissors to a hair-growing potion. You can also invent your own style in free play.",
+    "scene": "A stylist asks a family member to speak for the animal in the chair. Read the wishes together. After the makeover, let the customer name the new hairstyle and describe where they plan to show it off.",
+    "activity": "Draw the same animal before and after a visit to the salon.",
+    "question": "Which detail made the pet easiest to recognise?"
+  },
+  "bar-mleczny": {
+    "title": "Edek’s Polish Diner",
+    "path": "edeks-polish-diner",
+    "heading": "Grandma orders the special",
+    "lead": "Edek runs a Polish milk bar. Fold pierogi, flip pancakes and ladle tomato soup, then serve the dish. There are three shifts, breakfast, lunch and dinner, with 18 guests and 24 dishes.",
+    "scene": "Ask a relative what they would really order in a Polish milk bar. Take turns preparing and checking the dishes. When that favourite appears, give it the grandest introduction the little diner has ever heard.",
+    "activity": "Write a menu of family favourites. Take an order using only pictures and pass it to the cook.",
+    "question": "Which dish has a story in your family?"
+  },
+  "wyspy-przyjazni": {
+    "title": "Friendship Islands",
+    "path": "friendship-islands",
+    "heading": "A bridge for a friend",
+    "lead": "Two Edeks jump across islands, collect stars and open bridges with buttons in their own colours. The portal only lights up when they work together. There are 12 stages in four worlds: a lagoon, a canyon, a cave and a glacier.",
+    "scene": "Give the travellers different reasons for reaching the next island. Agree on a word that means it is safe to leave the button. Let the player who waited become the leader on the next crossing.",
+    "activity": "Draw islands and two switches that open bridges. Solve the puzzle by moving two paper figures.",
+    "question": "What did your partner do that made your crossing possible?"
+  },
+  "turbo-gol": {
+    "title": "Turbo Goal",
+    "path": "turbo-goal",
+    "heading": "The team that designs its own goals",
+    "lead": "Edek runs across the pitch, builds up speed and scores. A match lasts 75 seconds or until someone scores five goals. A dash just before the ball gives a powerful shot, and the same dash helps you defend.",
+    "scene": "One player predicts which corner the ball will enter. The other tries a run from midfield. After a spectacular save, give the keeper a moment in the commentary and swap predictions.",
+    "activity": "Design a club badge and draw arrows for your favourite move from the centre of the pitch.",
+    "question": "Which pass or bounce made the goal possible?"
+  },
+  "kolorowy-szal": {
+    "title": "Colour Rush",
+    "path": "colour-rush",
+    "heading": "The family map gets new colours",
+    "lead": "Edek leaves a coloured trail on squared paper. Close a loop to flood the inside with paint for double points. A round lasts 55 seconds, and your rival can cut an unfinished trail.",
+    "scene": "Each player chooses a colour and names the first shape they enclose. Look for a shape that resembles an animal or a country. On the next round try deliberately drawing that outline.",
+    "activity": "Use two colours on squared paper to draw shapes with the same perimeter. Count the squares inside each shape.",
+    "question": "How could a shorter-looking loop hold more squares?"
+  },
+  "mega-myjnia": {
+    "title": "Super Wash",
+    "path": "super-wash",
+    "heading": "The sticker detectives open a car wash",
+    "lead": "An off-roader and other vehicles are caked in mud. Edek blasts it off with a water jet, charges up super foam and looks for hidden stickers. Three stickers unlock new paint colours. You can take as long as you like.",
+    "scene": "Ask a helper to predict where the sticker is hiding. The washer chooses an order for cleaning the panels. Swap roles after the reveal and write a funny name for the next muddy customer.",
+    "activity": "Draw a car emerging from a muddy puddle and make a sign for Edek’s car wash.",
+    "question": "Which part looked clean until you saw it from another angle?"
+  },
+  "na-rybach": {
+    "title": "Fishing with Edek",
+    "path": "fishing-with-edek",
+    "heading": "An underwater nature programme",
+    "lead": "Edek picks a fishing spot, chooses a lure and casts. Underwater he collects pearls, and when a fish bites you need to reel it in without snapping the line. Three spots are home to 12 species, and every fish goes into the atlas and back into the water.",
+    "scene": "Let a tiny fish narrate what it sees as the bait travels by. A second person gives the fish a name and a favourite food. Swap storytellers after the next catch.",
+    "activity": "Invent an underwater creature and draw one feature that makes it different from the fish in the game.",
+    "question": "What would make your fish swim towards the bait?"
+  },
+  "balonowe-sumo": {
+    "title": "Bubble Bump",
+    "path": "bubble-bump",
+    "heading": "The balloon commentators",
+    "lead": "Each player rolls inside an inflatable bubble. Build up speed, dash just before impact and bump your rival overboard. Edek’s Cup has three islands, three lives and 60 seconds per round.",
+    "scene": "Pick a favourite balloon each and predict the direction of the next bounce. Pause for a slow-motion replay with your hands after a surprising collision. Change sides for the rematch.",
+    "activity": "Draw two balloons near the rim of an arena. Use arrows to predict where each one goes after a bump.",
+    "question": "Where was the best place to begin a bounce?"
+  },
+  "sciana-nadchodzi": {
+    "title": "Strike a Pose!",
+    "path": "strike-a-pose",
+    "heading": "A robot fashion show in freeze frames",
+    "lead": "A wall with a hole is coming. Move Edek’s arms, legs and head so he fits through. 12 walls, solo or as a duel.",
+    "scene": "One person describes a pose before the wall arrives. A spectator tries to copy it while seated. After the wall passes, compare the two silhouettes and give the pose an extravagant name.",
+    "activity": "Cut a letter-shaped opening in paper. Turn paper shapes to see which ones can fit through it.",
+    "question": "What part of a pose was hardest to describe?"
+  },
+  "rozmontuj-edka": {
+    "title": "Edek Goes to Pieces",
+    "path": "edek-goes-to-pieces",
+    "heading": "A hand goes on holiday",
+    "lead": "Edek can detach an arm, a leg or his head. An arm reaches a switch, a leg holds down a pad and the head rolls through a pipe. Each of the seven worlds has three little bots to rescue and golden nuts to find.",
+    "scene": "Tell a short story in the voice of a travelling robot hand. The rest of the robot asks for directions to the reunion. Let another storyteller take over when a different part goes exploring.",
+    "activity": "Sketch a robot whose hand can travel by itself. Draw how it sends a message home.",
+    "question": "What would a hand notice that the whole robot could miss?"
+  },
+  "laboratorium": {
+    "title": "Edek’s Critter Lab",
+    "path": "edeks-critter-lab",
+    "heading": "The family field guide to imaginary creatures",
+    "lead": "Mix two ingredients, such as fluff and a star, and see what you get. Then fly with Edek through the clouds to collect stars. Three stars hatch a critter, six give it a crown. Every discovery goes into the atlas.",
+    "scene": "A researcher describes a new creature while an illustrator chooses its name. Give it a favourite habitat and predict what a relative might look like. Then change one ingredient and compare.",
+    "activity": "Design picture labels for imaginary mixtures. Let another researcher work out the order of the ingredients.",
+    "question": "Which feature would you use to recognise a whole family of creatures?"
+  },
+  "edek-rush": {
+    "title": "Edek Rush: Tower Defence",
+    "path": "edek-rush-tower-defence",
+    "heading": "A garden with a winding path",
+    "lead": "An army of ants is marching on the picnic strawberries. Place sprinklers, fans and bubble makers where the path bends, combine their effects and upgrade them. There are three maps and 21 waves, and the ant queen returns every sixth wave. Edek can also jump in to grab strawberries himself.",
+    "scene": "One person designs the route and another acts as the garden lookout. Before the round, each points to a spot with a view of two bends. Compare the spots after the first visitors pass.",
+    "activity": "Draw a garden path that loops back on itself. Find a lookout with a view of two sections at once.",
+    "question": "Which bend could you see for the longest time?"
+  },
+  "edek-stars": {
+    "title": "Edek Stars",
+    "path": "edek-stars",
+    "heading": "A relay across the night sky",
+    "lead": "Two pairs of robots battle for a comet. Grab it, pass to your teammate and score in your base. There are 8 robots with different powers, 6 arenas and 3 modes. Goals count double in the last 12 seconds.",
+    "scene": "Name a constellation for your team. Whenever the comet changes hands, the new carrier calls out the next star on the route. At the end, tell the story of your quickest delivery.",
+    "activity": "Draw a constellation and trace a single route that passes the comet through every star on its way home.",
+    "question": "Who created an opening without carrying the comet?"
+  },
+  "wodna-arena": {
+    "title": "Splash Squad",
+    "path": "splash-squad",
+    "heading": "A treasure for the fountain",
+    "lead": "You see through Edek’s eyes and splash the other team. Duck behind pool floats, refill at the fountain and dry off in the sun. A match lasts one minute, and the golden pearl in the middle of the pool gives a bonus.",
+    "scene": "One explorer describes the way to the pearl and the other chooses the return route. Invent a reason why the fountain needs its treasure. Switch jobs when the pearl changes hands.",
+    "activity": "Make a water arena from round paper islands. Place a fountain equally close to each starting spot.",
+    "question": "Which island gave you the clearest view of the pearl?"
+  },
+  "pod-ziemia": {
+    "title": "Edek Digs Deep",
+    "path": "edek-digs-deep",
+    "heading": "Three lights beneath the garden",
+    "lead": "Edek drills tunnels, collects crystals and rescues Glimmers, small glowing creatures trapped in bubbles. Three rescued Glimmers open the gate to a lost city. There are five cities underground, the deepest 330 metres down. Between trips you upgrade your gear in the workshop.",
+    "scene": "Let a map reader describe where each glow might be coming from. A digger chooses a tunnel. When you reach a Lumi, give it a name and imagine what it has been listening to underground.",
+    "activity": "Hide three points of light in a drawing of the ground. Join them with one tunnel that avoids the roots.",
+    "question": "Where could two tunnels meet to save the longest trip?"
+  },
+  "edek-geo": {
+    "title": "EDEK Geo 2.0",
+    "path": "edek-geo-2-0",
+    "heading": "Postcards from a mystery town",
+    "lead": "Look around a 360° panorama, find clues in buildings and signs, then drop a pin on the map. The game shows how far you were from the target. Five rounds, solo or as a duo.",
+    "scene": "One traveller describes the panorama without using place names. Everyone else gets to request a closer look at one detail. Choose a location together and compare the stories behind the guesses.",
+    "activity": "Describe an invented view in three details. Ask a friend to draw the landscape they imagine.",
+    "question": "Which clue would convince you to move your pin?"
+  },
+  "dino-wyprawa": {
+    "title": "Dino Expedition",
+    "path": "dino-expedition",
+    "heading": "The youngest expedition photographer",
+    "lead": "Edek follows tracks through the jungle with a camera. Sneak up quietly, take a photo and add the dinosaur to your atlas. There are 36 species and 108 badges to discover.",
+    "scene": "A tracker calls out the direction of the toes and a photographer chooses a view for the atlas. After the shot, ask the tracker to invent a caption that gives another explorer a useful clue.",
+    "activity": "Design a footprint for a new dinosaur. Swap papers and draw the creature that might have made the track.",
+    "question": "What could a footprint tell you before the dinosaur appeared?"
+  },
+  "turbo-wozek": {
+    "title": "Turbo Cart",
+    "path": "turbo-cart",
+    "heading": "The supermarket grand prix",
+    "lead": "A cart race between shop shelves. You gain speed on ramps, and the best way out of a bend is a drift, because the cart boosts when you let go. There are three tricks to master.",
+    "scene": "Give each driver a final item to collect in an imaginary shopping race. A commentator names the aisles as the cart slides past. Swap drivers and let the next shopper choose the finish line.",
+    "activity": "Draw a supermarket as a racetrack. Put the last item on the shopping list beside the finish.",
+    "question": "What would make a shopping cart a good racing vehicle?"
+  },
+  "turbo-deska": {
+    "title": "Turbo Board",
+    "path": "turbo-board",
+    "heading": "The rooftop surf forecast",
+    "lead": "Edek speeds on a board above the rooftops. Switch lanes, jump over barriers and collect drops. After 14 drops, turbo triples your points. Three hearts allow a few mistakes.",
+    "scene": "A spectator calls out each drop while the rider watches the barriers. As turbo approaches, predict the best lane for a scoring run. Trade jobs when a new ride begins.",
+    "activity": "Draw a wave and place fourteen drops on it. Trace two different lines that reach every drop.",
+    "question": "Which drop would you skip to get a clearer landing?"
+  },
+  "dziki-do-lasu": {
+    "title": "Back to the Woods!",
+    "path": "back-to-the-woods",
+    "heading": "A story from the smallest boar",
+    "lead": "A family of wild boars is lost in the city. Edek runs down the street, switches lanes, dodges cars and gathers the boars to lead them back to the woods. A whole family is worth 3 points, and you have three hearts.",
+    "scene": "Tell the trip home from the back of the family. One person speaks for the smallest boar and another gives directions from the front. Swap voices when the family reaches the trees.",
+    "activity": "Draw the forest path from a piglet’s height. Add something the parent can see over but the little one cannot.",
+    "question": "Which sound would tell the smallest boar that home was close?"
+  },
+  "farma-edka": {
+    "title": "Edek’s Farm",
+    "path": "edeks-farm",
+    "heading": "The fruit bowl goes to space",
+    "lead": "Swap two fruits to line up three of the same. Four in a row make a rocket, a square makes a bee, and a harvest streak sets off a cascade. Stars help you grow the village. The map has 20 levels.",
+    "scene": "Ask one artist to imagine a rocket built from fruit. A second artist looks for pieces that could also make a bee. Name every new design before collecting the final match.",
+    "activity": "Make a picture with paper fruit. Rearrange the same pieces into an entirely different animal.",
+    "question": "Which fruit made the best pair of wings?"
+  },
+  "gitara-edka": {
+    "title": "Edek’s Guitar",
+    "path": "edeks-guitar",
+    "heading": "The band needs a composer",
+    "lead": "Notes flow down four lanes. When the marks line up, tap the lane or press the key. A streak of hits earns bonuses, and in the studio you can combine guitar, bass and drums into your own track.",
+    "scene": "The guitarist plays while someone taps a steady pulse. Choose a signal to help the player return to the beat. After the song, hum a short phrase that everyone remembers.",
+    "activity": "Draw four strings and assign a sound to each one. Write a short tune with coloured dots.",
+    "question": "Which part would you play again as an encore?"
+  },
+  "mega-magnes": {
+    "title": "Mega Magnet",
+    "path": "mega-magnet",
+    "heading": "The city needs a magnetic vehicle",
+    "lead": "Edek has a giant magnet that pulls metal from the city streets. The ball of scrap grows until it is bigger than Edek. Four deliveries to the green zone are enough to build a rocket and fly into space.",
+    "scene": "A dispatcher describes a pickup and the driver explains how the metal ball will follow. Let the dispatcher call the final stop. Change jobs and give the machine a new name.",
+    "activity": "Design a vehicle with an enormous magnet. Draw three things it could collect around a city of robots.",
+    "question": "Where would you put a window to keep the load in sight?"
+  },
+  "misja-kosmos": {
+    "title": "Space Mission",
+    "path": "space-mission",
+    "heading": "Dispatches from a new planet",
+    "lead": "Edek builds a rocket from 23 parts in 12 colours and tests how high it flies. On the way he collects stars and visits nine worlds, from the Moon and Mars to distant galaxies, and talks about what he sees.",
+    "scene": "A mission planner chooses a destination while a builder selects the rocket parts. After launch the pilot gives a short report on the view. Switch jobs on the way to a different world.",
+    "activity": "Draw a mission patch and a window showing the crew’s first glimpse of a made-up planet.",
+    "question": "What would you say in the first message back to Earth?"
+  },
+  "kaucjomat": {
+    "title": "Recycling King",
+    "path": "recycling-king",
+    "heading": "The recycling route challenge",
+    "lead": "You have three minutes and a backpack. Run around the square, collect bottles and cans and return them to the deposit machine. Use the deposit to buy upgrades. Return 36 items in three minutes to win the crown.",
+    "scene": "One collector watches for bottles and another spots cans. Agree on a signal for the trip back. Let the route planner explain which detour seemed worth taking before the timer ran out.",
+    "activity": "Draw three kinds of containers. Create picture signs that help someone find the right return point for each.",
+    "question": "What would make the machine easier to find from across town?"
+  },
+  "kontra-ges": {
+    "title": "Edek vs Goose",
+    "path": "edek-vs-goose",
+    "heading": "The goose gets a chance to explain",
+    "lead": "A goose has snatched Edek’s hat and is running to the pond. Run through six puddles to splash it and jump fences at the yellow arrows. With two players you race to catch the goose first.",
+    "scene": "Take turns narrating the chase from the goose’s point of view. At every puddle add a new reason for the bird to keep running. After the last splash, give Edek a chance to tell the other side.",
+    "activity": "Draw a three-panel comic explaining why the goose began following Edek in the first place.",
+    "question": "What would persuade the goose to stop for a snack?"
+  },
+  "podloga-to-lawa": {
+    "title": "The Floor Is Lava",
+    "path": "the-floor-is-lava",
+    "heading": "The floor has turned into a map",
+    "lead": "Lava bubbles below the islands and slowly rises. Edek jumps from island to island, and a second jump in the air fires up his jetpack. A snowflake freezes the lava for 5 seconds.",
+    "scene": "Ask a navigator to name three islands that might lead to the window. The player chooses which gap deserves an extra boost. After a close landing, let the navigator take a turn.",
+    "activity": "Draw a room filled with lava. Move a paper robot across three islands using just one extra-long flight.",
+    "question": "Where would you put an island for a tired traveller?"
+  },
+  "odlotowy-garaz": {
+    "title": "Flying Garage",
+    "path": "flying-garage",
+    "heading": "The family flight workshop",
+    "lead": "Build your own vehicle in the workshop: wheels, engine, wings. Then speed up on the ramp, fire the turbo and see if it can fly across the bay. Finish by landing on your wheels.",
+    "scene": "One designer chooses the wings, another explains the wheels. Predict the landing spot before the launch. After the flight switch jobs and change only one part of the vehicle.",
+    "activity": "Fold two paper planes with different wings. Launch them from the same spot into a clear space and compare the distances.",
+    "question": "Which part would you redesign before a trip across the bay?"
+  },
+  "restauracja": {
+    "title": "Grandma’s Restaurant",
+    "path": "grandmas-restaurant",
+    "image": "/gry/restauracja/cover-en.webp",
+    "heading": "A secret ingredient at Grandma’s",
+    "lead": "Run Grandma’s restaurant in this family cooking simulator. Flip pancakes, bake waffles and serve cherry juice. Pick one of three difficulty levels and play solo or with up to four chefs.",
+    "scene": "A guest orders waffles while the next person chooses a second dish. The cook explains what they share. Serve the pair together, then let the guest become the chef and invent a name for the special.",
+    "activity": "Design a menu with two different dishes that share a secret ingredient. Let the family guess what it is.",
+    "question": "Which dish would you ask Grandma to teach you first?"
+  },
+  "sniezki": {
+    "title": "Snowballs",
+    "path": "snowballs",
+    "heading": "The town square snow report",
+    "lead": "Dodge snowballs and hit your rivals in the town square. Three 28-second rounds, solo or with up to 4 players.",
+    "scene": "One reporter watches the busiest corner of the square and calls the next flurry. A player tries to dodge before the report ends. Switch jobs as the snowballs get faster and invent a name for the storm.",
+    "activity": "Draw a winter town with three snow forts. Add windows that overlook the entire square.",
+    "question": "Which spot would make the best commentary booth?"
+  },
+  "ekipa-od-sniegu": {
+    "title": "Snow Crew",
+    "path": "snow-crew",
+    "heading": "The snow crew has a morning deadline",
+    "lead": "Drive the snowplow and clear 12 streets and 9 intersections, solo or with a crew of up to 5.",
+    "scene": "Choose a destination that needs a clear road first. Divide the streets between drivers and decide who takes the junction. Give a short radio report when the final patch disappears.",
+    "activity": "Draw a snowy town. Trace the routes of two ploughs in different colours so every crossing has a way out.",
+    "question": "Which street needed both drivers to work together?"
+  },
+  "truck": {
+    "title": "EDEK Truck",
+    "path": "edek-truck",
+    "heading": "A very long delivery",
+    "lead": "A truck simulator with Edek. 15 Polish maps, routes up to 168 km, random challenges, three difficulty levels and trailer docking.",
+    "scene": "A dispatcher invents a cargo and a reason it has to arrive today. The driver explains the weigh station and asks a spotter to watch the trailer near the ramp. Switch jobs after parking.",
+    "activity": "Make a cab and trailer from paper rectangles. Move them through a drawn yard and trace where the rear wheels go.",
+    "question": "Why does the trailer take a different path from the cab?"
+  },
+  "akwarium": {
+    "title": "Aquarium",
+    "path": "aquarium",
+    "heading": "An underwater garden tour",
+    "lead": "Underwater garden simulator. Grow plants, choose fish and dive into a coral reef with Edek.",
+    "scene": "Give a fish a name and explain its favourite hiding place to a visitor. Invite the visitor to pick a plant and see how the garden looks after the change. Trade roles for the return tour.",
+    "activity": "Build an aquarium from layers of paper. Draw the background, plants and fish separately and rearrange them.",
+    "question": "Where would your fish go for a quiet moment?"
+  },
+  "misie-u-lekarza": {
+    "title": "Teddy Clinic",
+    "path": "teddy-clinic",
+    "heading": "A waiting room for favourite toys",
+    "lead": "A plush toy clinic simulator. Listen to a heartbeat, patch a seam and hug a bear. Collect six thank-you drawings.",
+    "scene": "Choose a toy to introduce the next patient. One person welcomes the bear while another pays attention to its expression. Before opening the album, guess what the teddy might draw to say thank you.",
+    "activity": "Make an appointment card for a favourite soft toy. Add a picture badge for courage and a space for a stamp.",
+    "question": "What would help a nervous teddy feel welcome?"
+  },
+  "straz-pozarna": {
+    "title": "Fire Brigade",
+    "path": "fire-brigade",
+    "image": "/gry/straz-pozarna/cover-en.webp",
+    "heading": "A medal for the whole crew",
+    "lead": "A family fire brigade simulator. Drive Edek’s engine, put out fires and rescue pets. Earn 12 medals in four districts solo or in a crew of up to 5.",
+    "scene": "One teammate reads the challenge and another watches the rescue basket. When the pet arrives, let someone describe the reunion. At the end, give credit for one helpful action by each crew member.",
+    "activity": "Design a teamwork medal. Draw the moment a second pair of eyes helped the most on the back.",
+    "question": "Which part of the mission needed the clearest communication?"
+  },
+  "slodka-wyprawa": {
+    "title": "Sweet Expedition",
+    "path": "sweet-expedition",
+    "heading": "A weather forecast for the sweet trail",
+    "lead": "Fly with Edek across six lands. Match sweets, turn the wind and combine powers across 48 puzzles.",
+    "scene": "One player chooses a match while the other predicts where the next sweets will come from. Before turning the wind, each points to the square most likely to change. Mime a favourite power after the first land.",
+    "activity": "Draw four rows of coloured sweets. Cover one row and rotate the page. Point to where the remaining sweets would slide.",
+    "question": "When would you make a square instead of a line of three?"
+  }
+}
