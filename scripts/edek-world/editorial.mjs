@@ -1,3 +1,4 @@
+import { moviePL } from './watch.mjs'
 import { pl as extraGuides } from './family-guides.mjs'
 export const site = 'https://warchocki.pl'
 export const brand = 'Edward Warchocki'
@@ -53,5 +54,6 @@ export const guides = [
        'Do większego spotkania przyda się gra Ostatni na tratwie. Zmieści się w niej nawet 20 osób z gospodarzem włącznie. Przyjmijcie własną zasadę, że po wypadnięciu z tratwy można kibicować komuś, kto jeszcze na niej stoi. W rewanżu pierwszy wybór kibica ma najmłodszy gracz.']
     ]
   },
+  moviePL,
   ...extraGuides
 ]

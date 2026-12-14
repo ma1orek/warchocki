@@ -1,3 +1,4 @@
+import { movieEN } from './watch.mjs'
 import { en as extraGuides } from './family-guides.mjs'
 export { site, brand, theme, featured } from './editorial.mjs'
 export const heading = 'EDEK World'
@@ -49,5 +50,6 @@ export const guides = [
        'For a bigger reunion, try Last on the Raft. There is room for 20 people including the host. A family rule can give everyone who falls in a new job cheering for a player who is still on the raft. Let the youngest person pick a favourite first.']
     ]
   },
+  movieEN,
   ...extraGuides
 ]

@@ -146,3 +146,35 @@ html[lang=en] .guides:before{content:'Guides'}
  #tools{gap:9px;margin:17px 0 24px}
  #tools #share{min-width:50%}
 }
+
+
+.cinema{padding-block:36px 44px}
+.cinema h1{font-size:clamp(2rem,4vw,3.55rem);margin-bottom:26px}
+.cinema h2{margin-top:42px}
+.cinema .lead{max-width:65ch}
+.cinema-board{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(255px,1fr);gap:clamp(18px,3vw,42px);align-items:start}
+.cinema video{background:#211844;scroll-margin-top:12px}
+.currently,.film-list li{display:flex;gap:14px;align-items:center;justify-content:space-between}
+.currently{padding:18px 4px;line-height:1.28;min-height:88px}
+.currently small,.currently strong{display:block}
+.currently strong{font-size:clamp(1.05rem,2.2vw,1.52rem)}
+.currently a,.film-list li>a{white-space:nowrap;flex-shrink:0}
+.currently a{padding:13px 20px}
+.moments{display:grid;gap:3px;grid-template-columns:minmax(0,1fr);align-content:start}
+.moments a{display:flex;gap:16px;align-items:center;border-bottom:1px solid var(--rule);padding:11px 14px;min-height:48px;text-decoration:none}
+.moments time{font:600 .85rem/1.1 Consolas,monospace;color:var(--soft)}
+.moments [aria-current]{color:white;background:var(--pop);border-color:transparent;border-radius:12px}
+.moments [aria-current] time{color:white}
+.film-list{list-style:none;padding:0;max-width:900px;margin:0 0 30px}
+.film-list li{padding:1.15rem 0;border-top:1px solid var(--rule)}
+.film-list h3,.film-list li p{margin:0 0 .42em}
+.film-list li>a{color:var(--pop);font-weight:bold}
+.film-list small,.currently small{color:var(--soft)}
+.guides a[href*="/film-z-rozgrywki/"],.guides a[href*="/gameplay/"]{color:var(--pop)}
+@media(max-width:780px){
+ .cinema-board{grid-template-columns:minmax(0,1fr);gap:4px}
+ .moments{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+ .moments a{padding:8px;display:grid;gap:4px;font-size:.92rem;line-height:1.24}
+ .cinema .currently a{padding:11px 16px}
+ .cinema{padding-top:26px}
+}

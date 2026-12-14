@@ -2,6 +2,7 @@
 import { readFileSync, mkdirSync, writeFileSync, copyFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { join, dirname } from 'node:path'
+import { watch } from './watch.mjs'
 import * as polish from './editorial.mjs'
 import * as english from './editorial.en.mjs'
 
@@ -85,7 +86,7 @@ for (const ed of [polish,english]) {
   const guideLinks = s => guides.map((a,i)=>s===a.slug?'':`<a href="${link(a.slug)}">${h(a.menu||menu[i])}</a>`).join('')
   const source = `<a href="${kid}/gry/?lang=${lang}">${t('Katalog EDEK Kids','EDEK Kids games')}</a> <a href="${kid}/edek-world/${en?'en/':''}">${t('O EDEK World','About EDEK World')}</a>`
   const org = {'@type':'Organization', name:brand, url:site+'/'}
-  function page({slug='',title,desc,hero,html,md,extra={}}){
+  function page({slug='',title,desc,hero,html,md,extra={},poster}){
     const canonical = url(slug)
     const isArticle = Boolean(slug)
     const localSlug = en?enPaths.get(slug):slug
@@ -103,8 +104,8 @@ for (const ed of [polish,english]) {
   <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${h(title)} | ${brand}</title><meta name="description" content="${h(desc)}">
   <link rel="canonical" href="${canonical}">${alt(slug)}<link rel="alternate" type="text/markdown" href="${markdown}">
-  <meta property="og:url" content="${canonical}"><meta property="og:locale" content="${t('pl_PL','en_GB')}"><meta property="og:type" content="${isArticle?'article':'website'}"><meta property="og:title" content="${h(title)}"><meta property="og:site_name" content="${brand}"><meta property="og:description" content="${h(desc)}"><meta property="og:image" content="${kid+hero.image}"><meta name="twitter:card" content="summary_large_image">
-  <meta name="robots" content="index,follow,max-image-preview:large"><link rel="stylesheet" href="/edek-world/style.css?v=family3">
+  <meta property="og:url" content="${canonical}"><meta property="og:locale" content="${t('pl_PL','en_GB')}"><meta property="og:type" content="${isArticle?'article':'website'}"><meta property="og:title" content="${h(title)}"><meta property="og:site_name" content="${brand}"><meta property="og:description" content="${h(desc)}"><meta property="og:image" content="${poster?site+poster:kid+hero.image}"><meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index,follow,max-image-preview:large"><link rel="stylesheet" href="/edek-world/style.css?v=cinema1">
   <script type="application/ld+json">${json(info)}</script>${isArticle?'':'<script defer src="/edek-world/finder.js?v=family3"></script>'}</head>
   <body class="${ed.theme}"><a class="skip" href="#tresc">${t('Przejdź do treści','Skip to content')}</a>
   <header><nav class="wrap"><a class="brand" href="${t('/','/en')}">${brand}</a><a href="${link()}">EDEK World</a><a class="lookup" href="${link()}#gry">${t('Wybierz grę','Find a game')} ↓</a><a class="language" lang="${other}" hreflang="${other}" href="${route(other,slug)}">${t('English','Polski')}</a></nav></header>
@@ -170,6 +171,10 @@ for (const ed of [polish,english]) {
     }}})
   }
   for (const a of guides) {
+    if(a.movie){
+      page(watch({a,h,site,lang,url,link,play,pick,t,modeText,write,nav}))
+      continue
+    }
     const list=a.games.map(pick)
     const body=sections(a.body)
     const choose=t('Zobacz pasujące gry','Show matching games')
@@ -213,6 +218,13 @@ for (const ed of [polish,english]) {
   write(feedName,JSON.stringify({asOf:date,language:lang,source:kid+'/gry/?lang='+lang,games:gameData},null,2))
 
   if(!en) for(const file of ['style.css','finder.js']) copyFileSync(join(dir,file),join(dest,file))
+  if(!en){
+    mkdirSync(join(dest,'movies'),{recursive:true})
+    for(const code of ['pl','en']) for(const name of ['play-'+code+'.mp4','poster-'+code+'.jpg']){
+      copyFileSync(join(dir,'movies',name),join(dest,'movies',name))
+    }
+    copyFileSync(join(dir,'watch.js'),join(dest,'watch.js'))
+  }
   // Every listed page must live below the directory containing its sitemap.
   const entries = keys.map(slug =>
     `<url><loc>${url(slug)}</loc><lastmod>${date}</lastmod>${alt(slug,'xhtml:link')}</url>`)
