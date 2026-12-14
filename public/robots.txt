@@ -54,3 +54,4 @@ Allow: /
 
 Sitemap: https://warchocki.pl/sitemap.xml
 Sitemap: https://warchocki.pl/edek-world/sitemap.xml
+Sitemap: https://warchocki.pl/en/edek-world/sitemap.xml

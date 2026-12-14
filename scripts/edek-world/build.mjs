@@ -191,12 +191,12 @@ for (const ed of [polish,english]) {
   write(feedName,JSON.stringify({asOf:date,language:lang,source:kid+'/gry/?lang='+lang,games:gameData},null,2))
 
   if(!en) for(const file of ['style.css','finder.js']) copyFileSync(join(dir,file),join(dest,file))
-  console.log('EDEK World',brand,summary)
-}
-
-const entries = keys.flatMap(slug=>['pl','en'].map(lang=>
-  `<url><loc>${polish.site+route(lang,slug)}</loc><lastmod>2026-12-14</lastmod>${alt(slug,'xhtml:link')}</url>`))
-writeFileSync(join(dist,'edek-world/sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>
+  // Every listed page must live below the directory containing its sitemap.
+  const entries = keys.map(slug =>
+    `<url><loc>${url(slug)}</loc><lastmod>${date}</lastmod>${alt(slug,'xhtml:link')}</url>`)
+  write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entries.join('\n')}
-</urlset>\n`)
+</urlset>`)
+  console.log('EDEK World',brand,summary)
+}
