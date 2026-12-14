@@ -1,3 +1,4 @@
+import { en as extraGuides } from './family-guides.mjs'
 export { site, brand, theme, featured } from './editorial.mjs'
 export const heading = 'EDEK World'
 export const sub = 'What shall we play together?'
@@ -47,5 +48,6 @@ export const guides = [
       ['What should you send the family?', 'Start with a link to the game and an agreed time. One person creates a private room from the online menu. Share the code with invited players through a channel your family already uses. Pick funny nicknames that leave out surnames, birthdays and school names.',
        'For a bigger reunion, try Last on the Raft. There is room for 20 people including the host. A family rule can give everyone who falls in a new job cheering for a player who is still on the raft. Let the youngest person pick a favourite first.']
     ]
-  }
+  },
+  ...extraGuides
 ]

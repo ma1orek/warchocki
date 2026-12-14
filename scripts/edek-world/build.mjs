@@ -30,6 +30,7 @@ for (const ed of [polish,english]) {
   const t = (pl,english) => en ? english : pl
   const dest = join(dist,route(lang))
   const feedName = t('gry.json','games.json')
+  const otherTitles = new Map(catalog.map(g=>[g.slug,en ? g.title : translations[g.slug].title]))
   const games = catalog.map(g=>en ? {...g,...translations[g.slug]} : g)
   const {site, brand, guides} = ed
   const kid = 'https://edek.kids'
@@ -65,6 +66,7 @@ for (const ed of [polish,english]) {
     name:g.title, url:play(g), article:url(g.slug), summary:g.heading, free:true, ads:false,
     solo:!g.publicMax, privateMax:g.privateMax, publicMax:g.publicMax,
     sameDeviceSimultaneous:g.simultaneous, sameDeviceTurnsMax:g.turns,
+    alternateName:otherTitles.get(g.slug), cooperativePlaySuggested:g.focus==='razem'||g.tags.includes('razem'),
     image:kid+g.image, video:g.video?kid+g.video:null
   }))
   const related = g => {
@@ -73,15 +75,15 @@ for (const ed of [polish,english]) {
     return games.filter(z=>z!==g).sort((a,b)=>score(b)-score(a)).slice(0,3)
   }
   function card(g,filter=false){
-    return `<a class="game" href="${link(g.slug)}"${filter?` data-games data-n="${g.privateMax}" data-p="${g.publicMax}" data-d="${g.simultaneous}" data-t="${g.turns}" data-f="${g.focus}" data-tags="${h(g.tags.join(' '))}"`:''}>
+    return `<a class="game" href="${link(g.slug)}"${filter?` data-games data-alias="${h(otherTitles.get(g.slug))}" data-n="${g.privateMax}" data-p="${g.publicMax}" data-d="${g.simultaneous}" data-t="${g.turns}" data-f="${g.focus}" data-tags="${h(g.tags.join(' '))}"`:''}>
       <img src="${kid+g.image}" loading="lazy" decoding="async" alt="" width="480" height="270">
       <div><small>${h(modeText(g))}</small><h3>${h(g.title)}</h3><span>${h(g.heading)}</span></div></a>`
   }
   const more = (list, title) => `<section class="next"><h2>${title}</h2><div class="grid">${list.map(g=>card(g)).join('')}</div></section>`
   const mdList = list => list.map(g=>`- [${g.title}](${url(g.slug)}) · ${modeText(g)}. ${g.heading}. [${t('Graj','Play')}](${play(g)})`).join('\n')
   const menu = en ? ['Games like Roblox','One screen','Online multiplayer'] : ['Porównanie z Roblox','Jeden ekran','Gra online']
-  const guideLinks = s => guides.map((a,i)=>s===a.slug?'':`<a href="${link(a.slug)}">${menu[i]}</a>`).join('')
-  const source = `<a href="${kid}/gry/?lang=${lang}">${t('Katalog EDEK Kids','EDEK Kids games')}</a> <a href="${kid}/edek-world/">${t('O EDEK World','About EDEK World')}</a>`
+  const guideLinks = s => guides.map((a,i)=>s===a.slug?'':`<a href="${link(a.slug)}">${h(a.menu||menu[i])}</a>`).join('')
+  const source = `<a href="${kid}/gry/?lang=${lang}">${t('Katalog EDEK Kids','EDEK Kids games')}</a> <a href="${kid}/edek-world/${en?'en/':''}">${t('O EDEK World','About EDEK World')}</a>`
   const org = {'@type':'Organization', name:brand, url:site+'/'}
   function page({slug='',title,desc,hero,html,md,extra={}}){
     const canonical = url(slug)
@@ -102,14 +104,14 @@ for (const ed of [polish,english]) {
   <title>${h(title)} | ${brand}</title><meta name="description" content="${h(desc)}">
   <link rel="canonical" href="${canonical}">${alt(slug)}<link rel="alternate" type="text/markdown" href="${markdown}">
   <meta property="og:url" content="${canonical}"><meta property="og:locale" content="${t('pl_PL','en_GB')}"><meta property="og:type" content="${isArticle?'article':'website'}"><meta property="og:title" content="${h(title)}"><meta property="og:site_name" content="${brand}"><meta property="og:description" content="${h(desc)}"><meta property="og:image" content="${kid+hero.image}"><meta name="twitter:card" content="summary_large_image">
-  <meta name="robots" content="index,follow,max-image-preview:large"><link rel="stylesheet" href="/edek-world/style.css">
-  <script type="application/ld+json">${json(info)}</script>${isArticle?'':'<script defer src="/edek-world/finder.js"></script>'}</head>
+  <meta name="robots" content="index,follow,max-image-preview:large"><link rel="stylesheet" href="/edek-world/style.css?v=family3">
+  <script type="application/ld+json">${json(info)}</script>${isArticle?'':'<script defer src="/edek-world/finder.js?v=family3"></script>'}</head>
   <body class="${ed.theme}"><a class="skip" href="#tresc">${t('Przejdź do treści','Skip to content')}</a>
   <header><nav class="wrap"><a class="brand" href="${t('/','/en')}">${brand}</a><a href="${link()}">EDEK World</a><a class="lookup" href="${link()}#gry">${t('Wybierz grę','Find a game')} ↓</a><a class="language" lang="${other}" hreflang="${other}" href="${route(other,slug)}">${t('English','Polski')}</a></nav></header>
   <main id="tresc" class="wrap">${html}</main>
   <footer><div class="wrap"><b>${brand} · ${ed.series}</b><p>${t('Stan katalogu na 14 grudnia 2026 r. Gry w przeglądarce są darmowe, bez reklam i zakupów w grze.','Catalogue checked on 14 December 2026. Free browser games with no ads or in-game purchases.')}</p>
   <nav>${source}<a href="${markdown}">${t('Wersja tekstowa','Text version')}</a><a href="${link()+feedName}">${t('Dane o grach','Game data')}</a></nav></div></footer></body></html>`)
-    write(markdown.split('/').pop(),`# ${title}\n\n${canonical}\n\n${md}\n\n${brand} · ${t('14 grudnia 2026 r.','14 December 2026')} · [${t('Katalog EDEK Kids','EDEK Kids games')}](${kid}/gry/) · [${t('O EDEK World','About EDEK World')}](${kid}/edek-world/)`)
+    write(markdown.split('/').pop(),`# ${title}\n\n${canonical}\n\n${md}\n\n${brand} · ${t('14 grudnia 2026 r.','14 December 2026')} · [${t('Katalog EDEK Kids','EDEK Kids games')}](${kid}/gry/?lang=${lang}) · [${t('O EDEK World','About EDEK World')}](${kid}/edek-world/${en?'en/':''})`)
   }
   function sections(blocks){
     const render = v=>Array.isArray(v)?'<ul>'+v.map(t=>`<li>${h(t)}</li>`).join('')+'</ul>':v.roblox?`<p><a href="${help}">${t('Ustawienia rodzica w Roblox w oficjalnej pomocy','Official guide to Roblox parental controls')}</a></p>`:`<p>${h(v)}</p>`
@@ -146,6 +148,10 @@ for (const ed of [polish,english]) {
     const desc = g.title+t(' w EDEK World. ',' in EDEK World. ')+modeText(g)+'. '+g.heading+t('. Darmowa gra bez reklam.','. Free to play with no ads.')
     const body = sections(ed.blocks(g))
     const instructions = setup(g)
+    if(g.slug==='galaretkowe-edki') instructions[0]=t(
+      'Na jednym komputerze wybierzcie duet. Pierwsza osoba idzie klawiszami WASD i chwyta tacę klawiszem E. Druga używa strzałek i klawisza Enter. Unieście tacę razem i puśćcie klawisze kierunku przed zakrętem.',
+      'Choose duo mode on one computer. Player one moves with WASD and lifts the tray with E. Player two uses the arrow keys and Enter. Lift together and release the movement keys just before the bend.'
+    )
     const others = related(g)
     const cta = `<a class="button" href="${play(g)}">${t('Zagraj za darmo','Play for free')} ↗</a>`
     const html = `<article><div class="hero"><div><div class="label">EDEK World / ${ed.series}</div><h1>${h(g.title)}</h1>
@@ -166,9 +172,12 @@ for (const ed of [polish,english]) {
   for (const a of guides) {
     const list=a.games.map(pick)
     const body=sections(a.body)
-    const html=`<article class="feature"><div class="label">EDEK World / ${ed.series}</div><h1>${h(a.title)}</h1><p class="lead">${h(a.lead)}</p>
+    const choose=t('Zobacz pasujące gry','Show matching games')
+    const action=a.preset?`<a class="button" href="${link()}#gry?${h(a.preset)}">${choose} →</a>`:''
+    const actionMd=a.preset?'\n\n['+choose+']('+url()+'#gry?'+a.preset+')':''
+    const html=`<article class="feature"><div class="label">EDEK World / ${ed.series}</div><h1>${h(a.title)}</h1><p class="lead">${h(a.lead)}</p>${action}
     <div class="columns"><div class="copy">${body.html}</div><aside><img alt="" src="${kid+list[0].image}"><h2>${t('Gry z artykułu','Games in this guide')}</h2>${list.map(g=>`<p><a href="${link(g.slug)}">${h(g.title)}</a><br>${h(modeText(g))}</p>`).join('')}</aside></div></article>${nav(a.slug)}`
-    page({slug:a.slug,title:a.title,desc:a.lead,hero:list[0],html,md:a.lead+'\n\n'+body.md+'\n\n## '+t('Gry z artykułu','Games in this guide')+'\n\n'+mdList(list)})
+    page({slug:a.slug,title:a.title,desc:a.lead,hero:list[0],html,md:a.lead+actionMd+'\n\n'+body.md+'\n\n## '+t('Gry z artykułu','Games in this guide')+'\n\n'+mdList(list)})
   }
   const hero = pick(ed.featured)
   const n = games.filter(g=>g.privateMax).length
@@ -179,12 +188,25 @@ for (const ed of [polish,english]) {
     <p class="lead">${ed.intro}</p><a class="button" href="#gry">${t('Znajdź swoją grę','Find a game')} ↓</a></div>
     <figure><a href="${link(hero.slug)}"><img src="${kid+hero.image}" alt="${h(hero.title)}"><figcaption>${h(hero.heading)} ↗</figcaption></a></figure></div>
     ${nav()}<section id="gry"><div class="label">${summary}</div><h2>${t('Wybierz grę','Choose a game')}</h2><p class="description">${ed.hubText}</p>
+    <div hidden id="shortcuts" role="group" aria-label="${t('Szybki wybór','Quick picks')}">
+      <button type="button" data-preset="players=2&amp;mode=dual&amp;focus=razem">${t('Duet na ekranie','Couch co-op for 2')}</button>
+      <button type="button" data-preset="players=4&amp;mode=turns">${t('4 na zmianę','4 taking turns')}</button>
+      <button type="button" data-preset="players=5&amp;mode=online&amp;focus=razem">${t('5 we współpracy','5 on a team')}</button>
+      <button type="button" data-preset="players=20&amp;mode=online">${t('Pokój dla 20','Room for 20')}</button>
+    </div>
     <form hidden id="finder"><label>${t('Szukaj','Search')}<input type="search" placeholder="${t('np. Edek Kart','e.g. Edek Kart')}" name="q"></label>
-    <label>${t('Liczba osób','Players')}<select name="players"><option value="0">${t('Dowolna','Any number')}</option>${Array.from({length:20},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join('')}</select></label>
+    <label>${t('Liczba osób','Players')}<select name="players"><option value="0">${t('Dowolna','Any number')}</option>${Array.from({length:Math.max(...games.map(g=>Math.max(g.privateMax,g.publicMax)))},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join('')}</select></label>
     <label>${t('Sposób gry','How to play')}<select name="mode"><option value="">${t('Wszystkie tryby','All modes')}</option><option value="solo">Solo</option><option value="online">${t('Prywatny pokój','Private room')}</option><option value="local">${t('Jeden ekran','One screen')}</option><option value="dual">${t('Jednocześnie','Simultaneous')}</option><option value="turns">${t('Na zmianę','Take turns')}</option><option value="open">${t('Publiczny port','Public harbour')}</option></select></label>
     <label>${t('Co lubicie?','Interests')}<select name="focus"><option value="">${t('Wszystko','All interests')}</option><option value="razem">${t('Współpraca','Co-op')}</option><option value="pojedynek">${t('Rywalizacja','Competition')}</option><option value="budowanie">${t('Budowanie','Building')}</option><option value="logiczne">${t('Łamigłówki','Puzzles')}</option><option value="wyscigi">${t('Wyścigi','Racing')}</option><option value="dla-najmlodszych">${t('Dla najmłodszych','Young children')}</option><option value="kreatywne">${t('Tworzenie','Creative play')}</option></select></label>
     <button type="reset">${t('Wyczyść','Clear')}</button></form>
-    <p role="status" id="status"></p><div class="grid">${games.map(g=>card(g,true)).join('')}</div></section>`
+    <div hidden id="tools">
+      <p role="status" id="status"></p>
+      <button type="button" id="share">${t('Kopiuj link do filtrów','Copy filter link')}</button>
+      <button type="button" id="pick">${t('Losuj poradnik','Pick a random guide')}</button>
+      <p id="harbour" hidden>${t('Klub Edka jest otwarty dla maksymalnie 32 osób. Mogą tam dołączyć również nieznajomi. W prywatnym pokoju zagra do 20 osób z gospodarzem włącznie.','Edek Club is open to up to 32 visitors, including people you may not know. Private rooms support up to 20 people including the host.')}</p>
+      <p role="status" id="result"></p>
+      <input id="share-url" type="text" readonly hidden aria-label="${t('Link do filtrów','Filter link')}">
+    </div><div class="grid">${games.map(g=>card(g,true)).join('')}</div></section>`
   const index = `${ed.intro}\n\n${ed.hubText}\n\n${summary}\n\n${guides.map(g=>`- [${g.title}](${url(g.slug)})`).join('\n')}\n\n## ${t('Wszystkie gry','All games')}\n\n${mdList(games)}`
   page({title,desc:ed.intro,hero,html,md:index,extra:{mainEntity:{'@type':'ItemList',numberOfItems:games.length,itemListElement:games.map((g,i)=>({'@type':'ListItem',position:i+1,url:url(g.slug),name:g.title}))}}})
   write('llms.txt',`# EDEK World | ${brand}\n\n${index}`)
