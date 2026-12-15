@@ -27,7 +27,8 @@
       const value = params.get(field)
       el.value = Array.from(el.options).some(o=>o.value===value) ? value : el.options[0].value
     }
-    menu('q').value=''
+    const selected = games.find(g=>g.card.dataset.entry===params.get('entry'))
+    menu('q').value=selected?.card.querySelector('h3').textContent||''
   }
   function encoded() {
     const qs = new URLSearchParams()
@@ -70,7 +71,8 @@
     fallback.hidden=true
     result.textContent=''
     const code=encoded()
-    locale.href=alt+(code==='#gry'?'':code)
+    const match=q.trim() && visible===1 && games.find(g=>!g.card.hidden)
+    locale.href=match ? alt+code+(code==='#gry'?'?':'&')+'entry='+encodeURIComponent(match.card.dataset.entry) : alt+(code==='#gry'?'':code)
     for(const preset of presets) preset.setAttribute('aria-pressed',!q.trim() && '#gry?'+preset.dataset.preset===code?'true':'false')
   }
   function showResults() {

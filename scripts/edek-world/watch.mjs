@@ -47,17 +47,23 @@ export function watch({a,h,site,lang,url,link,play,pick,t,modeText,write,nav}){
           <div><small>${t('Gra na ekranie','On screen')}</small><strong id="current-game"></strong></div>
           <a class="button" id="start-game" href="${play(entries[0].game)}">${t('Zagraj','Play now')} ↗</a>
         </div>
+        <div class="film-controls" hidden>
+          <button type="button" id="one-scene">${t('Tylko ta scena','Just this scene')}</button>
+          <button type="button" id="all-scenes">${t('Cały film od początku','Watch all from the start')}</button>
+        </div>
       </div>
       <nav class="moments" aria-label="${t('Wybierz scenę','Choose a scene')}">
         ${entries.map(e=>`<a href="?t=${e.start}" data-sec="${e.start}" data-play="${play(e.game)}"><time datetime="PT${e.start}S">${e.time}</time> <b>${h(e.game.title)}</b></a>`).join('')}
       </nav>
     </div>
     <p class="lead">${h(a.lead)}</p>
+    <p>${t('Wybierz tytuł na liście, żeby zatrzymać film na końcu tej sceny. Przycisk gry pozostanie przy wybranym tytule.','Choose a title in the scene list to pause at the end of that clip. The play link will stay on your chosen game.')}</p>
+    <p><a href="${link('jak-wybrac-tryb-gry')}">${t('Który przycisk w menu włącza grę we dwoje?','Which menu option starts a two-player game?')}</a></p>
     <h2>${t('Znajdź grę z filmu','Find a game from the video')}</h2>
     <ol class="film-list">${entries.map(e=>`<li><div><h3><a href="${link(e.game.slug)}">${h(e.game.title)}</a></h3><p>${h(e.desc)}</p><small>${h(modeText(e.game))}</small></div><a href="${play(e.game)}">${t('Zagraj','Play')} ↗</a></li>`).join('')}</ol>
     <p>${t('Film pokazuje wersje przeglądarkowe. Na jednej klawiaturze sterowano dwiema postaciami w grach Wnosimy razem!, Wyspy Przyjaźni, EDEK Szczyt i Galaretkowe Edki. W pozostałych ujęciach na ekranie mogą być też postacie sterowane przez grę.','This footage comes from the browser games. Two characters share a keyboard in Carry Crew!, Friendship Islands, Edek Summit and Jelly Eds. Other clips may include computer-controlled characters.')}</p>
     <p>${t('Muzyka instrumentalna','Instrumental music')} · Tiny Travellers</p>
-  </article>${nav(a.slug)}<script defer src="/edek-world/watch.js"></script>`
+  </article>${nav(a.slug)}<script defer src="/edek-world/watch.js?v=2"></script>`
   const md=a.lead+'\n\n[MP4]('+site+src+')\n\n'+entries.map(e=>`## ${e.time}  ${e.game.title}\n\n${e.desc} ${modeText(e.game)}.\n\n[${t('Graj','Play')}](${play(e.game)}) · [${t('Poradnik','Guide')}](${url(e.game.slug)})`).join('\n\n')
   return {slug:a.slug,title:a.title,desc:a.lead,hero:pick(a.games[0]),html,md,extra:{'@type':'WebPage',image:site+poster,mainEntity:video},poster}
 }

@@ -3,6 +3,7 @@ import { readFileSync, mkdirSync, writeFileSync, copyFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { join, dirname } from 'node:path'
 import { watch } from './watch.mjs'
+import {activities, activityPages, copyMedia} from './activities.mjs'
 import * as polish from './editorial.mjs'
 import * as english from './editorial.en.mjs'
 
@@ -11,8 +12,8 @@ const dist = join(dir,'../../dist')
 const catalog = JSON.parse(readFileSync(join(dir,'catalog.json'),'utf8'))
 const translations = JSON.parse(readFileSync(join(dir,'catalog.en.json'),'utf8'))
 const gameKeys = catalog.map(g=>g.slug)
-const keys = ['',...gameKeys,...polish.guides.map(g=>g.slug)]
-const enPaths = new Map([['',''],...gameKeys.map(id=>[id,translations[id]?.path]),...english.guides.map(a=>[a.slug,a.path])])
+const keys = ['',...gameKeys,...polish.guides.map(g=>g.slug),...activities.map(g=>g.slug)]
+const enPaths = new Map([['',''],...gameKeys.map(id=>[id,translations[id]?.path]),...[...english.guides,...activities].map(a=>[a.slug,a.path])])
 if (enPaths.size!==keys.length || keys.some(k=>k && !/^[a-z0-9-]+$/.test(enPaths.get(k)||''))) throw Error('Missing translation')
 const route = (lang,slug='') => {
   const part = lang==='en' ? enPaths.get(slug) : slug
@@ -36,7 +37,9 @@ for (const ed of [polish,english]) {
   const {site, brand, guides} = ed
   const kid = 'https://edek.kids'
   const help = 'https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview'
-  const date = '2026-12-14'
+  const date = '2026-12-15'
+  const revised = slug => !slug || slug==='film-z-rozgrywki' || activities.some(a=>a.slug===slug)
+  const updated = slug => revised(slug)?date:'2026-12-14'
   const url = (s='') => site + route(lang,s)
   const link = (s='') => url(s).slice(site.length)
   const play = g => kid+'/gry/'+g.slug+'/?lang='+lang
@@ -76,7 +79,7 @@ for (const ed of [polish,english]) {
     return games.filter(z=>z!==g).sort((a,b)=>score(b)-score(a)).slice(0,3)
   }
   function card(g,filter=false){
-    return `<a class="game" href="${link(g.slug)}"${filter?` data-games data-alias="${h(otherTitles.get(g.slug))}" data-n="${g.privateMax}" data-p="${g.publicMax}" data-d="${g.simultaneous}" data-t="${g.turns}" data-f="${g.focus}" data-tags="${h(g.tags.join(' '))}"`:''}>
+    return `<a class="game" href="${link(g.slug)}"${filter?` data-games data-entry="${g.slug}" data-alias="${h(otherTitles.get(g.slug))}" data-n="${g.privateMax}" data-p="${g.publicMax}" data-d="${g.simultaneous}" data-t="${g.turns}" data-f="${g.focus}" data-tags="${h(g.tags.join(' '))}"`:''}>
       <img src="${kid+g.image}" loading="lazy" decoding="async" alt="" width="480" height="270">
       <div><small>${h(modeText(g))}</small><h3>${h(g.title)}</h3><span>${h(g.heading)}</span></div></a>`
   }
@@ -88,6 +91,7 @@ for (const ed of [polish,english]) {
   const org = {'@type':'Organization', name:brand, url:site+'/'}
   function page({slug='',title,desc,hero,html,md,extra={},poster}){
     const canonical = url(slug)
+    const asOf = revised(slug)?t('15 grudnia 2026 r.','15 December 2026'):t('14 grudnia 2026 r.','14 December 2026')
     const isArticle = Boolean(slug)
     const localSlug = en?enPaths.get(slug):slug
     const markdown = link()+(localSlug||'index')+'.md'
@@ -96,7 +100,7 @@ for (const ed of [polish,english]) {
       '@context':'https://schema.org','@graph':[
         {'@type': isArticle?'Article':'CollectionPage',headline:title,name:title,url:canonical,
          mainEntityOfPage:canonical,description:desc,inLanguage:lang,isAccessibleForFree:true,
-         dateModified:date,publisher:org,author:org,image:kid+hero.image,...extra},
+         dateModified:updated(slug),publisher:org,author:org,image:kid+hero.image,...extra},
         {'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}
       ]
     }
@@ -106,13 +110,13 @@ for (const ed of [polish,english]) {
   <link rel="canonical" href="${canonical}">${alt(slug)}<link rel="alternate" type="text/markdown" href="${markdown}">
   <meta property="og:url" content="${canonical}"><meta property="og:locale" content="${t('pl_PL','en_GB')}"><meta property="og:type" content="${isArticle?'article':'website'}"><meta property="og:title" content="${h(title)}"><meta property="og:site_name" content="${brand}"><meta property="og:description" content="${h(desc)}"><meta property="og:image" content="${poster?site+poster:kid+hero.image}"><meta name="twitter:card" content="summary_large_image">
   <meta name="robots" content="index,follow,max-image-preview:large"><link rel="stylesheet" href="/edek-world/style.css?v=cinema1">
-  <script type="application/ld+json">${json(info)}</script>${isArticle?'':'<script defer src="/edek-world/finder.js?v=family3"></script>'}</head>
+  ${revised(slug)?'<link rel="stylesheet" href="/edek-world/activities/style.css?v=1">':''}<script type="application/ld+json">${json(info)}</script>${isArticle?'':'<script defer src="/edek-world/finder.js?v=family4"></script>'}</head>
   <body class="${ed.theme}"><a class="skip" href="#tresc">${t('Przejdź do treści','Skip to content')}</a>
   <header><nav class="wrap"><a class="brand" href="${t('/','/en')}">${brand}</a><a href="${link()}">EDEK World</a><a class="lookup" href="${link()}#gry">${t('Wybierz grę','Find a game')} ↓</a><a class="language" lang="${other}" hreflang="${other}" href="${route(other,slug)}">${t('English','Polski')}</a></nav></header>
   <main id="tresc" class="wrap">${html}</main>
-  <footer><div class="wrap"><b>${brand} · ${ed.series}</b><p>${t('Stan katalogu na 14 grudnia 2026 r. Gry w przeglądarce są darmowe, bez reklam i zakupów w grze.','Catalogue checked on 14 December 2026. Free browser games with no ads or in-game purchases.')}</p>
+  <footer><div class="wrap"><b>${brand} · ${ed.series}</b><p>${t('Stan katalogu na '+asOf+' Gry w przeglądarce są darmowe, bez reklam i zakupów w grze.','Catalogue checked on '+asOf+'. Free browser games with no ads or in-game purchases.')}</p>
   <nav>${source}<a href="${markdown}">${t('Wersja tekstowa','Text version')}</a><a href="${link()+feedName}">${t('Dane o grach','Game data')}</a></nav></div></footer></body></html>`)
-    write(markdown.split('/').pop(),`# ${title}\n\n${canonical}\n\n${md}\n\n${brand} · ${t('14 grudnia 2026 r.','14 December 2026')} · [${t('Katalog EDEK Kids','EDEK Kids games')}](${kid}/gry/?lang=${lang}) · [${t('O EDEK World','About EDEK World')}](${kid}/edek-world/${en?'en/':''})`)
+    write(markdown.split('/').pop(),`# ${title}\n\n${canonical}\n\n${md}\n\n${brand} · ${asOf} · [${t('Katalog EDEK Kids','EDEK Kids games')}](${kid}/gry/?lang=${lang}) · [${t('O EDEK World','About EDEK World')}](${kid}/edek-world/${en?'en/':''})`)
   }
   function sections(blocks){
     const render = v=>Array.isArray(v)?'<ul>'+v.map(t=>`<li>${h(t)}</li>`).join('')+'</ul>':v.roblox?`<p><a href="${help}">${t('Ustawienia rodzica w Roblox w oficjalnej pomocy','Official guide to Roblox parental controls')}</a></p>`:`<p>${h(v)}</p>`
@@ -184,6 +188,7 @@ for (const ed of [polish,english]) {
     <div class="columns"><div class="copy">${body.html}</div><aside><img alt="" src="${kid+list[0].image}"><h2>${t('Gry z artykułu','Games in this guide')}</h2>${list.map(g=>`<p><a href="${link(g.slug)}">${h(g.title)}</a><br>${h(modeText(g))}</p>`).join('')}</aside></div></article>${nav(a.slug)}`
     page({slug:a.slug,title:a.title,desc:a.lead,hero:list[0],html,md:a.lead+actionMd+'\n\n'+body.md+'\n\n## '+t('Gry z artykułu','Games in this guide')+'\n\n'+mdList(list)})
   }
+  const family=activityPages({lang,t,site,link,url,play,nav,h,json,games,pick,modeText,page})
   const hero = pick(ed.featured)
   const n = games.filter(g=>g.privateMax).length
   const localCount = games.filter(g=>g.simultaneous||g.turns).length
@@ -192,7 +197,7 @@ for (const ed of [polish,english]) {
   const html = `<div class="hero hub"><div><div class="label">${ed.series}</div><h1>${ed.heading}</h1><h2>${ed.sub}</h2>
     <p class="lead">${ed.intro}</p><a class="button" href="#gry">${t('Znajdź swoją grę','Find a game')} ↓</a></div>
     <figure><a href="${link(hero.slug)}"><img src="${kid+hero.image}" alt="${h(hero.title)}"><figcaption>${h(hero.heading)} ↗</figcaption></a></figure></div>
-    ${nav()}<section id="gry"><div class="label">${summary}</div><h2>${t('Wybierz grę','Choose a game')}</h2><p class="description">${ed.hubText}</p>
+    ${family.hub}${nav()}<section id="gry"><div class="label">${summary}</div><h2>${t('Wybierz grę','Choose a game')}</h2><p class="description">${ed.hubText}</p>
     <div hidden id="shortcuts" role="group" aria-label="${t('Szybki wybór','Quick picks')}">
       <button type="button" data-preset="players=2&amp;mode=dual&amp;focus=razem">${t('Duet na ekranie','Couch co-op for 2')}</button>
       <button type="button" data-preset="players=4&amp;mode=turns">${t('4 na zmianę','4 taking turns')}</button>
@@ -212,11 +217,12 @@ for (const ed of [polish,english]) {
       <p role="status" id="result"></p>
       <input id="share-url" type="text" readonly hidden aria-label="${t('Link do filtrów','Filter link')}">
     </div><div class="grid">${games.map(g=>card(g,true)).join('')}</div></section>`
-  const index = `${ed.intro}\n\n${ed.hubText}\n\n${summary}\n\n${guides.map(g=>`- [${g.title}](${url(g.slug)})`).join('\n')}\n\n## ${t('Wszystkie gry','All games')}\n\n${mdList(games)}`
+  const index = `${ed.intro}\n\n${ed.hubText}\n\n${summary}\n\n${family.md}\n\n${guides.map(g=>`- [${g.title}](${url(g.slug)})`).join('\n')}\n\n## ${t('Wszystkie gry','All games')}\n\n${mdList(games)}`
   page({title,desc:ed.intro,hero,html,md:index,extra:{mainEntity:{'@type':'ItemList',numberOfItems:games.length,itemListElement:games.map((g,i)=>({'@type':'ListItem',position:i+1,url:url(g.slug),name:g.title}))}}})
   write('llms.txt',`# EDEK World | ${brand}\n\n${index}`)
   write(feedName,JSON.stringify({asOf:date,language:lang,source:kid+'/gry/?lang='+lang,games:gameData},null,2))
 
+  if(!en) copyMedia(dest)
   if(!en) for(const file of ['style.css','finder.js']) copyFileSync(join(dir,file),join(dest,file))
   if(!en){
     mkdirSync(join(dest,'movies'),{recursive:true})
@@ -227,7 +233,7 @@ for (const ed of [polish,english]) {
   }
   // Every listed page must live below the directory containing its sitemap.
   const entries = keys.map(slug =>
-    `<url><loc>${url(slug)}</loc><lastmod>${date}</lastmod>${alt(slug,'xhtml:link')}</url>`)
+    `<url><loc>${url(slug)}</loc><lastmod>${updated(slug)}</lastmod>${alt(slug,'xhtml:link')}</url>`)
   write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entries.join('\n')}

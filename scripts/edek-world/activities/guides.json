@@ -1,0 +1,93 @@
+[
+  {
+    "id": "plan",
+    "site": "https://merarobotics.com",
+    "slug": "plan-gry-dla-grupy",
+    "path": "group-game-planner",
+    "pl": "Plan dla grupy",
+    "en": "Group planner",
+    "games": [
+      "wielki-plac-budowy",
+      "krol-kanapy",
+      "ostatni-na-tratwie",
+      "galaretkowe-edki",
+      "mistrz-wiezy",
+      "minigolf"
+    ],
+    "hero": "wielki-plac-budowy",
+    "local": false
+  },
+  {
+    "id": "keys",
+    "site": "https://merarobotics.com",
+    "slug": "test-klawiatury-dla-dwojga",
+    "path": "two-player-keyboard-test",
+    "pl": "Test klawiatury",
+    "en": "Keyboard test",
+    "games": [
+      "galaretkowe-edki",
+      "wyspy-przyjazni",
+      "kanapa",
+      "edek-szczyt"
+    ],
+    "hero": "galaretkowe-edki",
+    "local": false
+  },
+  {
+    "id": "trio",
+    "site": "https://warchocki.pl",
+    "slug": "gry-dla-trzech-osob",
+    "path": "games-for-three-players",
+    "pl": "Gry dla trzech osób",
+    "en": "Games for three",
+    "games": [
+      "wielka-ucieczka",
+      "mistrz-wiezy",
+      "minigolf"
+    ],
+    "hero": "wielka-ucieczka",
+    "local": true
+  },
+  {
+    "id": "phone",
+    "site": "https://merarobotics.com",
+    "slug": "cztery-osoby-jeden-telefon",
+    "path": "four-players-one-phone",
+    "pl": "Czworo z telefonem",
+    "en": "Four on one phone",
+    "games": [
+      "minigolf",
+      "mistrz-wiezy"
+    ],
+    "hero": "minigolf",
+    "local": false
+  },
+  {
+    "id": "menu",
+    "site": "https://warchocki.pl",
+    "slug": "jak-wybrac-tryb-gry",
+    "path": "how-to-choose-a-game-mode",
+    "pl": "Menu PL i EN",
+    "en": "Bilingual menus",
+    "games": [
+      "wyspy-przyjazni",
+      "galaretkowe-edki",
+      "edek-kart"
+    ],
+    "hero": "wyspy-przyjazni",
+    "local": true
+  },
+  {
+    "id": "film",
+    "site": "https://warchocki.pl",
+    "slug": "film-z-rozgrywki",
+    "path": "gameplay",
+    "pl": "Film z ośmiu gier",
+    "en": "Watch eight games",
+    "games": [
+      "wielka-ucieczka"
+    ],
+    "hero": "wielka-ucieczka",
+    "local": false
+  }
+]

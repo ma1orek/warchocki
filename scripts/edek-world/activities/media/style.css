@@ -1,0 +1,75 @@
+.family-start{padding:1.55rem 0;border-bottom:1px solid var(--rule)}
+.family-start h2{font-size:clamp(1.42rem,2.4vw,2rem);margin-bottom:1rem}
+.tasks{display:flex;gap:.56rem;align-items:stretch}
+.tasks a,.film-controls button{padding:.68rem 1rem;border-radius:var(--radius);background:var(--sheet);color:var(--ink);border:1px solid var(--rule);line-height:1.33;display:flex;align-items:center;text-decoration:none}
+.tasks a:hover,.film-controls button:hover{border-color:var(--pop);color:var(--pop)}
+.family-start summary{cursor:pointer;font-weight:700;color:var(--pop);padding:.9rem 0 .1rem}
+.family-start dl{max-width:76ch}
+.family-start dt{font-weight:bold;margin:1.15rem 0 .2rem}
+.family-start dd{margin:0;color:var(--soft)}
+.activity{padding:clamp(2rem,4vw,4rem) 0}
+.activity h1{max-width:24ch;font-size:clamp(2rem,4.2vw,3.8rem);overflow-wrap:anywhere}
+.activity .lead{max-width:72ch;line-height:1.5;color:var(--soft)}
+.activity .columns{align-items:start;padding:2rem 0 0}
+.story{min-width:0}
+.story h2{margin-top:2rem;font-size:clamp(1.4rem,2.35vw,1.9rem)}
+.story h2:first-child{margin-top:0}
+.story a,.activity aside a,.activity .lead a{font-weight:700;color:var(--pop)}
+.story li{margin:.5rem 0}
+.story figure{margin:1.6rem 0}
+.story figure img{aspect-ratio:auto}
+.story strong,.story b{color:var(--ink)}
+.game-table{overflow:auto;max-width:100%;margin-bottom:24px}
+.game-table table{font-size:.94rem;text-align:left;border-collapse:collapse}
+.game-table :is(td,th){border-bottom:1px solid var(--rule);padding:10px;vertical-align:top}
+.game-table th{background:var(--sheet)}
+#planner,.lab{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(18px,4vw,52px);background:var(--sheet);border:1px solid var(--rule);border-radius:var(--radius);padding:clamp(1rem,3vw,2.3rem)}
+.activity label,.activity select{display:block;width:100%;margin:8px 0}
+.activity select{background:var(--paper)}
+.activity button{height:auto;min-height:44px}
+.activity .tools p,.activity .lab figure p,.setup p,.plan p,.plan li{font-size:.96rem}
+.activity .tools p,.activity .lab figure p,.setup p{margin:16px 0}
+.activity .lab figcaption a{color:var(--pop);font-size:1.08rem;font-weight:bold}
+#pad{background:var(--paper);text-align:center;border:2px dashed var(--rule);border-radius:16px;cursor:pointer;padding:14px 5px}
+#pad:focus{border-style:solid;border-color:var(--pop)}
+#pad.pass{background:#154c44;border:2px solid #7afac1}
+.pairs{display:flex;justify-content:space-evenly;gap:8px;margin:.45rem 0 1rem}
+.pairs span{font-size:.84rem;display:block;font-weight:700;padding-bottom:5px}
+.pairs kbd{font:bold 1.15rem/1 "Segoe UI",sans-serif;border-radius:9px;min-width:2.1rem;display:inline-block;padding:.55rem .4rem;margin:.11rem;color:#1c1742;background:#a0e9fd;box-shadow:0 5px #458cbd}
+#right kbd{background:#ffd878;box-shadow:0 5px #be8141}
+.pairs kbd.held,#right kbd.held{box-shadow:0 1px #49b788;transform:translateY(4px);background:#87ffba}
+kbd.held:before{content:'✓';font-size:.62em;position:absolute;top:-.28rem;right:.04rem;background:#165636;color:#fff;border-radius:10px;padding:.13rem}
+#again{margin-top:16px}
+#planner h2{font-size:clamp(1.35rem,3vw,2.05rem);margin-bottom:.7em}
+#planner .edition{color:var(--pop);font-weight:bold;margin-bottom:.3rem}
+#schedule{padding:0;margin:1rem 0;list-style:none}
+#schedule li{padding:.6rem 0;border-block-start:1px solid var(--rule);display:flex;gap:4px 12px;flex-wrap:wrap}
+#schedule li strong{color:var(--ink)}
+#schedule li b{margin-left:auto;color:var(--pop)}
+.go,.film-controls{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;font-weight:bold}
+.go a:first-child{color:var(--pop)}
+.film-controls{gap:10px}
+.film-controls button{min-height:44px;height:auto;box-shadow:none}
+.cinema .currently{flex-wrap:wrap}
+.cinema .currently strong{overflow-wrap:anywhere}
+@media(max-width:850px){
+  #planner,.lab{grid-template-columns:100%}
+  .activity .columns{grid-template-columns:100%}
+  .activity aside{position:static}
+}
+@media(max-width:600px){
+  .tasks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .tasks a,.film-controls button{font-size:.9rem;padding:.65rem;min-height:44px}
+  .activity .columns{gap:1.6rem}
+}
+@media print{
+  body{--ink:black;--soft:#222;--sheet:#fff;--paper:#fff;--pop:black;--rule:#bbb;background:white;color:black;font-size:10pt}
+  header,footer,.tasks,.guides,.go,.lab,.skip,.film-controls{display:none!important}
+  .activity:has(#planner:not([hidden])) :is(.setup,.columns,.lead){display:none}
+  .activity:has(#planner:not([hidden])) h1{font-size:17pt}
+  #planner{display:block;border:none;padding:0}
+  #planner p,#planner li{font-size:10pt;margin:.35rem 0}
+  #schedule li{padding:3px 0;break-inside:avoid}
+  .activity .columns{display:block}
+  .activity figure{break-inside:avoid}
+}
