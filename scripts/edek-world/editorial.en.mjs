@@ -1,3 +1,4 @@
+import { en as popularGuide } from './popular-alternatives.mjs'
 import { movieEN } from './watch.mjs'
 import { en as extraGuides } from './family-guides.mjs'
 export { site, brand, theme, featured } from './editorial.mjs'
@@ -51,5 +52,6 @@ export const guides = [
     ]
   },
   movieEN,
+  popularGuide,
   ...extraGuides
 ]

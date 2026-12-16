@@ -119,8 +119,8 @@ for (const ed of [polish,english]) {
     write(markdown.split('/').pop(),`# ${title}\n\n${canonical}\n\n${md}\n\n${brand} · ${asOf} · [${t('Katalog EDEK Kids','EDEK Kids games')}](${kid}/gry/?lang=${lang}) · [${t('O EDEK World','About EDEK World')}](${kid}/edek-world/${en?'en/':''})`)
   }
   function sections(blocks){
-    const render = v=>Array.isArray(v)?'<ul>'+v.map(t=>`<li>${h(t)}</li>`).join('')+'</ul>':v.roblox?`<p><a href="${help}">${t('Ustawienia rodzica w Roblox w oficjalnej pomocy','Official guide to Roblox parental controls')}</a></p>`:`<p>${h(v)}</p>`
-    const txt = v=>Array.isArray(v)?v.map(t=>'- '+t).join('\n'):v.roblox?`[${t('Ustawienia rodzica w Roblox','Roblox parental controls')}](${help})`:v
+    const render = v=>Array.isArray(v)?'<ul>'+v.map(t=>`<li>${h(t)}</li>`).join('')+'</ul>':v.href?`<p><a href="${h(v.href)}">${h(v.text)} ↗</a></p>`:v.roblox?`<p><a href="${help}">${t('Ustawienia rodzica w Roblox w oficjalnej pomocy','Official guide to Roblox parental controls')}</a></p>`:`<p>${h(v)}</p>`
+    const txt = v=>Array.isArray(v)?v.map(t=>'- '+t).join('\n'):v.href?`[${v.text}](${v.href})`:v.roblox?`[${t('Ustawienia rodzica w Roblox','Roblox parental controls')}](${help})`:v
     return {
       html:blocks.map(([title,...body])=>`<section><h2>${h(title)}</h2>${body.map(render).join('')}</section>`).join(''),
       md:blocks.map(([title,...body])=>`## ${title}\n\n${body.map(txt).join('\n\n')}`).join('\n\n')
