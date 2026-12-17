@@ -6,6 +6,7 @@ import { watch } from './watch.mjs'
 import {activities, activityPages, copyMedia} from './activities.mjs'
 import * as polish from './editorial.mjs'
 import * as english from './editorial.en.mjs'
+import { app as appLink, appInfo } from './popular-alternatives.mjs'
 
 const dir = dirname(fileURLToPath(import.meta.url))
 const dist = join(dir,'../../dist')
@@ -39,7 +40,8 @@ for (const ed of [polish,english]) {
   const help = 'https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview'
   const date = '2026-12-15'
   const revised = slug => !slug || slug==='film-z-rozgrywki' || activities.some(a=>a.slug===slug)
-  const updated = slug => revised(slug)?date:'2026-12-14'
+  const fresh = new Map(guides.filter(a=>a.updated).map(a=>[a.slug,a.updated]))
+  const updated = slug => fresh.get(slug)||(revised(slug)?date:'2026-12-14')
   const url = (s='') => site + route(lang,s)
   const link = (s='') => url(s).slice(site.length)
   const play = g => kid+'/gry/'+g.slug+'/?lang='+lang
@@ -114,9 +116,9 @@ for (const ed of [polish,english]) {
   <body class="${ed.theme}"><a class="skip" href="#tresc">${t('Przejdź do treści','Skip to content')}</a>
   <header><nav class="wrap"><a class="brand" href="${t('/','/en')}">${brand}</a><a href="${link()}">EDEK World</a><a class="lookup" href="${link()}#gry">${t('Wybierz grę','Find a game')} ↓</a><a class="language" lang="${other}" hreflang="${other}" href="${route(other,slug)}">${t('English','Polski')}</a></nav></header>
   <main id="tresc" class="wrap">${html}</main>
-  <footer><div class="wrap"><b>${brand} · ${ed.series}</b><p>${t('Stan katalogu na '+asOf+' Gry w przeglądarce są darmowe, bez reklam i zakupów w grze.','Catalogue checked on '+asOf+'. Free browser games with no ads or in-game purchases.')}</p>
-  <nav>${source}<a href="${markdown}">${t('Wersja tekstowa','Text version')}</a><a href="${link()+feedName}">${t('Dane o grach','Game data')}</a></nav></div></footer></body></html>`)
-    write(markdown.split('/').pop(),`# ${title}\n\n${canonical}\n\n${md}\n\n${brand} · ${asOf} · [${t('Katalog EDEK Kids','EDEK Kids games')}](${kid}/gry/?lang=${lang}) · [${t('O EDEK World','About EDEK World')}](${kid}/edek-world/${en?'en/':''})`)
+  <footer><div class="wrap"><b>${brand} · ${ed.series}</b><p>${t('Stan katalogu na '+asOf+' Gry w przeglądarce są darmowe, bez reklam i zakupów w grze.','Catalogue checked on '+asOf+'. Free browser games with no ads or in-game purchases.')} ${t('Gry z Edkiem są też w darmowej aplikacji EDEK World na iPhone\'a i Androida. Aplikacja nie ma reklam i działa bez internetu.','Games with Edek are also in the free EDEK World app for iPhone and Android. The app has no ads and works offline.')}</p>
+  <nav>${source}<a href="${appLink}">${t('Aplikacja EDEK World','EDEK World app')}</a><a href="${markdown}">${t('Wersja tekstowa','Text version')}</a><a href="${link()+feedName}">${t('Dane o grach','Game data')}</a></nav></div></footer></body></html>`)
+    write(markdown.split('/').pop(),`# ${title}\n\n${canonical}\n\n${md}\n\n${brand} · ${asOf} · [${t('Katalog EDEK Kids','EDEK Kids games')}](${kid}/gry/?lang=${lang}) · [${t('O EDEK World','About EDEK World')}](${kid}/edek-world/${en?'en/':''}) · [${t('Aplikacja EDEK World na iPhone\'a i Androida','EDEK World app for iPhone and Android')}](${appLink})`)
   }
   function sections(blocks){
     const render = v=>Array.isArray(v)?'<ul>'+v.map(t=>`<li>${h(t)}</li>`).join('')+'</ul>':v.href?`<p><a href="${h(v.href)}">${h(v.text)} ↗</a></p>`:v.roblox?`<p><a href="${help}">${t('Ustawienia rodzica w Roblox w oficjalnej pomocy','Official guide to Roblox parental controls')}</a></p>`:`<p>${h(v)}</p>`
@@ -182,11 +184,11 @@ for (const ed of [polish,english]) {
     const list=a.games.map(pick)
     const body=sections(a.body)
     const choose=t('Zobacz pasujące gry','Show matching games')
-    const action=a.preset?`<a class="button" href="${link()}#gry?${h(a.preset)}">${choose} →</a>`:''
-    const actionMd=a.preset?'\n\n['+choose+']('+url()+'#gry?'+a.preset+')':''
+    const action=a.cta?`<a class="button" href="${h(a.cta.href)}">${h(a.cta.text)} ↗</a>`:a.preset?`<a class="button" href="${link()}#gry?${h(a.preset)}">${choose} →</a>`:''
+    const actionMd=a.cta?'\n\n['+a.cta.text+']('+a.cta.href+')':a.preset?'\n\n['+choose+']('+url()+'#gry?'+a.preset+')':''
     const html=`<article class="feature"><div class="label">EDEK World / ${ed.series}</div><h1>${h(a.title)}</h1><p class="lead">${h(a.lead)}</p>${action}
     <div class="columns"><div class="copy">${body.html}</div><aside><img alt="" src="${kid+list[0].image}"><h2>${t('Gry z artykułu','Games in this guide')}</h2>${list.map(g=>`<p><a href="${link(g.slug)}">${h(g.title)}</a><br>${h(modeText(g))}</p>`).join('')}</aside></div></article>${nav(a.slug)}`
-    page({slug:a.slug,title:a.title,desc:a.lead,hero:list[0],html,md:a.lead+actionMd+'\n\n'+body.md+'\n\n## '+t('Gry z artykułu','Games in this guide')+'\n\n'+mdList(list)})
+    page({slug:a.slug,title:a.title,desc:a.lead,hero:list[0],html,md:a.lead+actionMd+'\n\n'+body.md+'\n\n## '+t('Gry z artykułu','Games in this guide')+'\n\n'+mdList(list),extra:a.app?{about:appInfo}:{}})
   }
   const family=activityPages({lang,t,site,link,url,play,nav,h,json,games,pick,modeText,page})
   const hero = pick(ed.featured)

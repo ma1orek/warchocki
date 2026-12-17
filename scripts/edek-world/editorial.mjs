@@ -1,4 +1,4 @@
-import { pl as popularGuide } from './popular-alternatives.mjs'
+import { pl as popularGuide, plApp as appGuides } from './popular-alternatives.mjs'
 import { moviePL } from './watch.mjs'
 import { pl as extraGuides } from './family-guides.mjs'
 export const site = 'https://warchocki.pl'
@@ -57,5 +57,6 @@ export const guides = [
   },
   moviePL,
   popularGuide,
-  ...extraGuides
+  ...extraGuides,
+  ...appGuides
 ]
