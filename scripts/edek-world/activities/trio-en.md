@@ -44,4 +44,4 @@ Take turns on one screen to include everyone in the same round. The Great Escape
 
 [Find games for three taking turns](https://warchocki.pl/en/edek-world/#gry?players=3&mode=turns) · [Find private rooms with space for three](https://merarobotics.com/en/edek-world/#gry?players=3&mode=online)
 
-As of 15 December 2026, {rooms3} games in the catalogue have private rooms with space for at least three players. Two of those games also let three people take turns on one screen. Room size tells you how many people can join. Depending on the game, you may work together or compete for separate scores.
+Many games in the catalogue have private rooms with space for at least three players. Some also let three people take turns on one screen. Room size tells you how many people can join. Depending on the game, you may work together or compete for separate scores.

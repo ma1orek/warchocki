@@ -20,21 +20,18 @@ export function activityPages({lang,t,site,link,url,play,nav,h,json,games,pick,m
   const links=(id='')=>library.filter(g=>g.id!==id).map(g=>'<a href="'+jump(g)+'">'+h(label(g))+'</a>').join('')
   const toolnav=id=>'<nav class="tasks" aria-label="'+t('Rodzinne granie','Family play')+'">'+links(id)+'</nav>'
   const seats=n=>games.filter(g=>g.privateMax>=n)
-  const duo=games.filter(g=>g.simultaneous).length
-  const turns=games.filter(g=>g.turns).length
-  const solo=games.filter(g=>!g.publicMax).length
   const max=Math.max(...games.map(g=>g.privateMax))
-  const count=games.length
+  // No game counts in the answers: games keep arriving (decision of 17 December 2026). Player counts stay.
   const qs=[
-    [t('Ile jest darmowych gier bez reklam?','How many games are free without ads?'),
-     t('W EDEK World jest '+count+' darmowych gier przeglądarkowych bez reklam. W '+solo+' można zagrać solo. W '+seats(2).length+' można utworzyć prywatny pokój. Gospodarz też zajmuje miejsce.',
-       'EDEK World has '+count+' free browser games with no ads. You can play '+solo+' solo and create a private room in '+seats(2).length+'. The host takes one seat.')],
+    [t('Czy gry są darmowe i bez reklam?','Are the games free and ad-free?'),
+     t('Tak. W EDEK World jest mnóstwo darmowych gier przeglądarkowych bez reklam i zakupów, a ciągle dochodzą nowe. W większość zagracie solo, a w wielu można utworzyć prywatny pokój. Gospodarz też zajmuje miejsce.',
+       'Yes. EDEK World has lots of free browser games with no ads or purchases, and new ones keep arriving. Most can be played solo, and many let you create a private room. The host takes one seat.')],
     [t('Czy dwoje dzieci zagra na jednym komputerze?','Can two children play on one computer?'),
-     t('Tak. W '+duo+' grach obie osoby sterują jednocześnie. W '+turns+' kolejnych przekazują sobie sterowanie. W Galaretkowych Edkach wspólnie niesiecie tacę, a w EDEK Kart ścigacie się ze sobą.',
-       'Yes. Two people can play at once in '+duo+' games and take turns in '+turns+' more. In Jelly Eds you carry a tray together. In EDEK Kart you race against each other.')],
+     t('Tak. W wielu grach obie osoby sterują jednocześnie, a w kilku innych przekazują sobie sterowanie. W Galaretkowych Edkach wspólnie niesiecie tacę, a w EDEK Kart ścigacie się ze sobą.',
+       'Yes. Two people can play at once in many games and take turns in several others. In Jelly Eds you carry a tray together. In EDEK Kart you race against each other.')],
     [t('Co wybrać dla trzech lub pięciu osób?','Which games can three or five people play?'),
-     t('Trójka zmieści się w prywatnym pokoju w '+seats(3).length+' grach, a piątka w '+seats(5).length+'. W Wielkiej ucieczce każdy potrzebuje własnego urządzenia. Jeśli macie tylko jeden telefon dla trójki, spróbujcie na zmianę zbudować wieżę w Mistrzu Wieży.',
-       'Private rooms can fit three players in '+seats(3).length+' games and five in '+seats(5).length+'. In The Great Escape each player needs a device. For three people with one phone, take turns building a tower in Tower Master.')],
+     t('Prywatny pokój dla trzech albo pięciu osób ma wiele gier. W Wielkiej ucieczce każdy potrzebuje własnego urządzenia. Jeśli macie tylko jeden telefon dla trójki, spróbujcie na zmianę zbudować wieżę w Mistrzu Wieży.',
+       'Many games have private rooms for three or five players. In The Great Escape each player needs a device. For three people with one phone, take turns building a tower in Tower Master.')],
     [t('Czy cała klasa może grać w swoim gronie?','Can a class play privately?'),
      t('Do prywatnego pokoju wejdzie najwyżej '+max+' osób. Większą grupę podzielcie na osobne pokoje lub rundy. Port w Klubie Edka jest publiczny. Mieści do '+pick('klub-edka').publicMax+' osób i możecie tam spotkać nieznajomych.',
        'A private room holds up to '+max+' players. For larger groups, split into rooms or rounds. Edek Club is a public harbour for up to '+pick('klub-edka').publicMax+' visitors, including people you may not know.')]
@@ -64,7 +61,6 @@ export function activityPages({lang,t,site,link,url,play,nav,h,json,games,pick,m
   }
   for(const a of activities){
     const text=read(a.id+'-'+lang+'.md').replaceAll('\r','')
-      .replaceAll('{rooms3}',seats(3).length).replaceAll('{rooms10}',seats(10).length)
     const [head,lead,...parts]=text.split(/\n\n+/)
     const title=head.slice(2)
     const panel=['plan','keys'].includes(a.id)

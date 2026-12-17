@@ -192,9 +192,8 @@ for (const ed of [polish,english]) {
   }
   const family=activityPages({lang,t,site,link,url,play,nav,h,json,games,pick,modeText,page})
   const hero = pick(ed.featured)
-  const n = games.filter(g=>g.privateMax).length
-  const localCount = games.filter(g=>g.simultaneous||g.turns).length
-  const summary = t(`${games.length} gier · ${n} z prywatnym pokojem · ${localCount} na jednym ekranie`,`${games.length} games · ${n} with private rooms · ${localCount} on one screen`)
+  // No game counts: games keep arriving (decision of 17 December 2026).
+  const summary = t('Mnóstwo gier, ciągle dochodzą nowe · prywatne pokoje online · gry na jednym ekranie','Lots of games, with new ones on the way · private online rooms · one-screen games')
   const title = 'EDEK World | '+ed.sub+' | '+ed.series
   const html = `<div class="hero hub"><div><div class="label">${ed.series}</div><h1>${ed.heading}</h1><h2>${ed.sub}</h2>
     <p class="lead">${ed.intro}</p><a class="button" href="#gry">${t('Znajdź swoją grę','Find a game')} ↓</a></div>
@@ -220,7 +219,7 @@ for (const ed of [polish,english]) {
       <input id="share-url" type="text" readonly hidden aria-label="${t('Link do filtrów','Filter link')}">
     </div><div class="grid">${games.map(g=>card(g,true)).join('')}</div></section>`
   const index = `${ed.intro}\n\n${ed.hubText}\n\n${summary}\n\n${family.md}\n\n${guides.map(g=>`- [${g.title}](${url(g.slug)})`).join('\n')}\n\n## ${t('Wszystkie gry','All games')}\n\n${mdList(games)}`
-  page({title,desc:ed.intro,hero,html,md:index,extra:{mainEntity:{'@type':'ItemList',numberOfItems:games.length,itemListElement:games.map((g,i)=>({'@type':'ListItem',position:i+1,url:url(g.slug),name:g.title}))}}})
+  page({title,desc:ed.intro,hero,html,md:index,extra:{mainEntity:{'@type':'ItemList',itemListElement:games.map((g,i)=>({'@type':'ListItem',position:i+1,url:url(g.slug),name:g.title}))}}})
   write('llms.txt',`# EDEK World | ${brand}\n\n${index}`)
   write(feedName,JSON.stringify({asOf:date,language:lang,source:kid+'/gry/?lang='+lang,games:gameData},null,2))
 

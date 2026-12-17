@@ -44,4 +44,4 @@ Jeśli chcecie, żeby każde z was uczestniczyło w tej samej rundzie, możecie 
 
 [Zobaczcie gry na zmianę dla trzech osób](https://warchocki.pl/edek-world/#gry?players=3&mode=turns) · [Znajdźcie prywatny pokój dla trzech osób](https://merarobotics.com/edek-world/#gry?players=3&mode=online)
 
-Stan na 15 grudnia 2026. W katalogu {rooms3} gry mają prywatny pokój mieszczący co najmniej trzy osoby. Dwie z nich oferują też kolejki dla trojga przy jednym ekranie. Limit miejsc mówi, ile osób może dołączyć. Cel gry może być wspólny albo każdy może walczyć o swój wynik.
+W katalogu wiele gier ma prywatny pokój mieszczący co najmniej trzy osoby. Niektóre oferują też kolejki dla trojga przy jednym ekranie. Limit miejsc mówi, ile osób może dołączyć. Cel gry może być wspólny albo każdy może walczyć o swój wynik.
