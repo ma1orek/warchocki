@@ -4,6 +4,7 @@ import { useSearchParams } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import { crmService, sendToCrm } from '../lib/crmInquiry'
+import { sendFormMail } from '../lib/formMail'
 
 const TYPES = [
   { id: 'Urodziny', emoji: '🎂', desc: 'Przyjęcia urodzinowe, imprezy' },
@@ -47,9 +48,8 @@ export default function Wspolpraca() {
   const [sent, setSent] = useState(false)
   const [error, setError] = useState('')
 
-  // Wysyłka AJAX-em przez FormSubmit — formularz ZOSTAJE na stronie, ZERO captchy
-  // (_captcha:false), zero przekierowań. Leady lecą na maila; auto-odpowiedzi
-  // świadomie brak (FormSubmit wysyła ją tylko z włączoną captchą).
+  // Formularz zostaje na stronie: bez captchy i bez przekierowań. Mail i rejestr leadów: lib/formMail.ts
+  // (nasz szablon, zapasowo FormSubmit), zapytania handlowe dodatkowo do CRM: lib/crmInquiry.ts.
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     const form = e.currentTarget
@@ -63,59 +63,16 @@ export default function Wspolpraca() {
     const country = g('Kraj wydarzenia')
     const place = [city, country].filter(Boolean).join(', ')
     const who = g('Nazwa firmy / organizacji') || `${g('Imię')} ${g('Nazwisko')}`.trim() || 'warchocki.pl'
-    const stamp = new Date().toLocaleString('pl-PL', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' })
-    const kat = (type || 'Ogólne').toUpperCase()
-    // Rejestr leadów (Supabase MERA) — fire-and-forget OBOK maila. Gdy padnie,
-    // mail i tak dochodzi, więc lead się nie gubi. Widok: admin MERA → LEADY.
-    fetch('https://merarobotics.com/api/save-lead', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        source: 'warchocki.pl',
-        category: type || '',
-        company: g('Nazwa firmy / organizacji'),
-        first_name: g('Imię'),
-        last_name: g('Nazwisko'),
-        position: g('Stanowisko'),
-        phone: g('Telefon'),
-        email: g('email'),
-        term: g('Termin / Data'),
-        message: [place, g('Opis potrzeby')].filter(Boolean).join('\n'),
-      }),
-    }).catch(() => { /* rejestr opcjonalny, mail jest podstawą */ })
     // CRM MERA (19.11.2026): zapytania handlowe dostają rekord i zadanie w CRM ze źródłem „warchocki.pl” (lib/crmInquiry.ts).
     // Idzie równolegle z mailem; klient widzi sukces, gdy zadziała którakolwiek z dwóch dróg. Kategoria „Fan” zostaje przy mailu.
     const crm = sendToCrm({
       type, city, country, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
       phone: g('Telefon'), email: g('email'), term: g('Termin / Data'), message: g('Opis potrzeby'),
     })
-    let mailed = false
-    try {
-      const res = await fetch('https://formsubmit.co/ajax/edwardwarchocki@gmail.com', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
-          // Kategoria [RODZAJ] na początku + znacznik czasu = widać co kto pisze
-          // i Gmail nie wątkuje maili razem (każdy osobno).
-          _subject: `[${kat}] Zapytanie o współpracę — ${who} • ${stamp}`,
-          _template: 'table',
-          _captcha: 'false',
-          'Rodzaj współpracy': type || '—',
-          'Nazwa firmy / organizacji': g('Nazwa firmy / organizacji') || '—',
-          'Imię': g('Imię'),
-          'Nazwisko': g('Nazwisko'),
-          'Stanowisko': g('Stanowisko') || '—',
-          'Telefon': g('Telefon') || '—',
-          email: g('email'),
-          'Termin / Data': g('Termin / Data') || '—',
-          ...(place ? { 'Miejsce wydarzenia': place } : {}),
-          'Opis potrzeby': g('Opis potrzeby'),
-        }),
-      })
-      mailed = res.ok
-    } catch {
-      mailed = false
-    }
+    const mailed = await sendFormMail({
+      type, place, who, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
+      phone: g('Telefon'), email: g('email'), term: g('Termin / Data'), message: g('Opis potrzeby'),
+    })
     const saved = await crm
     if (mailed || saved) {
       setSent(true)
