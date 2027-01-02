@@ -93,6 +93,8 @@ const PAGES = [
     description: 'Zaproś Edwarda Warchockiego na wydarzenie albo do kampanii marki. Rezerwacje przez MERA EVENTS (merarobotics.com/events) i MERA RENT (mera.rent), kontakt: contact@merarobotics.com.',
   },
   { path: '/kontakt', lang: 'pl', canonical: '/wspolpraca', sameAs: '/wspolpraca' },
+  { path: '/polityka-prywatnosci', lang: 'pl', alt: '/en/privacy-policy', title: 'Polityka prywatności | Edward Warchocki', description: 'Kto odpowiada za dane z formularza na warchocki.pl, kiedy działa Google Analytics, jak zmienić zgodę i jakie masz prawa. Administrator: MERA ROBOTICS sp. z o.o.' },
+  { path: '/en/privacy-policy', lang: 'en', alt: '/polityka-prywatnosci', title: 'Privacy policy | Edward Warchocki', description: 'Who is responsible for data from the warchocki.pl form, when Google Analytics runs, how to change your consent and what rights you have. Controller: MERA ROBOTICS sp. z o.o.' },
 ]
 
 for (const p of products) {

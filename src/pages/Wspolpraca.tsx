@@ -264,7 +264,7 @@ export default function Wspolpraca() {
                 {sending ? 'Wysyłanie...' : (isFan ? 'Wyślij wiadomość' : 'Wyślij zapytanie')}
               </button>
               <p style={{ fontSize: 12, lineHeight: 1.5, color: 'rgba(255,255,255,0.62)', textAlign: 'center', marginTop: 14 }}>
-                Wysyłając zapytanie zgadzasz się na kontakt zwrotny i przetwarzanie podanych danych w celu jego obsługi.
+                {isFan ? 'Wysyłając wiadomość, prosisz nas o odpowiedź.' : 'Wysyłając zapytanie, prosisz nas o kontakt w tej sprawie.'} Administratorem danych jest MERA ROBOTICS sp. z o.o. Użyjemy ich, żeby {isFan ? 'Ci odpisać' : 'odpowiedzieć i przygotować ofertę'}. Szczegóły i Twoje prawa: <a href="/polityka-prywatnosci#formularz" target="_blank" rel="noopener" style={{ color: '#fff', textDecoration: 'underline', textUnderlineOffset: 3 }}>polityka prywatności</a>.
               </p>
             </div>
           </form>

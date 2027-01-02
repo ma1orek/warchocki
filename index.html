@@ -2,15 +2,8 @@
 <html lang="pl">
   <head>
     <meta charset="UTF-8" />
-    <!-- Google tag (gtag.js) -->
-    <script>
-      // Google Analytics po załadowaniu strony (nie konkuruje z treścią o łącze i procesor)
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-5WJ0SLHCZV');
-      addEventListener('load', function(){ setTimeout(function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-5WJ0SLHCZV'; document.head.appendChild(s); }, 1200); });
-    </script>
+    <!-- Google Analytics tylko po zgodzie (2.01.2027): okno zgody i start pomiaru w public/zgoda.js (źródło scripts/zgoda.src.js) -->
+    <script defer src="/zgoda.js"></script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

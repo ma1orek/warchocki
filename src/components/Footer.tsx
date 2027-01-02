@@ -29,6 +29,11 @@ export default function Footer() {
             <p style={{ marginTop: 6, fontSize: 13 }}><a href={locale === 'en' ? '/en/campaign-evidence' : '/zrodla-dla-marek'}>
               {locale === 'en' ? 'Campaign results and sources' : 'Wyniki kampanii i źródła'}
             </a></p>
+            <p style={{ marginTop: 6, fontSize: 13 }}><a href={locale === 'en' ? '/en/privacy-policy' : '/polityka-prywatnosci'}>
+              {locale === 'en' ? 'Privacy policy' : 'Polityka prywatności'}
+            </a>{' · '}<button type="button" data-zgoda style={{ padding: 0, border: 'none', background: 'none', color: 'inherit', font: 'inherit', cursor: 'pointer' }}>
+              {locale === 'en' ? 'Cookie settings' : 'Ustawienia cookies'}
+            </button></p>
             <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.62)', marginTop: 6 }}>
               {locale === 'en' ? 'Edward is developed and run by ' : 'Edwarda rozwija i obsługuje '}
               <a href={company.home} target="_blank" rel="noopener" style={{ color: '#fff', textDecoration: 'underline' }}>MERA Robotics</a>.

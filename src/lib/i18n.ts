@@ -311,6 +311,8 @@ export function useT() {
     [video.pages.en.path]: video.pages.pl.path,
     '/zrodla-dla-marek': '/en/campaign-evidence',
     '/en/campaign-evidence': '/zrodla-dla-marek',
+    '/polityka-prywatnosci': '/en/privacy-policy',
+    '/en/privacy-policy': '/polityka-prywatnosci',
   }
   const otherPath = alternateSlugs[pathname.replace(/\/$/, '')] ??
     (otherLocale === 'en' ? '/en' + (restPath === '/' ? '' : restPath) : restPath)

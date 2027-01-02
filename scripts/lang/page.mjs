@@ -129,7 +129,10 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mut);fon
 @media (max-width:760px){.hero,.vid{grid-template-columns:1fr}.hero{padding:28px 0;gap:24px}.vid{gap:16px}.vid a.th{max-width:240px}}
 `.replace(/\n/g, '')
 
-const GTAG = `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5WJ0SLHCZV');addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5WJ0SLHCZV';document.head.appendChild(s);},1200);});</script>`
+// Google Analytics tylko po zgodzie (2.01.2027): okno w języku strony, ten sam plik co na stronach React
+const GTAG = '<script defer src="/zgoda.js"></script>'
+const CONSENT = JSON.parse(readFileSync(join(DIR, 'zgoda.json'), 'utf8'))
+const privacyLinks = (L) => `<a href="/en/privacy-policy" hreflang="en">${esc(CONSENT[L.code][3])}</a> · <a href="/en/privacy-policy#statystyki" data-zgoda>${esc(CONSENT[L.code][4])}</a>`
 
 export function langPage(L, t, orgNode, websiteNode, subNav = '') {
   const url = abs(L.path)
@@ -234,7 +237,7 @@ ${subNav ? `      <section class="s"><div class="w"><p>${subNav}</p></div></sect
     </main>
     <footer><div class="w">
       ${subNav ? `<p>${subNav}</p>` : ''}
-      <p><a href="/">${esc(t.fullSitePl)}</a> · <a href="/en">${esc(t.fullSiteEn)}</a> · <a href="${meraDestinations(L.code).home}">MERA Robotics</a> · <a href="${meraDestinations(L.code).app}">MERA OS</a></p>
+      <p><a href="/">${esc(t.fullSitePl)}</a> · <a href="/en">${esc(t.fullSiteEn)}</a> · <a href="${meraDestinations(L.code).home}">MERA Robotics</a> · <a href="${meraDestinations(L.code).app}">MERA OS</a> · ${privacyLinks(L)}</p>
       <p>${esc(t.contactH)}: <a href="mailto:${ORG.email}">${ORG.email}</a>, ${esc(ORG.legalName)}, KRS ${ORG.krs}, NIP ${ORG.nip}, ${esc(ORG.address.street)}, ${ORG.address.postalCode} ${ORG.address.city}.</p>
     </div></footer>
   </body>
@@ -297,7 +300,7 @@ export function subPage({ L, url, title, description, bodyHtml, hreflang, altern
     <main>${bodyHtml}</main>
     <footer class="wf"><div class="w">
       <p>${nav.replace(/<\/a><a/g, '</a> · <a')}</p>
-      <p><a href="${meraDestinations(L.code).home}">MERA Robotics</a> · <a href="${meraDestinations(L.code).app}">MERA OS</a> · ${contact}: <a href="mailto:${ORG.email}">${ORG.email}</a>, ${esc(ORG.legalName)}, KRS ${ORG.krs}, ${esc(ORG.address.street)}, ${ORG.address.postalCode} ${ORG.address.city}.</p>
+      <p><a href="${meraDestinations(L.code).home}">MERA Robotics</a> · <a href="${meraDestinations(L.code).app}">MERA OS</a> · ${privacyLinks(L)} · ${contact}: <a href="mailto:${ORG.email}">${ORG.email}</a>, ${esc(ORG.legalName)}, KRS ${ORG.krs}, ${esc(ORG.address.street)}, ${ORG.address.postalCode} ${ORG.address.city}.</p>
     </div></footer>
   </body>
 </html>

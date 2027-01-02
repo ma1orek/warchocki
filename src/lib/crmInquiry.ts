@@ -52,7 +52,7 @@ export function crmPayload(f: CrmFields) {
     message,
     contact: { name: `${f.firstName} ${f.lastName}`.trim(), email: f.email, phone: f.phone, company: f.company },
     actor: 'human',
-    contact_permission: true, // pod przyciskiem: wysłanie zapytania = zgoda na kontakt zwrotny
+    contact_permission: true, // pod przyciskiem: wysyłając zapytanie, klient prosi o kontakt w tej sprawie
     attribution: { page: location.origin + location.pathname, referrer: document.referrer || '', ...visitSource() },
     website: '',
   }

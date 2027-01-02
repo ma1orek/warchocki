@@ -12,6 +12,7 @@ import ProduktPage from './pages/ProduktPage'
 import RaportDino from './pages/RaportDino'
 import RaportPolandRock from './pages/RaportPolandRock'
 import Wspolpraca from './pages/Wspolpraca'
+import Prywatnosc from './pages/Prywatnosc'
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation()
@@ -42,6 +43,8 @@ export function AppRoutes() {
         <Route path={video.pages.en.path} element={<WarsawVideo />} />
         <Route path="/zrodla-dla-marek" element={<CampaignEvidence />} />
         <Route path="/en/campaign-evidence" element={<CampaignEvidence />} />
+        <Route path="/polityka-prywatnosci" element={<Prywatnosc />} />
+        <Route path="/en/privacy-policy" element={<Prywatnosc />} />
         <Route path="/produkty" element={<ProduktyPage />} />
         <Route path="/produkty/:slug" element={<ProduktPage />} />
         <Route path="/raport-dino" element={<RaportDino />} />
