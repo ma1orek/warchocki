@@ -6,15 +6,21 @@ import Footer from '../components/Footer'
 import { crmService, sendToCrm } from '../lib/crmInquiry'
 import { sendFormMail } from '../lib/formMail'
 
-const TYPES = [
-  { id: 'Urodziny', emoji: '🎂', desc: 'Przyjęcia urodzinowe, imprezy' },
-  { id: 'Eventy', emoji: '🎪', desc: 'Targi, otwarcia, konferencje' },
-  { id: 'Szkoła', emoji: '🏫', desc: 'Dni otwarte, akademie, spotkania' },
-  { id: 'Reklama', emoji: '📱', desc: 'TikTok, Instagram, YouTube' },
-  { id: 'Media', emoji: '📰', desc: 'Prasa, TV, podcast, wywiad' },
-  { id: 'Fan', emoji: '⭐', desc: 'Spotkanie z fanem, meet & greet' },
+// Kafelki od 2.01.2027: najpierw okazje firm i instytucji. `type` = kategoria znana mailowi i CRM (lib/crmInquiry.ts, lib/warchocki-mail.mjs),
+// `eventType` = typ wydarzenia z listy API MERA (EVENT_TYPES w lib/ax-plan.mjs repo merarobotics).
+const TILES = [
+  { id: 'Targi i stoisko', emoji: '🏢', desc: 'Robot przy Twoim stoisku', type: 'Eventy', eventType: 'trade_fair' },
+  { id: 'Konferencja', emoji: '🎤', desc: 'Kongres, panel, spotkanie', type: 'Eventy', eventType: 'conference' },
+  { id: 'Gala', emoji: '🏆', desc: 'Scena i zapowiedzi', type: 'Eventy', eventType: 'gala' },
+  { id: 'Event firmowy', emoji: '🤝', desc: 'Jubileusz, integracja, start roku', type: 'Eventy', eventType: 'corporate' },
+  { id: 'Otwarcie lub premiera', emoji: '✂️', desc: 'Sklep, galeria, nowy produkt', type: 'Eventy', eventType: 'opening' },
+  { id: 'Dni miasta lub festyn', emoji: '🎪', desc: 'Samorząd, ośrodek kultury', type: 'Eventy', eventType: 'city_event' },
+  { id: 'Kampania reklamowa', emoji: '📱', desc: 'TikTok, Instagram, YouTube', type: 'Reklama', eventType: '' },
+  { id: 'Media', emoji: '📰', desc: 'Prasa, TV, podcast, wywiad', type: 'Media', eventType: '' },
+  { id: 'Inna okazja', emoji: '✨', desc: 'Szkoła, sport, urodziny', type: 'Eventy', eventType: 'other' },
 ]
-
+const FAN = 'Fan'
+const ANY_EVENT = 'Eventy' // wejście z ?typ=eventy: wiadomo, że wydarzenie, rodzaj wybiera klient
 
 const inputStyle = {
   width: '100%',
@@ -31,22 +37,29 @@ const inputStyle = {
 const focusOn = (e: FocusEvent<HTMLElement>) => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.35)' }
 const focusOff = (e: FocusEvent<HTMLElement>) => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)' }
 
+const linkButton = { padding: 0, border: 'none', background: 'none', color: '#fff', font: 'inherit', textDecoration: 'underline', textUnderlineOffset: 4, cursor: 'pointer', textAlign: 'left' as const }
 const label = { fontSize: 12, fontWeight: 600, color: 'rgba(255,255,255,0.62)', marginBottom: 7, display: 'block' }
 const sectionTitle = { fontSize: 12, fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase' as const, color: 'rgba(255,255,255,0.62)', marginBottom: 18 }
 
 export default function Wspolpraca() {
   const [params] = useSearchParams()
   const formRef = useRef<HTMLFormElement>(null)
-  const [type, setType] = useState<string>(() => {
+  const tilesRef = useRef<HTMLDivElement>(null)
+  const [pick, setPick] = useState<string>(() => {
     const subject = params.get('typ')
-    if (subject === 'reklama') return 'Reklama'
-    if (subject === 'eventy') return 'Eventy'
-    return subject === 'fan' ? 'Fan' : ''
+    if (subject === 'reklama') return 'Kampania reklamowa'
+    if (subject === 'eventy') return ANY_EVENT
+    return subject === 'fan' ? FAN : ''
   })
+  const tile = TILES.find((t) => t.id === pick)
+  const type = tile?.type ?? pick
+  const isFan = pick === FAN
   const isEvent = crmService(type)?.service === 'events'
+  const choose = (id: string) => { setPick(id); setKindMissing(false) }
   const [sending, setSending] = useState(false)
   const [sent, setSent] = useState(false)
   const [error, setError] = useState('')
+  const [kindMissing, setKindMissing] = useState(false)
 
   // Formularz zostaje na stronie: bez captchy i bez przekierowań. Mail i rejestr leadów: lib/formMail.ts
   // (nasz szablon, zapasowo FormSubmit), zapytania handlowe dodatkowo do CRM: lib/crmInquiry.ts.
@@ -56,6 +69,11 @@ export default function Wspolpraca() {
     const d = new FormData(form)
     // honeypot: bot wypełni ukryte pole -> udajemy sukces i nie wysyłamy
     if ((d.get('website') as string)?.trim()) { setSent(true); form.reset(); return }
+    if (!tile && !isFan) {
+      setKindMissing(true)
+      tilesRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      return
+    }
     setSending(true)
     setError('')
     const g = (k: string) => ((d.get(k) as string) || '').trim()
@@ -65,19 +83,21 @@ export default function Wspolpraca() {
     const who = g('Nazwa firmy / organizacji') || `${g('Imię')} ${g('Nazwisko')}`.trim() || 'warchocki.pl'
     // CRM MERA (19.11.2026): zapytania handlowe dostają rekord i zadanie w CRM ze źródłem „warchocki.pl” (lib/crmInquiry.ts).
     // Idzie równolegle z mailem; klient widzi sukces, gdy zadziała którakolwiek z dwóch dróg. Kategoria „Fan” zostaje przy mailu.
+    const message = [isEvent && `Rodzaj wydarzenia: ${pick}`, g('Opis potrzeby')].filter(Boolean).join('\n')
+    const budget = g('Budżet')
     const crm = sendToCrm({
-      type, city, country, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
-      phone: g('Telefon'), email: g('email'), term: g('Termin / Data'), message: g('Opis potrzeby'),
+      type, eventType: tile?.eventType, budget, city, country, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
+      phone: g('Telefon'), email: g('email'), term: g('Termin / Data'), message,
     })
     const mailed = await sendFormMail({
-      type, place, who, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
-      phone: g('Telefon'), email: g('email'), term: g('Termin / Data'), message: g('Opis potrzeby'),
+      type, budget, place, who, company: g('Nazwa firmy / organizacji'), firstName: g('Imię'), lastName: g('Nazwisko'), position: g('Stanowisko'),
+      phone: g('Telefon'), email: g('email'), term: g('Termin / Data'), message,
     })
     const saved = await crm
     if (mailed || saved) {
       setSent(true)
       form.reset()
-      setType('')
+      setPick('')
     } else {
       setError('Coś nie zadziałało. Napisz bezpośrednio na edwardwarchocki@gmail.com')
     }
@@ -114,7 +134,7 @@ export default function Wspolpraca() {
             <div style={{ fontSize: 40, marginBottom: 14 }}>🤖</div>
             <h2 style={{ fontSize: 24, fontWeight: 700, marginBottom: 12 }}>Wysłane!</h2>
             <p style={{ fontSize: 15, lineHeight: 1.7, color: 'rgba(255,255,255,0.6)' }}>
-              Dostaliśmy Twoje zapytanie i już na nie patrzymy. Odezwiemy się najszybciej jak się da — zwykle w ciągu 24 godzin. No i elegancko!
+              Dostaliśmy Twoje zapytanie i już na nie patrzymy. Odezwiemy się najszybciej jak się da, zwykle w ciągu 24 godzin. No i elegancko!
             </p>
           </motion.div>
         ) : (
@@ -122,44 +142,55 @@ export default function Wspolpraca() {
             {/* honeypot anty-spam (niewidoczny dla ludzi) */}
             <input type="text" name="website" tabIndex={-1} autoComplete="off" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} aria-hidden="true" />
 
-            {/* 1. Rodzaj współpracy */}
-            <div>
-              <p style={sectionTitle}>1 · Rodzaj współpracy</p>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 10 }}>
-                {TYPES.map((t) => {
-                  const active = type === t.id
-                  return (
-                    <button
-                      type="button"
-                      key={t.id}
-                      aria-pressed={active}
-                      onClick={() => setType(t.id)}
-                      style={{
-                        display: 'flex', flexDirection: 'column', gap: 6, textAlign: 'left',
-                        padding: '14px 16px', cursor: 'pointer',
-                        background: active ? '#fff' : 'rgba(255,255,255,0.03)',
-                        color: active ? '#000' : '#fff',
-                        border: `1px solid ${active ? '#fff' : 'rgba(255,255,255,0.12)'}`,
-                        fontFamily: "'Space Grotesk', sans-serif", transition: 'all 0.15s ease',
-                      }}
-                    >
-                      <span style={{ fontSize: 22 }}>{t.emoji}</span>
-                      <span style={{ fontSize: 14, fontWeight: 700 }}>{t.id}</span>
-                      <span style={{ fontSize: 11, lineHeight: 1.35, color: active ? 'rgba(0,0,0,0.68)' : 'rgba(255,255,255,0.62)' }}>{t.desc}</span>
-                    </button>
-                  )
-                })}
+            {/* 1. Czego dotyczy zapytanie */}
+            {isFan ? (
+              <p style={{ fontSize: 15, lineHeight: 1.7, color: 'rgba(255,255,255,0.72)' }}>
+                Piszesz jako fan Edka.{' '}
+                <button type="button" onClick={() => choose('')} style={linkButton}>Chcę zaprosić Edwarda albo zrobić z nim kampanię</button>
+              </p>
+            ) : (
+              <div ref={tilesRef}>
+                <p id="inquiry-kind" style={sectionTitle}>1 · Czego dotyczy zapytanie?</p>
+                <div role="group" aria-labelledby="inquiry-kind" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(max(150px, 30%), 1fr))', gap: 10 }}>
+                  {TILES.map((t) => {
+                    const active = pick === t.id
+                    return (
+                      <button
+                        type="button"
+                        key={t.id}
+                        aria-pressed={active}
+                        onClick={() => choose(t.id)}
+                        style={{
+                          display: 'flex', flexDirection: 'column', gap: 6, textAlign: 'left',
+                          padding: '14px 16px', cursor: 'pointer',
+                          background: active ? '#fff' : 'rgba(255,255,255,0.03)',
+                          color: active ? '#000' : '#fff',
+                          border: `1px solid ${active ? '#fff' : 'rgba(255,255,255,0.12)'}`,
+                          fontFamily: "'Space Grotesk', sans-serif", transition: 'all 0.15s ease',
+                        }}
+                      >
+                        <span aria-hidden="true" style={{ fontSize: 22 }}>{t.emoji}</span>
+                        <span style={{ fontSize: 14, fontWeight: 700 }}>{t.id}</span>
+                        <span style={{ fontSize: 12, lineHeight: 1.35, color: active ? 'rgba(0,0,0,0.68)' : 'rgba(255,255,255,0.62)' }}>{t.desc}</span>
+                      </button>
+                    )
+                  })}
+                </div>
+                {kindMissing && <p role="alert" style={{ fontSize: 14, color: '#ff8a8a', marginTop: 14 }}>Wybierz jedną z opcji, żebyśmy wiedzieli, kto ma odpisać.</p>}
+                <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.62)', marginTop: 16 }}>
+                  Jesteś fanem? <button type="button" onClick={() => choose(FAN)} style={linkButton}>Napisz do Edka</button>
+                </p>
               </div>
-            </div>
+            )}
 
             {/* 2. Dane */}
             <div>
-              <p style={sectionTitle}>2 · Dane kontaktowe</p>
+              <p style={sectionTitle}>{isFan ? '' : '2 · '}Dane kontaktowe</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-                <div>
+                {!isFan && <div>
                   <label htmlFor="inquiry-organization" style={label}>Nazwa firmy / organizacji</label>
                   <input id="inquiry-organization" autoComplete="organization" name="Nazwa firmy / organizacji" style={inputStyle} placeholder="np. Magiczna Księgarnia Sp. z o.o." onFocus={focusOn} onBlur={focusOff} />
-                </div>
+                </div>}
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
                   <div>
                     <label htmlFor="inquiry-first-name" style={label}>Imię *</label>
@@ -170,15 +201,15 @@ export default function Wspolpraca() {
                     <input id="inquiry-last-name" autoComplete="family-name" name="Nazwisko" required style={inputStyle} placeholder="Nazwisko" onFocus={focusOn} onBlur={focusOff} />
                   </div>
                 </div>
-                <div>
+                {!isFan && <div>
                   <label htmlFor="inquiry-job" style={label}>Stanowisko</label>
                   <input id="inquiry-job" autoComplete="organization-title" name="Stanowisko" style={inputStyle} placeholder="np. Marketing Manager" onFocus={focusOn} onBlur={focusOff} />
-                </div>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
-                  <div>
+                </div>}
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: 16 }}>
+                  {!isFan && <div>
                     <label htmlFor="inquiry-phone" style={label}>Telefon *</label>
                     <input id="inquiry-phone" autoComplete="tel" name="Telefon" type="tel" required style={inputStyle} placeholder="+48 600 000 000" onFocus={focusOn} onBlur={focusOff} />
-                  </div>
+                  </div>}
                   <div>
                     <label htmlFor="inquiry-email" style={label}>E-mail *</label>
                     <input id="inquiry-email" autoComplete="email" name="email" type="email" required style={inputStyle} placeholder="kontakt@firma.pl" onFocus={focusOn} onBlur={focusOff} />
@@ -189,32 +220,36 @@ export default function Wspolpraca() {
 
             {/* 3. Szczegóły */}
             <div>
-              <p style={sectionTitle}>3 · Szczegóły</p>
+              <p style={sectionTitle}>{isFan ? 'Wiadomość' : '3 · Szczegóły'}</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-                <div>
-                  <label htmlFor="inquiry-date" style={label}>Termin / Data</label>
-                  <input id="inquiry-date" autoComplete="off" name="Termin / Data" style={inputStyle} placeholder="dd.mm.rrrr lub wybrany miesiąc" onFocus={focusOn} onBlur={focusOff} />
-                </div>
-                {isEvent && (
+                {!isFan && (
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: 16 }}>
                     <div>
-                      <label htmlFor="venue-city" style={label}>Miasto wydarzenia</label>
-                      <input id="venue-city" name="Miasto wydarzenia" maxLength={160} style={inputStyle} placeholder="np. Berlin" onFocus={focusOn} onBlur={focusOff} />
+                      <label htmlFor="inquiry-date" style={label}>{isEvent ? 'Data wydarzenia *' : 'Termin'}</label>
+                      <input id="inquiry-date" name="Termin / Data" autoComplete="off" required={isEvent} style={inputStyle} placeholder="np. 15.06.2027 albo czerwiec 2027" onFocus={focusOn} onBlur={focusOff} />
                     </div>
-                    <div>
-                      <label htmlFor="venue-country" style={label}>Kraj wydarzenia</label>
+                    {isEvent && <div>
+                      <label htmlFor="venue-city" style={label}>Miasto *</label>
+                      <input id="venue-city" name="Miasto wydarzenia" maxLength={160} required style={inputStyle} placeholder="np. Poznań" onFocus={focusOn} onBlur={focusOff} />
+                    </div>}
+                    {isEvent && <div>
+                      <label htmlFor="venue-country" style={label}>Kraj (jeśli poza Polską)</label>
                       <input id="venue-country" name="Kraj wydarzenia" maxLength={80} style={inputStyle} placeholder="np. Niemcy" onFocus={focusOn} onBlur={focusOff} />
+                    </div>}
+                    <div>
+                      <label htmlFor="inquiry-budget" style={label}>Budżet (nieobowiązkowo)</label>
+                      <input id="inquiry-budget" name="Budżet" autoComplete="off" maxLength={80} style={inputStyle} placeholder="kwota netto albo „proszę o wycenę”" onFocus={focusOn} onBlur={focusOff} />
                     </div>
                   </div>
                 )}
                 <div>
-                  <label htmlFor="inquiry-description" style={label}>Opisz, czego potrzebujesz *</label>
-                  <textarea id="inquiry-description" autoComplete="off" name="Opis potrzeby" required rows={5} style={{ ...inputStyle, resize: 'vertical' as const, minHeight: 130 }} placeholder="Opisz projekt, czego oczekujesz od Edwarda, co chcesz osiągnąć..." onFocus={focusOn} onBlur={focusOff} />
+                  <label htmlFor="inquiry-description" style={label}>{isFan ? 'Twoja wiadomość *' : 'Opisz, czego potrzebujesz *'}</label>
+                  <textarea id="inquiry-description" autoComplete="off" name="Opis potrzeby" required rows={5} style={{ ...inputStyle, resize: 'vertical' as const, minHeight: 130 }} placeholder={isFan ? 'Co chcesz powiedzieć Edkowi?' : isEvent ? 'Ilu będzie gości, na ile godzin i co ma robić Edward?' : 'Opisz projekt i co chcesz osiągnąć'} onFocus={focusOn} onBlur={focusOff} />
                 </div>
               </div>
             </div>
 
-            {error && <p style={{ fontSize: 14, color: '#ff8a8a' }}>{error}</p>}
+            {error && <p role="alert" style={{ fontSize: 14, color: '#ff8a8a' }}>{error}</p>}
 
             <div>
               <button
@@ -226,7 +261,7 @@ export default function Wspolpraca() {
                   border: 'none', cursor: sending ? 'wait' : 'pointer', fontFamily: "'Space Grotesk', sans-serif",
                 }}
               >
-                {sending ? 'Wysyłanie...' : 'Wyślij zapytanie 💼'}
+                {sending ? 'Wysyłanie...' : (isFan ? 'Wyślij wiadomość' : 'Wyślij zapytanie')}
               </button>
               <p style={{ fontSize: 12, lineHeight: 1.5, color: 'rgba(255,255,255,0.62)', textAlign: 'center', marginTop: 14 }}>
                 Wysyłając zapytanie zgadzasz się na kontakt zwrotny i przetwarzanie podanych danych w celu jego obsługi.

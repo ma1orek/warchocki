@@ -18,7 +18,7 @@ const SERVICE: Record<string, { service: string; event_type?: string } | null> =
   '': { service: 'media' }, // bez kategorii: „Media i współpraca”
 }
 
-export type CrmFields = { type: string; company: string; firstName: string; lastName: string; position: string; phone: string; email: string; term: string; message: string; country?: string; city?: string }
+export type CrmFields = { type: string; company: string; firstName: string; lastName: string; position: string; phone: string; email: string; term: string; message: string; country?: string; city?: string; eventType?: string; budget?: string }
 
 export const crmService = (type: string) => (type in SERVICE ? SERVICE[type] : SERVICE[''])
 
@@ -47,6 +47,8 @@ export function crmPayload(f: CrmFields) {
     date: isoDate(f.term),
     ...(cfg.service === 'events' && f.city ? { city: f.city } : {}),
     ...(cfg.service === 'events' && f.country ? { country: f.country } : {}),
+    ...(cfg.service === 'events' && f.eventType ? { event_type: f.eventType } : {}),
+    ...(f.budget ? { budget: f.budget } : {}),
     message,
     contact: { name: `${f.firstName} ${f.lastName}`.trim(), email: f.email, phone: f.phone, company: f.company },
     actor: 'human',

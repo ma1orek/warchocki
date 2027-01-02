@@ -96,17 +96,6 @@ export default function SubpageContactForm({ service }: { service: 'campaign' | 
 
       <div className="contact-cta-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 20 }}>
         <ContactCard
-          href="/wspolpraca?typ=fan"
-          label={fanLabel}
-          cta={fanCta}
-          desc={fanDesc}
-          icon={
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
-            </svg>
-          }
-        />
-        <ContactCard
           href={businessInquiry(locale, service)}
           label={bizLabel}
           cta={bizCta}
@@ -116,6 +105,17 @@ export default function SubpageContactForm({ service }: { service: 'campaign' | 
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#000" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
               <path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16" />
+            </svg>
+          }
+        />
+        <ContactCard
+          href="/wspolpraca?typ=fan"
+          label={fanLabel}
+          cta={fanCta}
+          desc={fanDesc}
+          icon={
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
             </svg>
           }
         />

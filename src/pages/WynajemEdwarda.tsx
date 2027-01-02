@@ -9,10 +9,12 @@ const fadeUp = (delay: number) => ({
   transition: { duration: 0.7, delay, ease: 'easeOut' as const },
 })
 
+const button = { display: 'inline-flex', justifyContent: 'center', alignItems: 'center', flex: '1 1 260px', padding: '16px 28px', fontSize: 14, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase' as const, textAlign: 'center' as const }
+
 const features = [
   {
     title: 'Eventy i konferencje',
-    desc: 'Edward jako VIP na Twojej konferencji, gali, targach czy premierze. Gwarantowane tłumy i viralowy content.',
+    desc: 'Edward jako VIP na Twojej konferencji, gali, targach czy premierze.',
   },
   {
     title: 'Otwarcia i premiery',
@@ -61,9 +63,13 @@ export default function WynajemEdwarda() {
             Około 3 miliardów wyświetleń miesięcznie na kanałach Edwarda. Gość konferencji prasowej w Sejmie. Gwiazda TikToka.
             Teraz Edward może pojawić się na Twoim evencie.
           </motion.p>
+          <motion.div {...fadeUp(0.35)} style={{ display: 'flex', flexWrap: 'wrap', gap: 14, marginTop: 32, maxWidth: 680 }}>
+            <a href="/wspolpraca?typ=eventy" style={{ ...button, background: '#fff', color: '#000', border: '1px solid #fff' }}>Zapytaj o termin</a>
+            <a href="https://mera.rent/pl/roboty/robot-influencer-edward-warchocki/" target="_blank" rel="noopener" style={{ ...button, color: '#fff', border: '1px solid rgba(255,255,255,0.35)' }}>Wynajmij robota w MERA RENT</a>
+          </motion.div>
           <motion.p
             {...fadeUp(0.4)}
-            style={{ fontSize: 16, lineHeight: 1.7, color: 'rgba(255,255,255,0.62)', maxWidth: 600, marginTop: 16 }}
+            style={{ fontSize: 16, lineHeight: 1.7, color: 'rgba(255,255,255,0.62)', maxWidth: 600, marginTop: 24 }}
           >
             Rezerwacje prowadzi MERA RENT:{' '}
             <a href="https://mera.rent/pl/" target="_blank" rel="noopener" style={{ color: '#fff', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: 4 }}>

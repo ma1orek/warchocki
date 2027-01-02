@@ -1,7 +1,7 @@
 // Mail o zgłoszeniu z formularza /wspolpraca (27.12.2026). Najpierw nasz serwer: https://merarobotics.com/api/save-lead zapisuje lead
 // w rejestrze i wysyła na Gmail Edwarda mail w szablonie MERA (lib/warchocki-mail.mjs w repo merarobotics). Gdy serwer nie potwierdzi
 // maila (`mailed: true`), ten sam mail idzie starą drogą przez FormSubmit (goła tabela), żeby żadne zgłoszenie nie zginęło.
-export type MailFields = { type: string; who: string; place: string; company: string; firstName: string; lastName: string; position: string; phone: string; email: string; term: string; message: string }
+export type MailFields = { type: string; who: string; place: string; company: string; firstName: string; lastName: string; position: string; phone: string; email: string; term: string; message: string; budget?: string }
 
 async function brandMail(f: MailFields): Promise<boolean> {
   try {
@@ -11,7 +11,7 @@ async function brandMail(f: MailFields): Promise<boolean> {
       signal: AbortSignal.timeout(12000),
       body: JSON.stringify({
         source: 'warchocki.pl', notify: true, category: f.type, company: f.company, first_name: f.firstName, last_name: f.lastName,
-        position: f.position, phone: f.phone, email: f.email, term: f.term, place: f.place, message: f.message,
+        position: f.position, phone: f.phone, email: f.email, term: f.term, place: f.place, budget: f.budget || '', message: f.message,
       }),
     })
     const j = await res.json().catch(() => null)
@@ -41,6 +41,7 @@ async function backupMail(f: MailFields): Promise<boolean> {
         email: f.email,
         'Termin / Data': f.term || '-',
         ...(f.place ? { 'Miejsce wydarzenia': f.place } : {}),
+        ...(f.budget ? { 'Budżet': f.budget } : {}),
         'Opis potrzeby': f.message,
       }),
     })

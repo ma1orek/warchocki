@@ -109,6 +109,8 @@ export function translateHtml(html, tr) {
 // Linki wewnętrzne na wersję w tym języku
 export function localizeLinks(html, code, paths) {
   const set = new Set(paths)
+  // MERA RENT: każda wersja językowa prowadzi na stronę startową w swoim języku (slug strony Edwarda jest inny w każdym języku)
+  if (code !== 'pl') html = html.replace(/href="https:\/\/mera\.rent\/pl\/[^"]*"/g, `href="https://mera.rent/${code}/"`)
   return html.replace(/href="(\/[^"#?]*)([#?][^"]*)?"/g, (m, p, rest = '') => {
     const clean = p.replace(/\/$/, '') || '/'
     if (clean === '/wspolpraca' && (rest === '?typ=reklama' || rest === '?typ=eventy')) {

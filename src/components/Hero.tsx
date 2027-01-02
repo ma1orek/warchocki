@@ -60,14 +60,17 @@ export default function Hero() {
           </p>
 
           <div className="fu" style={{ animationDelay: '0.6s',  display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 14, marginBottom: m ? 28 : 36 }}>
-            {/* CTA do warchockishop.pl zdjęte - sklep chwilowo nie działa */}
-            <a href="#produkty" style={{ display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', padding: m ? '14px 24px' : '16px 32px', background: '#fff', color: '#000', flex: m ? '1 1 100%' : 'none' }}>
-              {locale === 'pl' ? 'Zobacz produkty' : 'See the products'}
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            {/* Od 2.01.2027 pierwszy jest wynajem: z ok. 1 000 osób miesięcznie stronę wynajmu otwierało 94 */}
+            <a href={localizedPath('/wynajem-edwarda', locale)} style={{ display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', padding: m ? '14px 20px' : '16px 32px', background: '#fff', color: '#000', flex: m ? '1 1 100%' : 'none' }}>
+              {t('heroCtaEvent')}
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
-            <a href={localizedPath('/wspolpraca', locale)} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', padding: m ? '13px 24px' : '15px 30px', border: '1px solid rgba(255,255,255,0.35)', color: '#fff', flex: m ? '1 1 100%' : 'none' }}>
+            <a href="#produkty" style={{ display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', padding: m ? '13px 20px' : '15px 30px', border: '1px solid rgba(255,255,255,0.35)', color: '#fff', flex: m ? '1 1 100%' : 'none' }}>
+              {locale === 'pl' ? 'Zobacz produkty' : 'See the products'}
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <a href={localizedPath('/wspolpraca', locale)} style={{ flex: '1 1 100%', fontSize: 14, lineHeight: 1.5, color: 'rgba(255,255,255,0.72)', textDecoration: 'underline', textUnderlineOffset: 4, textAlign: m ? 'center' : 'left', padding: '6px 0' }}>
               {t('heroCtaBiz')}
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
             </a>
           </div>
 
